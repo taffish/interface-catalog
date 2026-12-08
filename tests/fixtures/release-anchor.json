@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/fixture-lab/fixture-tool",
+  "app": "fixture-tool",
+  "version_id": "1.0.0-r1",
+  "command": "taf-fixture-tool",
+  "source": {
+    "commit": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+  },
+  "hub_path": "bio/tools/fixture-tool"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "repository": "https://github.com/fixture-lab/fixture-tool",
+      "app": "fixture-tool",
+      "version_id": "1.0.0-r1",
+      "command": "taf-fixture-tool",
+      "source": {
+        "commit": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fixture-tool/1.0.0-r1/rev-1/interface.cwl",
+        "sha256": "6a195fc822ec30f5b4bb6f448cafeef8ce40d69535f3fd4ed75b4db5acdcebbb",
+        "bytes": 1995
+      },
+      "review": {
+        "path": "entries/bio/tools/fixture-tool/1.0.0-r1/rev-1/review.json",
+        "sha256": "4332813778f0483dcf60fa0fc2480c12a3be510db058a823db7dd872acc32457"
+      }
+    }
+  ]
+}

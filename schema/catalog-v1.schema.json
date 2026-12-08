@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TAFFISH interface catalog — local v1 proposal",
+  "description": "Only listed entries participate. This manifest format is independent of the CWL profile and is not a frozen Core contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "entries"],
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "entries": {"type": "array", "items": {"$ref": "#/$defs/entry"}}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "hub_path": {
+      "description": "Independent placement relative to repos/apps/: domain, category, optional family directories, and App directory. The local checker compares this location with both manifest paths.",
+      "type": "string",
+      "pattern": "^([A-Za-z0-9][A-Za-z0-9_.-]*/){2,}[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "app", "version_id", "command", "source", "profile", "description_revision", "interface", "review"],
+      "properties": {
+        "repository": {"type": "string", "pattern": "^https://github[.]com/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+$"},
+        "app": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+        "version_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*-r[1-9][0-9]*$"},
+        "command": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+        "source": {
+          "type": "object", "additionalProperties": false, "required": ["commit"],
+          "properties": {"commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"}}
+        },
+        "profile": {"type": "string", "const": "help-v1-draft5"},
+        "description_revision": {"type": "integer", "minimum": 1},
+        "interface": {
+          "type": "object", "additionalProperties": false, "required": ["path", "sha256", "bytes"],
+          "properties": {
+            "path": {"type": "string", "pattern": "^entries/([A-Za-z0-9][A-Za-z0-9_.-]*/){3,}[A-Za-z0-9][A-Za-z0-9_.+-]*-r[1-9][0-9]*/rev-[1-9][0-9]*/interface[.]cwl$"},
+            "sha256": {"$ref": "#/$defs/sha256"}, "bytes": {"type": "integer", "minimum": 1}
+          }
+        },
+        "review": {
+          "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+          "properties": {
+            "path": {"type": "string", "pattern": "^entries/([A-Za-z0-9][A-Za-z0-9_.-]*/){3,}[A-Za-z0-9][A-Za-z0-9_.+-]*-r[1-9][0-9]*/rev-[1-9][0-9]*/review[.]json$"},
+            "sha256": {"$ref": "#/$defs/sha256"}
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+/.local-cache/
+# Local authoring material, not part of the public integration snapshot.
+/README.maintenance.local.md
+/candidates*.json
+/logs/
+/inventory/
+/tests/pilot/
+# Admit reviewed production entries individually; do not publish the working tree.
+/entries/
