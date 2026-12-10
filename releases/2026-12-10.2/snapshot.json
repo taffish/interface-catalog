@@ -1,0 +1,16 @@
+{
+  "generation": "2026-12-10.2",
+  "apps": 112,
+  "app_versions": 225,
+  "catalog_sha256": "8ca1abaa8f057bc20e053994f415d38213a5980c6eed085d4e7bef2dbf5c48d2",
+  "archive": {
+    "filename": "interface-catalog.zip",
+    "bytes": 19594412,
+    "sha256": "c961088d54ed2f4e89129c80d76ba05dfeb2086a2fb6d440cb5a6f32c55fc351",
+    "members": 451
+  },
+  "app_source_anchors": {
+    "filename": "app-source-anchors.json",
+    "sha256": "0b2a09176dbb2fa7bab6f700b8409e29b75b3bb5ec4f91b474e844ca275b5237"
+  }
+}

@@ -962,6 +962,26 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/agat",
+      "app": "agat",
+      "command": "taf-agat",
+      "version_id": "1.7.0-r1",
+      "source": {
+        "commit": "df1cddbd3a79b2ca80512f98673f5c69ec2f5b75"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/agat/1.7.0-r1/rev-3/interface.cwl",
+        "sha256": "622ab2bf2f1cfbf536439010ecdcb71643cffb8fe233bc4bdb847a5e08a3ba79",
+        "bytes": 7425320
+      },
+      "review": {
+        "path": "entries/bio/tools/agat/1.7.0-r1/rev-3/review.json",
+        "sha256": "6e3882822d51bcdc205e92bd5da12f46770c13d00b9cd23848857fc213b61cea"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/alevin-fry",
       "app": "alevin-fry",
       "command": "taf-alevin-fry",
@@ -1062,6 +1082,226 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.18.2-r1",
+      "source": {
+        "commit": "f72ed4994712cbff5a9459c099712ab9c8481411"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.18.2-r1/rev-3/interface.cwl",
+        "sha256": "f68066db5be92df5fd0f202b5e6164bcb8b008386c3657a1e169b8c0428e9625",
+        "bytes": 624924
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.18.2-r1/rev-3/review.json",
+        "sha256": "aeb67794157433de959fcdbc9cede0bc83bb62cfe03c40c1c4a5c63115099c2f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.18.3-r1",
+      "source": {
+        "commit": "33daf29da5d863428eeca60ac1bf616e720f60a4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.18.3-r1/rev-3/interface.cwl",
+        "sha256": "1139af31a3e994d28952036c1ccf9f38829033d16a213a1df54fe36d0aa58eb3",
+        "bytes": 639968
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.18.3-r1/rev-3/review.json",
+        "sha256": "1c2cf78be4e50ed92bf6410c7bf00efc0b6c6b252831762970ecbb330a95f800"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.19.0-r1",
+      "source": {
+        "commit": "cd07aa4447b9c2f3837f577bd311a14ab33e547c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.19.0-r1/rev-4/interface.cwl",
+        "sha256": "317250d86b128da103620a060fc8da91c94b248fdbcef3c314463c6597b86867",
+        "bytes": 843662
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.19.0-r1/rev-4/review.json",
+        "sha256": "717f73c49f57832da937eb2a90c9b1a7ad1bfbb1418ee2ab9e33e90b5a111add"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/antismash",
+      "app": "antismash",
+      "command": "taf-antismash",
+      "version_id": "8.0.4-r2",
+      "source": {
+        "commit": "e38892ebf748a9196f45415c012e70c772e4c5a2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/antismash/8.0.4-r2/rev-2/interface.cwl",
+        "sha256": "801edda65754d54c0abe50d4fbca9a3cdd8939dca3ace1d35aa23c229491eb89",
+        "bytes": 978533
+      },
+      "review": {
+        "path": "entries/bio/tools/antismash/8.0.4-r2/rev-2/review.json",
+        "sha256": "ba37150b507ff275bfb75bd3dacc984976aa22323da85e0481e24c3d4fa88058"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/arriba",
+      "app": "arriba",
+      "command": "taf-arriba",
+      "version_id": "2.5.1-r1",
+      "source": {
+        "commit": "61c46896c971f0d9fe5077b4f2db4db59ee01a80"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/arriba/2.5.1-r1/rev-2/interface.cwl",
+        "sha256": "6382e57aea95da0224631c78de10be3ef978acb1dbb325770b81fb96dff1b5d1",
+        "bytes": 1015394
+      },
+      "review": {
+        "path": "entries/bio/tools/arriba/2.5.1-r1/rev-2/review.json",
+        "sha256": "df02fdfb3a748b45f9e8f18bd143cbf11e019f67a8a25d368ed4d43981b829e7"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/ataqv",
+      "app": "ataqv",
+      "command": "taf-ataqv",
+      "version_id": "1.3.1-r1",
+      "source": {
+        "commit": "19b31a6ab3a91fd944b2eefc0ff8a387bef2411d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/ataqv/1.3.1-r1/rev-2/interface.cwl",
+        "sha256": "94a52173e3b0211c46a7df26b202c57ccd5c4e1079a576837fac334e69f475fc",
+        "bytes": 300051
+      },
+      "review": {
+        "path": "entries/bio/tools/ataqv/1.3.1-r1/rev-2/review.json",
+        "sha256": "89f8a436385d0f182e26c9db855dff510bd70bbb55cf98d6866481645b537f6d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/augustus",
+      "app": "augustus",
+      "command": "taf-augustus",
+      "version_id": "3.5.0-r1",
+      "source": {
+        "commit": "72bb1e3ba02bbc284b61552e11e0b96a9a941dac"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/augustus/3.5.0-r1/rev-2/interface.cwl",
+        "sha256": "f1e18a0e9cbaa4137665bcbb10a4e3e8d896d8356dbe3cb074630014d5386c3d",
+        "bytes": 9837415
+      },
+      "review": {
+        "path": "entries/bio/tools/augustus/3.5.0-r1/rev-2/review.json",
+        "sha256": "2553a3459d35254bf4a40f62e29ddaf7390a6445c9426d64c1f5fc587c4936f7"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/autodock-vina",
+      "app": "autodock-vina",
+      "command": "taf-autodock-vina",
+      "version_id": "1.2.7-r1",
+      "source": {
+        "commit": "9e538ee4f34957d08241604824687e4b74e2d4c6"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/autodock-vina/1.2.7-r1/rev-3/interface.cwl",
+        "sha256": "a3ac548ed82bb55343c5f545a3ddd0e6a2387c72ac1c833b50ee8ed15c234d9e",
+        "bytes": 76146
+      },
+      "review": {
+        "path": "entries/bio/tools/autodock-vina/1.2.7-r1/rev-3/review.json",
+        "sha256": "c858fd94bd756b8f89163cfe1406f82def2e40578def32829bac9e93b5c35f5f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bakta",
+      "app": "bakta",
+      "command": "taf-bakta",
+      "version_id": "1.12.0-r2",
+      "source": {
+        "commit": "e44f55d25875fe41513aec5d36c01ed723b29985"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/bakta/1.12.0-r2/rev-4/interface.cwl",
+        "sha256": "1c9d2d16e09459204985e0dfdb90063bc32f27212776fb545bc52ee50bc6598f",
+        "bytes": 222343
+      },
+      "review": {
+        "path": "entries/bio/tools/bakta/1.12.0-r2/rev-4/review.json",
+        "sha256": "47eed12ceaccf32e82eb43092eef811cbf96a2573284fba0621a745a888f44c7"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bakta",
+      "app": "bakta",
+      "command": "taf-bakta",
+      "version_id": "1.12.1-r1",
+      "source": {
+        "commit": "7c2f200e9472208ef917e6eb66b7d1e92df2c21f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/bakta/1.12.1-r1/rev-3/interface.cwl",
+        "sha256": "7cc51e9da7ae031c868d452f29e74457a87c67760766905c58acc663f8803adb",
+        "bytes": 225285
+      },
+      "review": {
+        "path": "entries/bio/tools/bakta/1.12.1-r1/rev-3/review.json",
+        "sha256": "0e1467719d1a93b37652ecd1687bea6a405c8ffd6da6a5c2d2a0337aa345f181"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bakta",
+      "app": "bakta",
+      "command": "taf-bakta",
+      "version_id": "1.12.2-r1",
+      "source": {
+        "commit": "5c67812da9f71570477b39c838846764258ab0d0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/bakta/1.12.2-r1/rev-3/interface.cwl",
+        "sha256": "fd561dee35c5d080efcfa0fa3798f12384a99b064a757ff96de27e782be60dd2",
+        "bytes": 324647
+      },
+      "review": {
+        "path": "entries/bio/tools/bakta/1.12.2-r1/rev-3/review.json",
+        "sha256": "08d4efc9660d75504c89e68796443717a979d7309f5a097b5aebda77440fcc6a"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/bamtools",
       "app": "bamtools",
       "command": "taf-bamtools",
@@ -1079,6 +1319,626 @@
       "review": {
         "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-2/review.json",
         "sha256": "4e8db3aada52b242e5b32d7e7543b8e7aa5e2861eeb40e1830ebe8d2d3725f1e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "command": "taf-bandage-ng",
+      "version_id": "2026.10.1-r1",
+      "source": {
+        "commit": "4ea4c79f03ffdf3a406784e503f69f14578c65c2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.10.1-r1/rev-4/interface.cwl",
+        "sha256": "d965ecfd3c580f2bc524fe431d094844d5366db802ed4811d6278101d94bcd55",
+        "bytes": 593351
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.10.1-r1/rev-4/review.json",
+        "sha256": "7bd016ba7ec8adb73ccb784cdfa5a243cfa29a127e7b93e5fb210657485b8474"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "command": "taf-bandage-ng",
+      "version_id": "2026.11.1-r1",
+      "source": {
+        "commit": "9e4c65b33cef10e32ee38930002bb6ab4e0d2ae8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.11.1-r1/rev-4/interface.cwl",
+        "sha256": "b4b31a090ddfdaaa9a03d0d650b1fd916a59432b53cd8659f633e13688f9d671",
+        "bytes": 726921
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.11.1-r1/rev-4/review.json",
+        "sha256": "b35fbd698f41b957c6fdd503a86bc21850a750b4db1cb995b6872656f6f60e9d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "command": "taf-bandage-ng",
+      "version_id": "2026.4.1-r1",
+      "source": {
+        "commit": "fd0279de138eae4c3cadf94bb38c275c5ee61ee8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.4.1-r1/rev-5/interface.cwl",
+        "sha256": "ec975328f60a7df68e3726caac9541d3f5995367f7acaabeaaeda286a5c07e63",
+        "bytes": 519712
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.4.1-r1/rev-5/review.json",
+        "sha256": "3a6c00de6630867ca5be5b90aaf5608997d5394e7b7a882955e6658ee576307b"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "command": "taf-bandage-ng",
+      "version_id": "2026.6.1-r1",
+      "source": {
+        "commit": "48c9615310957395f2edb4ac2c1794b2449ca619"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.6.1-r1/rev-5/interface.cwl",
+        "sha256": "3c3faee059e6e55815486028f7bab17cb82bbb91df01aa1fbbab2d782e554070",
+        "bytes": 542277
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.6.1-r1/rev-5/review.json",
+        "sha256": "81f083f5ac23827bb84d82ad28739d32c89dd7bd6b69f4d0d1a53c69764077c2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "command": "taf-bandage-ng",
+      "version_id": "2026.9.1-r1",
+      "source": {
+        "commit": "6653251be4ad2488ee4c37b81e932907a4e15b4b"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.9.1-r1/rev-4/interface.cwl",
+        "sha256": "e3748255e67b4272957e2fda689d48316424e37339a7cd5f8a1b4ac31698e849",
+        "bytes": 644401
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.9.1-r1/rev-4/review.json",
+        "sha256": "33b5de90fc06d2fe49a9377a6276efee13716f9a551dbec1f9e543fcf86a40bc"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/barrnap",
+      "app": "barrnap",
+      "command": "taf-barrnap",
+      "version_id": "1.10.6-r1",
+      "source": {
+        "commit": "b14ba1efc29b724c497dd8e59e8fcfad90ef21e5"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/barrnap/1.10.6-r1/rev-3/interface.cwl",
+        "sha256": "9e134786f262525882b6e58a2e46575794eb180e339044c53a23238afd8dffdb",
+        "bytes": 157041
+      },
+      "review": {
+        "path": "entries/bio/tools/barrnap/1.10.6-r1/rev-3/review.json",
+        "sha256": "d1874aa4d8f19dd669bdac63352dc17da2a8010358e7ce8eaa1523eb94fb5189"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bcftools",
+      "app": "bcftools",
+      "command": "taf-bcftools",
+      "version_id": "1.23.1-r1",
+      "source": {
+        "commit": "fe93f98eb5d664fe64458fd5964d81c49785955e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bcftools/1.23.1-r1/rev-5/interface.cwl",
+        "sha256": "da91d4074742e6bac040541818ad28eb879722c597f21b297220bf5eb365b52c",
+        "bytes": 1461263
+      },
+      "review": {
+        "path": "entries/bio/tools/bcftools/1.23.1-r1/rev-5/review.json",
+        "sha256": "c1a26c1b2d7d5344781402fdd1e6fd2da07ed1ac5f42aa11e3fa112b8579ce91"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bcftools",
+      "app": "bcftools",
+      "command": "taf-bcftools",
+      "version_id": "1.23.1-r2",
+      "source": {
+        "commit": "2ce77c0748719e77fe1c2aec0f87815d5b900779"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bcftools/1.23.1-r2/rev-5/interface.cwl",
+        "sha256": "93333a825b84a26cf1fab19fd6de82e1c8363716a7ee7ced4d8ce6fb9413bb6b",
+        "bytes": 1461263
+      },
+      "review": {
+        "path": "entries/bio/tools/bcftools/1.23.1-r2/rev-5/review.json",
+        "sha256": "ca3f8fb1186a6912a2c9daa0f5025b6e0812996c8a30a188964ee0c1b8d17b31"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bcftools",
+      "app": "bcftools",
+      "command": "taf-bcftools",
+      "version_id": "1.24-r1",
+      "source": {
+        "commit": "6f0e3ddc841884727f7308a3a137ef5919f84b4a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bcftools/1.24-r1/rev-5/interface.cwl",
+        "sha256": "aa80fcb72c319be0415d5cef04f6d72fb885d5a50cc8ff2683ab02003d263530",
+        "bytes": 1483226
+      },
+      "review": {
+        "path": "entries/bio/tools/bcftools/1.24-r1/rev-5/review.json",
+        "sha256": "d31f265de43fe7fb0683c0a2bad15ad8a11c97618df4e17819f9a9d2b09cdcdc"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bcftools",
+      "app": "bcftools",
+      "command": "taf-bcftools",
+      "version_id": "1.25-r1",
+      "source": {
+        "commit": "c9693fc3f170a4b01e4160997cd8038f1e1e2de3"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/bcftools/1.25-r1/rev-5/interface.cwl",
+        "sha256": "218106e6762853c90097e12d28c0d65259ca45895ac167601ca76c0636023716",
+        "bytes": 1526238
+      },
+      "review": {
+        "path": "entries/bio/tools/bcftools/1.25-r1/rev-5/review.json",
+        "sha256": "8929e14a01455447f4bb489bfc313c410c8a7c182d4b00b5fee9ea0375ba09ee"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/beast2",
+      "app": "beast2",
+      "command": "taf-beast2",
+      "version_id": "2.7.8-r1",
+      "source": {
+        "commit": "e794da7eaea2f901cbf4840c831be2381f7c7c4d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/beast2/2.7.8-r1/rev-4/interface.cwl",
+        "sha256": "3b0c5e85188c13200242a09f71feb800d434b7a97906dc0cb5d3b3a07e5a4208",
+        "bytes": 485318
+      },
+      "review": {
+        "path": "entries/bio/tools/beast2/2.7.8-r1/rev-4/review.json",
+        "sha256": "68d922eae97aeb3d3566b1871cea9369d96b6e8eb1d33ccdee67f25b4f6656b1"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bedops",
+      "app": "bedops",
+      "command": "taf-bedops",
+      "version_id": "2.4.42-r1",
+      "source": {
+        "commit": "f532649b4a36e9e383c16f9cb4d5609ce3c67de8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bedops/2.4.42-r1/rev-1/interface.cwl",
+        "sha256": "fc08b4f1661db31e6d355c5d0dec4a425707cffa2bab1971c963f5cc660ec6cc",
+        "bytes": 1527831
+      },
+      "review": {
+        "path": "entries/bio/tools/bedops/2.4.42-r1/rev-1/review.json",
+        "sha256": "8ec633db1a9015473dc8299f09f31ad2b7cdc2211c0f9401b26bf732c03edd9c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bedops",
+      "app": "bedops",
+      "command": "taf-bedops",
+      "version_id": "2.4.42-r2",
+      "source": {
+        "commit": "df92e54fb722b8ce56615cb99eaac327585677f8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bedops/2.4.42-r2/rev-1/interface.cwl",
+        "sha256": "61765ee4e049f115d648ac797c3c8d723194fc3f2646dd924848f0dc095b66ea",
+        "bytes": 1562263
+      },
+      "review": {
+        "path": "entries/bio/tools/bedops/2.4.42-r2/rev-1/review.json",
+        "sha256": "3e5c73ecf8fd9799f5f3b1e633cbbf1dbdd6a41505f5e610ce6fc7c5d0b96ace"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bedtools",
+      "app": "bedtools",
+      "command": "taf-bedtools",
+      "version_id": "2.31.1-r1",
+      "source": {
+        "commit": "f24ea4d406cb00de1ad5fd812f67008c1fc158c0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/bedtools/2.31.1-r1/rev-2/interface.cwl",
+        "sha256": "4a01e500934fde4fe65387fd017d4e0d899464c29fd3f6f1e637816279130243",
+        "bytes": 1810737
+      },
+      "review": {
+        "path": "entries/bio/tools/bedtools/2.31.1-r1/rev-2/review.json",
+        "sha256": "4c3cea1d6ebbff82e6eacab5f3863e31fded3d5d98f4489dbd141ab48fdb7456"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bioawk",
+      "app": "bioawk",
+      "command": "taf-bioawk",
+      "version_id": "1.0-r1",
+      "source": {
+        "commit": "cfd78f88447c7dc31c4d9c62d7d8e9207f2f915f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioawk/1.0-r1/rev-1/interface.cwl",
+        "sha256": "c6b84da875599936265efa91fa60442757622a2d342930b2a51fbfaf4b16d1da",
+        "bytes": 536214
+      },
+      "review": {
+        "path": "entries/bio/tools/bioawk/1.0-r1/rev-1/review.json",
+        "sha256": "bcc5d6e420395aaf82a3350f3830b71814a4a9ad271b2fd92e9719e51e3a8932"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bioconductor-bioviz",
+      "app": "bioconductor-bioviz",
+      "command": "taf-bioconductor-bioviz",
+      "version_id": "3.23-r1",
+      "source": {
+        "commit": "d7cd457e94a9b119024c72de211977dbe3b95d57"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r1/rev-1/interface.cwl",
+        "sha256": "d463ac9ed03bc7c1ca9c383e71317653c356bfce09dccb48e45955c296ea243d",
+        "bytes": 529869
+      },
+      "review": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r1/rev-1/review.json",
+        "sha256": "80f21343e6b8e1cce10d40fce4af3fd21953c36afc99d94ce5c3f44f221b2b36"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bioconductor-bioviz",
+      "app": "bioconductor-bioviz",
+      "command": "taf-bioconductor-bioviz",
+      "version_id": "3.23-r2",
+      "source": {
+        "commit": "a9aa03ac50b490b1af4aa743b2dbc27d686c7e85"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r2/rev-1/interface.cwl",
+        "sha256": "f1c0b516c7ba24c9c7ecf35c0204b2b72f8df7694484ed8b5d26d69172c157ec",
+        "bytes": 697998
+      },
+      "review": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r2/rev-1/review.json",
+        "sha256": "af49a9d6571b563b93b08c7a940296fb91f9a34dcef5c3dbe5c69da544fc458e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bioconductor-rnaseq",
+      "app": "bioconductor-rnaseq",
+      "command": "taf-bioconductor-rnaseq",
+      "version_id": "3.23-r1",
+      "source": {
+        "commit": "cb26b858867006d8646b15b5452e45ad75763b59"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioconductor-rnaseq/3.23-r1/rev-1/interface.cwl",
+        "sha256": "45c9246d1a6c5ef642501791b03bb22901a6faa139dbefe7811f6a714697fee1",
+        "bytes": 679233
+      },
+      "review": {
+        "path": "entries/bio/tools/bioconductor-rnaseq/3.23-r1/rev-1/review.json",
+        "sha256": "39b16227cbf9d60267e1fe5365d967b6a87a247988cf68ae1e0c59eb2ef92965"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/biser",
+      "app": "biser",
+      "command": "taf-biser",
+      "version_id": "1.4-r1",
+      "source": {
+        "commit": "9f6e5ad1490747127ad6f898f5d4e1fb664ca11d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/biser/1.4-r1/rev-2/interface.cwl",
+        "sha256": "d92613da65b9f0926ad2b597c9f3a9f33ede7bf2314b8ddf8f2cb4b07bb57d0c",
+        "bytes": 134231
+      },
+      "review": {
+        "path": "entries/bio/tools/biser/1.4-r1/rev-2/review.json",
+        "sha256": "7116fb9e7b9c3de718385659bd5bff07bd691c76ca26d039d38fb16aea8aed00"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/biser",
+      "app": "biser",
+      "command": "taf-biser",
+      "version_id": "1.4-r2",
+      "source": {
+        "commit": "68beed347d1e1e3eb5e4dcc058d8d9f0f5ad35aa"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/biser/1.4-r2/rev-2/interface.cwl",
+        "sha256": "f91858f7b16f9d7572cb3d09f44b58de4b4588b758e202f097d31e14693e5031",
+        "bytes": 134733
+      },
+      "review": {
+        "path": "entries/bio/tools/biser/1.4-r2/rev-2/review.json",
+        "sha256": "be5ba102dd21d5db3f7084ca23a881980490c8dd0e91a7794bb6f3c5b228ebb1"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bismark",
+      "app": "bismark",
+      "command": "taf-bismark",
+      "version_id": "3.1.0-r1",
+      "source": {
+        "commit": "a9055792deb43d655a09748fa3b7674775020fe9"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/bismark/3.1.0-r1/rev-3/interface.cwl",
+        "sha256": "f33efc75ac3a54d9415f08cec8c7247917d46c56d8a11f08e63275613450b859",
+        "bytes": 612244
+      },
+      "review": {
+        "path": "entries/bio/tools/bismark/3.1.0-r1/rev-3/review.json",
+        "sha256": "f3720d3875d70d7cfe1bca0da70a095a2fd0acae9e30066575f9f9f545569819"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blast",
+      "app": "blast",
+      "command": "taf-blast",
+      "version_id": "2.17.0-r1",
+      "source": {
+        "commit": "079c3933deb8f08433f057f8440bb2a8e038866d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/blast/2.17.0-r1/rev-3/interface.cwl",
+        "sha256": "3acb0eefa6bf5a9ec1b75cc3dfffd39a14385b1fbd418c23352b0057742b9c10",
+        "bytes": 1410633
+      },
+      "review": {
+        "path": "entries/bio/tools/blast/2.17.0-r1/rev-3/review.json",
+        "sha256": "59806cf7c385273fdb96adbb06c41860ac7261b53bd51b9efa77a5b8daacf3de"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blobtoolkit",
+      "app": "blobtoolkit",
+      "command": "taf-blobtoolkit",
+      "version_id": "4.5.3-r1",
+      "source": {
+        "commit": "48e7d25cbc9660f018f709cd452c498b8a36b901"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.3-r1/rev-3/interface.cwl",
+        "sha256": "172af9e7719179d54f89c22f4dc3e61078bef933e019e41471e2a3858f405796",
+        "bytes": 928561
+      },
+      "review": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.3-r1/rev-3/review.json",
+        "sha256": "414203af8c902a7c30d5bfdcdab05e649ac6b2457b167abb4f0fdf11540a7054"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blobtoolkit",
+      "app": "blobtoolkit",
+      "command": "taf-blobtoolkit",
+      "version_id": "4.5.5-r1",
+      "source": {
+        "commit": "1e902b44f6fdec0356bd88059bbbd2c7960994da"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.5-r1/rev-3/interface.cwl",
+        "sha256": "58a804d87ec2df02a1b153419342f9958ed7407fa79e83a6d69dfa865c290694",
+        "bytes": 957412
+      },
+      "review": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.5-r1/rev-3/review.json",
+        "sha256": "62a743335b60b6185010d53072f1dda7f5765c9726a0eca5daa8ba907d804414"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/boltz",
+      "app": "boltz",
+      "command": "taf-boltz",
+      "version_id": "2.2.1-r1",
+      "source": {
+        "commit": "3d6f10fb6d92812b178c25a84b78ca05a40a1c3b"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/boltz/2.2.1-r1/rev-2/interface.cwl",
+        "sha256": "15730859e7138331007476d40a057f1b11a36de344a04d34079973d1f88b0501",
+        "bytes": 355808
+      },
+      "review": {
+        "path": "entries/bio/tools/boltz/2.2.1-r1/rev-2/review.json",
+        "sha256": "201deadcdb9013b72c64323dcd1d5182fff32fe5394bb62de80053e4eb81e34b"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bowtie2",
+      "app": "bowtie2",
+      "command": "taf-bowtie2",
+      "version_id": "2.5.5-r1",
+      "source": {
+        "commit": "aed37dd5e60ff98695167d6c53baf972cbb5c92d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/bowtie2/2.5.5-r1/rev-3/interface.cwl",
+        "sha256": "f7b1ce572195991d73823e4de4b7185ce1b8d3225a61c16aa8a470bd440f5144",
+        "bytes": 2744767
+      },
+      "review": {
+        "path": "entries/bio/tools/bowtie2/2.5.5-r1/rev-3/review.json",
+        "sha256": "65cd43d3f148233e081141e2f0136e23a0a327f59ea361a220bfe4447d0aa235"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bracken",
+      "app": "bracken",
+      "command": "taf-bracken",
+      "version_id": "3.1-r1",
+      "source": {
+        "commit": "8ef035b1ab736a91243f581d0975761b5172cfd2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/bracken/3.1-r1/rev-3/interface.cwl",
+        "sha256": "3e5fba17581e73399869990af7eb2c24883933e7ec0230e3057694da4a9c8a7a",
+        "bytes": 205255
+      },
+      "review": {
+        "path": "entries/bio/tools/bracken/3.1-r1/rev-3/review.json",
+        "sha256": "1210bda153a428b425453c858f447d20ced42572a07f78f885b99170343823c8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/braker3",
+      "app": "braker3",
+      "command": "taf-braker3",
+      "version_id": "3.0.8-r1",
+      "source": {
+        "commit": "c66b5bf3beb24846ffb2833f2e552c8b569f741a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/braker3/3.0.8-r1/rev-3/interface.cwl",
+        "sha256": "598612556a540003426f704572c2911a81e5568a7464aafb7713a7b0d72b0435",
+        "bytes": 945386
+      },
+      "review": {
+        "path": "entries/bio/tools/braker3/3.0.8-r1/rev-3/review.json",
+        "sha256": "6766fbe5be8a9beab50c06d0b9e89caaee0be3e11b0adb747d0671d38c9070b9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/busco",
+      "app": "busco",
+      "command": "taf-busco",
+      "version_id": "6.0.0-r1",
+      "source": {
+        "commit": "541b01f555205eb3ac6565b1e9dd983cac9cdd2a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/busco/6.0.0-r1/rev-1/interface.cwl",
+        "sha256": "5af80584702e1bedc1d92ca32ad8f0a42acfaefd8c3b704c7f401e13be04d052",
+        "bytes": 570713
+      },
+      "review": {
+        "path": "entries/bio/tools/busco/6.0.0-r1/rev-1/review.json",
+        "sha256": "ede8f8256a770a405c708ee6b5485b6834825cc02df49e0c8c4103ad340cbbca"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/busco",
+      "app": "busco",
+      "command": "taf-busco",
+      "version_id": "6.0.0-r2",
+      "source": {
+        "commit": "297b951795aee492d2c674154a3144d4aa652c45"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/busco/6.0.0-r2/rev-1/interface.cwl",
+        "sha256": "8044ef727f7bc35c32c2a5362ffe446451299be6cff5a31c04e1f3a8e050b433",
+        "bytes": 574063
+      },
+      "review": {
+        "path": "entries/bio/tools/busco/6.0.0-r2/rev-1/review.json",
+        "sha256": "0bc6a27a4b595239beee5c4771294e6bdba9d70aa8fccd0c48c197f5e9380e3f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/busco",
+      "app": "busco",
+      "command": "taf-busco",
+      "version_id": "6.1.0-r1",
+      "source": {
+        "commit": "fd56e40b744eb9d1a19715cc89cf43e5f65fe0fb"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/busco/6.1.0-r1/rev-1/interface.cwl",
+        "sha256": "578da70af28618b8db91fd1941dbfccb04dce68ef607cef88bd3de7fca3c0b9d",
+        "bytes": 574100
+      },
+      "review": {
+        "path": "entries/bio/tools/busco/6.1.0-r1/rev-1/review.json",
+        "sha256": "c2a08587921a1513ad83709658c6d6090894f4af8f72983cb4180ae4e90947f9"
       }
     },
     {
@@ -1122,6 +1982,66 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/bwa-mem2",
+      "app": "bwa-mem2",
+      "command": "taf-bwa-mem2",
+      "version_id": "2.3-r1",
+      "source": {
+        "commit": "0c9d5956a08802963e78b8f5953482a83c91ebab"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bwa-mem2/2.3-r1/rev-1/interface.cwl",
+        "sha256": "dd548513ec063ae1db3ae29de7ac50784d07dab598443e9fafab45ac4c1e11cc",
+        "bytes": 1378864
+      },
+      "review": {
+        "path": "entries/bio/tools/bwa-mem2/2.3-r1/rev-1/review.json",
+        "sha256": "fabc95931bc389fae8c166f1c002c69e095daa5a61bcdb8f0a9bc6f70271e8bc"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bwa",
+      "app": "bwa",
+      "command": "taf-bwa",
+      "version_id": "0.7.19-r1",
+      "source": {
+        "commit": "9346cf403c1aa3a6b4070243eaaf765690835479"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/bwa/0.7.19-r1/rev-2/interface.cwl",
+        "sha256": "710b304aeb22165f396b0ab4fbb8d281c63a8415aeb1741fff9533cf30bcc2dc",
+        "bytes": 1049904
+      },
+      "review": {
+        "path": "entries/bio/tools/bwa/0.7.19-r1/rev-2/review.json",
+        "sha256": "f612147c52186a665ff34689980793027eaa835dd56874b9aeaafffb5b27b9e5"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cdhit",
+      "app": "cdhit",
+      "command": "taf-cdhit",
+      "version_id": "4.8.1-r1",
+      "source": {
+        "commit": "17ee4305a6472a35fcee9eefa00943acbea025af"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/cdhit/4.8.1-r1/rev-3/interface.cwl",
+        "sha256": "5eb3b8ca238ea932e1bc6658fad8910fee3649a8517773849add9e8c44ebe1b7",
+        "bytes": 1171957
+      },
+      "review": {
+        "path": "entries/bio/tools/cdhit/4.8.1-r1/rev-3/review.json",
+        "sha256": "a619ceee1701083df45a1fac61a90a1c6cbeccf8d72de0a751ccae279a937fec"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/cellbender",
       "app": "cellbender",
       "command": "taf-cellbender",
@@ -1162,6 +2082,26 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/cellsnp-lite",
+      "app": "cellsnp-lite",
+      "command": "taf-cellsnp-lite",
+      "version_id": "1.2.4-r1",
+      "source": {
+        "commit": "8d0b738a3c228226d317a7229b9c272f7b32bf67"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellsnp-lite/1.2.4-r1/rev-1/interface.cwl",
+        "sha256": "c3d505d2e6260e2ff84f9bfb97d0a8fa3d688d7ae4583403cb86f4fc6c9fa7e9",
+        "bytes": 203191
+      },
+      "review": {
+        "path": "entries/bio/tools/cellsnp-lite/1.2.4-r1/rev-1/review.json",
+        "sha256": "b83a7e5a52c56d6ae9c7a3ac9fd411b616e4b3dcff5ea0fa978ff6996e31eee4"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/celltypist",
       "app": "celltypist",
       "command": "taf-celltypist",
@@ -1179,6 +2119,46 @@
       "review": {
         "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/review.json",
         "sha256": "e31390d18b0b5de3ab213104f7e5c6bd8483bf5242767c3d0e16b8444d0423fd"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cellxgene",
+      "app": "cellxgene",
+      "command": "taf-cellxgene",
+      "version_id": "1.3.0-r1",
+      "source": {
+        "commit": "027ec7b26aed30ffe54f995e9d40806a29e0414c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cellxgene/1.3.0-r1/rev-2/interface.cwl",
+        "sha256": "8cda22b668350aac268a1a56b0cbaa4605b3a902b8d2d76b89b890b8f0e5d581",
+        "bytes": 329572
+      },
+      "review": {
+        "path": "entries/bio/tools/cellxgene/1.3.0-r1/rev-2/review.json",
+        "sha256": "896f20530437144fe01624150319dedfe968f85191334fea6ee64887c9304939"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/checkm2",
+      "app": "checkm2",
+      "command": "taf-checkm2",
+      "version_id": "1.1.0-r1",
+      "source": {
+        "commit": "abbf8b898821188f3ecf9226e727e1980953106f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/checkm2/1.1.0-r1/rev-2/interface.cwl",
+        "sha256": "a57c2e3b0dcd8d7e87e194298e4e262167113eceff910b55285ef949ceb9f22e",
+        "bytes": 354443
+      },
+      "review": {
+        "path": "entries/bio/tools/checkm2/1.1.0-r1/rev-2/review.json",
+        "sha256": "83193d3e550bd2d203ff77fb6d6af0e3c056367c3ef4e555362349d8cb271434"
       }
     },
     {
@@ -1202,6 +2182,26 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/circos",
+      "app": "circos",
+      "command": "taf-circos",
+      "version_id": "0.69-10-r1",
+      "source": {
+        "commit": "493d8cd48436f8e134fbd0ee3ed4e995914b3124"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/circos/0.69-10-r1/rev-1/interface.cwl",
+        "sha256": "fc19afd511d4e4e14f694a9f6bc39cb8281e071f6aca1fbe3a3cb66f77b84421",
+        "bytes": 402258
+      },
+      "review": {
+        "path": "entries/bio/tools/circos/0.69-10-r1/rev-1/review.json",
+        "sha256": "01f9b822d93489865106a805024fb5248c879ac6df237074a145880d4174c0e2"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/clair3",
       "app": "clair3",
       "command": "taf-clair3",
@@ -1219,6 +2219,26 @@
       "review": {
         "path": "entries/bio/tools/clair3/2.0.2-r1/rev-3/review.json",
         "sha256": "707f7049998b676a8c7bddd77955e641e4b44996de385a4dad0c5c446f213c33"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clinker",
+      "app": "clinker",
+      "command": "taf-clinker",
+      "version_id": "0.0.32-r1",
+      "source": {
+        "commit": "6d8ebdc652c45072dd02023457a7bfca3624cd2c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clinker/0.0.32-r1/rev-2/interface.cwl",
+        "sha256": "d96efebd28fbdb9c8c4c44db6819fa7f2903224af73b704f69b99420c01d4842",
+        "bytes": 184557
+      },
+      "review": {
+        "path": "entries/bio/tools/clinker/0.0.32-r1/rev-2/review.json",
+        "sha256": "8db47f26fd8140cef79b72d7cc7dcb7d7cc626cf657098aafe6757f94378e58a"
       }
     },
     {
@@ -1342,6 +2362,146 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/clustal-omega",
+      "app": "clustal-omega",
+      "command": "taf-clustal-omega",
+      "version_id": "1.2.4-r1",
+      "source": {
+        "commit": "f2c44943d515d1e284960fa01eec22142a7a2a12"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/clustal-omega/1.2.4-r1/rev-1/interface.cwl",
+        "sha256": "9ed412132ecaa1c794f065080322e5cc837329ead145c88d773a8a42c5cc1c2a",
+        "bytes": 410696
+      },
+      "review": {
+        "path": "entries/bio/tools/clustal-omega/1.2.4-r1/rev-1/review.json",
+        "sha256": "99dee24b6dd034aed05a6136f02d24ee527b17b235831ff3ab606732eac413bf"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cnvkit",
+      "app": "cnvkit",
+      "version_id": "0.9.14-r1",
+      "command": "taf-cnvkit",
+      "source": {
+        "commit": "b62c16d39a022ad9dfe8390b075b4b74204e8b6e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cnvkit/0.9.14-r1/rev-2/interface.cwl",
+        "sha256": "beb5a1c3247fcae7ccc579d0c83894aab23bd8441d0cee016d0b98018f7e03f1",
+        "bytes": 1538155
+      },
+      "review": {
+        "path": "entries/bio/tools/cnvkit/0.9.14-r1/rev-2/review.json",
+        "sha256": "1fdeb71fcd1af2272d193193e2229ec21721f6dafc31b2e8ba695f2c07b0abac"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/compleasm",
+      "app": "compleasm",
+      "version_id": "0.2.10-r1",
+      "command": "taf-compleasm",
+      "source": {
+        "commit": "3e601fcb692cd290268123e1d905c6c0f7bdf4f4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/compleasm/0.2.10-r1/rev-1/interface.cwl",
+        "sha256": "54c694e9a4c6753694bad460f22abf3db96ed972a74bce2971c5567b83f2d979",
+        "bytes": 623652
+      },
+      "review": {
+        "path": "entries/bio/tools/compleasm/0.2.10-r1/rev-1/review.json",
+        "sha256": "b16291a07a36061b04bb51685e6e7d6a7ce3fb08837caf5a00582a161d351e7f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/compleasm",
+      "app": "compleasm",
+      "version_id": "0.2.7-r1",
+      "command": "taf-compleasm",
+      "source": {
+        "commit": "35cb8bf48f1dcbde73254c35d8e248dfaec20e56"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/compleasm/0.2.7-r1/rev-1/interface.cwl",
+        "sha256": "2eaaaa4a7b73d35bdd0523d31f15098da90742faffc8b7af95e4ed85f5c6693d",
+        "bytes": 282461
+      },
+      "review": {
+        "path": "entries/bio/tools/compleasm/0.2.7-r1/rev-1/review.json",
+        "sha256": "ca2328fd0a9e9bda7fe08a6648404623230a6fd36fde9267ae6995d503e79da2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/compleasm",
+      "app": "compleasm",
+      "version_id": "0.2.7-r2",
+      "command": "taf-compleasm",
+      "source": {
+        "commit": "0439d497907abdbdc00678e10774640c52fd830f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/compleasm/0.2.7-r2/rev-1/interface.cwl",
+        "sha256": "7d22937c033ec16f16ccc3dda19dc21f56840ed8f4072883f4d83734b657cc32",
+        "bytes": 283751
+      },
+      "review": {
+        "path": "entries/bio/tools/compleasm/0.2.7-r2/rev-1/review.json",
+        "sha256": "0bc2ab994d053266c6578a7c982301794b936ef0e7cefde3ca6f6a5630cc1326"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/compleasm",
+      "app": "compleasm",
+      "version_id": "0.2.8-r1",
+      "command": "taf-compleasm",
+      "source": {
+        "commit": "dc4784c9bc47dce5fe3f7afbedcf9f4199d3e3dd"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/compleasm/0.2.8-r1/rev-1/interface.cwl",
+        "sha256": "23262493d7845777ed522a165a876b7c548506bb1ff4bb9d9e1d958839f1dbb2",
+        "bytes": 282414
+      },
+      "review": {
+        "path": "entries/bio/tools/compleasm/0.2.8-r1/rev-1/review.json",
+        "sha256": "6972b5a6a30e22c622c30db207069f34316374fc64ba0318fea2c9c940381ef2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/compleasm",
+      "app": "compleasm",
+      "version_id": "0.2.9-r1",
+      "command": "taf-compleasm",
+      "source": {
+        "commit": "b36e50e402706672c15b5e5e9e6ccf926fc19655"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/compleasm/0.2.9-r1/rev-1/interface.cwl",
+        "sha256": "751eab004a57db2ae947cca42d8bc6997a8ce2696a0f660d36519fb807a9175d",
+        "bytes": 293413
+      },
+      "review": {
+        "path": "entries/bio/tools/compleasm/0.2.9-r1/rev-1/review.json",
+        "sha256": "5f90834ce51467d4b8937b90c5260034a0faac316a47e46ab53fc862003f1c3b"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/cooler",
       "app": "cooler",
       "version_id": "0.10.4-r1",
@@ -1419,6 +2579,66 @@
       "review": {
         "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-2/review.json",
         "sha256": "86b02cff784b4a7d4e468ce1920c5b0765c522eb0cd38a5be6216a4b859dcb90"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/coverm",
+      "app": "coverm",
+      "version_id": "0.7.0-r1",
+      "command": "taf-coverm",
+      "source": {
+        "commit": "1365cbd94811291cdc35ea20154300959b8164a7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/coverm/0.7.0-r1/rev-1/interface.cwl",
+        "sha256": "809237783b9a556a19cd813e73a4b6fe5eb19b6beefb7bfd2e6ff7ca6295beac",
+        "bytes": 1340786
+      },
+      "review": {
+        "path": "entries/bio/tools/coverm/0.7.0-r1/rev-1/review.json",
+        "sha256": "50fa0431ac1bec07f26562d470a08a14816a9c8e40a3de23d47ca63c779d755a"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/coverm",
+      "app": "coverm",
+      "version_id": "0.8.0-r2",
+      "command": "taf-coverm",
+      "source": {
+        "commit": "2b2d2385bd6d341e8554d73d75a273c94b6fbd50"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/coverm/0.8.0-r2/rev-1/interface.cwl",
+        "sha256": "2f62ab97987038afd7920f27ce03a3cd81be4d21ac477673dc7149d1a77e9c14",
+        "bytes": 2137193
+      },
+      "review": {
+        "path": "entries/bio/tools/coverm/0.8.0-r2/rev-1/review.json",
+        "sha256": "0fa962da5a36e8760d35d1041f368864c2e7df4e2eae9766343b209b70eecfee"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cpc2",
+      "app": "cpc2",
+      "version_id": "1.0.1-r1",
+      "command": "taf-cpc2",
+      "source": {
+        "commit": "007aff10f8cc9a28d09046aaf16f34cb372a3f34"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cpc2/1.0.1-r1/rev-1/interface.cwl",
+        "sha256": "eef3b5300eaffc4b15017df1c0a2a0912edd7bee8beea2ebe50f5cb08db760fe",
+        "bytes": 82258
+      },
+      "review": {
+        "path": "entries/bio/tools/cpc2/1.0.1-r1/rev-1/review.json",
+        "sha256": "2463e8cdab459df2649d8746c4b86ccd08ff26e1a6812e73ba62e3803b84540f"
       }
     },
     {
@@ -1502,6 +2722,66 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/cufflinks",
+      "app": "cufflinks",
+      "version_id": "2.2.1-r1",
+      "command": "taf-cufflinks",
+      "source": {
+        "commit": "df980626337cbf77b9c1588179ec1bc6b31f6194"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r1/rev-2/interface.cwl",
+        "sha256": "66709450f6d076ff2e8ef10d7fc1e417bb35f7ee721cef0e146dd1ad0719e9b7",
+        "bytes": 528734
+      },
+      "review": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r1/rev-2/review.json",
+        "sha256": "d47bffae6e646e4247b269c6cf1b9e9ac7e278a8011f11684b23b9390412a15c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cufflinks",
+      "app": "cufflinks",
+      "version_id": "2.2.1-r2",
+      "command": "taf-cufflinks",
+      "source": {
+        "commit": "1955211ea5f2e0bc82d0ca9f234524b7785aa3ca"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r2/rev-2/interface.cwl",
+        "sha256": "587a2d5904e33ee9ec435816e62ab133e7aeebb6a26034d537f51895a5a557b5",
+        "bytes": 557862
+      },
+      "review": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r2/rev-2/review.json",
+        "sha256": "14736311d28ac909bd81a852801f81c6152bcb556a3357c3bf19f43efa77731e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cufflinks",
+      "app": "cufflinks",
+      "version_id": "2.2.1-r3",
+      "command": "taf-cufflinks",
+      "source": {
+        "commit": "afcec5a489aa383b62c30bb0b8355e23f81c644f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r3/rev-2/interface.cwl",
+        "sha256": "76161ccffc5bba235e7d209606c1d440ebdc1c72cc30d674bb1c6e5a686b5ed4",
+        "bytes": 560849
+      },
+      "review": {
+        "path": "entries/bio/tools/cufflinks/2.2.1-r3/rev-2/review.json",
+        "sha256": "31c4b01dc5639bb72b1a0f403c487f261409c2e0e7d0c6b09bb245d211cfffc5"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/cutadapt",
       "app": "cutadapt",
       "version_id": "5.2-r1",
@@ -1582,6 +2862,566 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/dada2",
+      "app": "dada2",
+      "command": "taf-dada2",
+      "version_id": "1.40.0-r1",
+      "source": {
+        "commit": "942415067924df029b479e8af95178c36dc33bff"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dada2/1.40.0-r1/rev-1/interface.cwl",
+        "sha256": "e624d386afe4d6c00e4c70b6b865c10ef9e23ed9b3d50c43b05e9eb7b4e3dbeb",
+        "bytes": 106987
+      },
+      "review": {
+        "path": "entries/bio/tools/dada2/1.40.0-r1/rev-1/review.json",
+        "sha256": "89ae56bac20252042b60b095dd4314f8c0196506c7ffc943d3e7f58f49dfa797"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/das-tool",
+      "app": "das_tool",
+      "command": "taf-das_tool",
+      "version_id": "1.1.7-r1",
+      "source": {
+        "commit": "36bdb6fec194289b307e889efdec9254bc6931a6"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/das_tool/1.1.7-r1/rev-1/interface.cwl",
+        "sha256": "793434798bf8c34eb4e07da17b140c326dcfc036b552b8622afa4e9bb73563c4",
+        "bytes": 166894
+      },
+      "review": {
+        "path": "entries/bio/tools/das_tool/1.1.7-r1/rev-1/review.json",
+        "sha256": "8c265d7b09236cfcd0c275888a2455d4b206536dfe6089f0b0d97ce8516ffcd1"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/deepbgc",
+      "app": "deepbgc",
+      "command": "taf-deepbgc",
+      "version_id": "0.1.31-r1",
+      "source": {
+        "commit": "b085cacb78db8dea6f821b56751316224d7ff2d7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/deepbgc/0.1.31-r1/rev-1/interface.cwl",
+        "sha256": "152726b86017c3555485ceadcd25c011e071ebb58763b0e4bf943b5ac0edaacf",
+        "bytes": 204533
+      },
+      "review": {
+        "path": "entries/bio/tools/deepbgc/0.1.31-r1/rev-1/review.json",
+        "sha256": "e14c0435ba8e7166f0c9b452323e725e5b4d5be70267383bbf8f3e09f1e62037"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/deeptools",
+      "app": "deeptools",
+      "command": "taf-deeptools",
+      "version_id": "3.5.6-r1",
+      "source": {
+        "commit": "3c0703dd30c1920a5012928e94c0522c86526e26"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/deeptools/3.5.6-r1/rev-1/interface.cwl",
+        "sha256": "587909e189b94a553457c08685bcc27ccc3d8c5ff6d431f0a1386386fc0ca014",
+        "bytes": 763333
+      },
+      "review": {
+        "path": "entries/bio/tools/deeptools/3.5.6-r1/rev-1/review.json",
+        "sha256": "f277cbb9f45f4ed6f984ce564b9a7486e46a395839091eff97d80296dff1450f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/deeptools",
+      "app": "deeptools",
+      "command": "taf-deeptools",
+      "version_id": "4.0.0-r1",
+      "source": {
+        "commit": "4fc9497f1231978f44cea2f87235ad8e5baeba9e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/deeptools/4.0.0-r1/rev-1/interface.cwl",
+        "sha256": "a3020a73d8caf9f0707406fa61889fb7a19cddb55a88edcd47d0cafcf6d11e3c",
+        "bytes": 1133961
+      },
+      "review": {
+        "path": "entries/bio/tools/deeptools/4.0.0-r1/rev-1/review.json",
+        "sha256": "5a121602100e7cab793cef6eb4cc0baead774dd614a8859cf14ccc9aa8f0820d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/deepvariant",
+      "app": "deepvariant",
+      "command": "taf-deepvariant",
+      "version_id": "1.10.0-r2",
+      "source": {
+        "commit": "2c9f13004a3150ad5a901866456c3c306cd7a6a3"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/deepvariant/1.10.0-r2/rev-1/interface.cwl",
+        "sha256": "3de0b927bb9d17bc76ffca9c2f94e944ba5d65d86805c44d4c92eb4c6218e67a",
+        "bytes": 573341
+      },
+      "review": {
+        "path": "entries/bio/tools/deepvariant/1.10.0-r2/rev-1/review.json",
+        "sha256": "19d9e6e2713425497baa321adf1287b46fd198b88c644f40bb00b98e728fc200"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/delly",
+      "app": "delly",
+      "command": "taf-delly",
+      "version_id": "2.5.1-r1",
+      "source": {
+        "commit": "69fdf60c471d0374279473e0a5868917ee9ef140"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/delly/2.5.1-r1/rev-1/interface.cwl",
+        "sha256": "5713c806a0c8872a5fb9b152e099e8df541f40537e909addb5bd25fa99d6ca8e",
+        "bytes": 1126101
+      },
+      "review": {
+        "path": "entries/bio/tools/delly/2.5.1-r1/rev-1/review.json",
+        "sha256": "3a22df34d269377c33adb60670ee76e388f316063d39913af00c14047c6a9bbe"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/delly",
+      "app": "delly",
+      "command": "taf-delly",
+      "version_id": "2.6.0-r1",
+      "source": {
+        "commit": "6e139ac3930339bfc06b602b428e1465f584e078"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/delly/2.6.0-r1/rev-1/interface.cwl",
+        "sha256": "e7b63a3bca76c1275cab39698133374961e403740aa88a3de4d3a69cb60f4b77",
+        "bytes": 1499393
+      },
+      "review": {
+        "path": "entries/bio/tools/delly/2.6.0-r1/rev-1/review.json",
+        "sha256": "008e3beda7b004877ba32ba4ab28c3eeebaa1f359c1b338e9ef09ce7d8c0c9a8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/delly",
+      "app": "delly",
+      "command": "taf-delly",
+      "version_id": "2.7.0-r2",
+      "source": {
+        "commit": "0411c3a32722954a9c7f539dbb9e4774271329c4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/delly/2.7.0-r2/rev-1/interface.cwl",
+        "sha256": "0f26a729431128ac360652872c56e0c059d5c9bbee1b804cb8f5da4e2816a356",
+        "bytes": 1892667
+      },
+      "review": {
+        "path": "entries/bio/tools/delly/2.7.0-r2/rev-1/review.json",
+        "sha256": "c01a5df26603246ee677404858412c73fe3242573b9f61c258e42472ac9c7085"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/delly",
+      "app": "delly",
+      "command": "taf-delly",
+      "version_id": "2.8.1-r1",
+      "source": {
+        "commit": "0879a66a8576285a711db3b39ce9feacf6025e69"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/delly/2.8.1-r1/rev-1/interface.cwl",
+        "sha256": "a3fbc04731a63d54d7a3cf947b2a60253e60974424b1a3fcf7e7578ee3942bd6",
+        "bytes": 1951546
+      },
+      "review": {
+        "path": "entries/bio/tools/delly/2.8.1-r1/rev-1/review.json",
+        "sha256": "8a28ac9158e748bd5c11c5247e566925dde8d81d86bd9765145de4847ebd9b35"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.1-r1",
+      "source": {
+        "commit": "05c44a9a47524ab351cbef785af8f3549790b851"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.1-r1/rev-1/interface.cwl",
+        "sha256": "e48c5dd41b3af0156daefc4e9769f936cec0a26eaebc71f767edd6b7bf241d22",
+        "bytes": 1929781
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.1-r1/rev-1/review.json",
+        "sha256": "d11f613393efbf2a7b600d481e7b0a38f750df098256673dbf96a33c8114dcd9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.2-r1",
+      "source": {
+        "commit": "b84123d3ebf43221fc9d6922ba34a3cad900a60e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.2-r1/rev-1/interface.cwl",
+        "sha256": "1ae380c502b8d6e6c4a45c723a2ceeca2c0543f1e3a10015f6151ec01e227278",
+        "bytes": 2023113
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.2-r1/rev-1/review.json",
+        "sha256": "b496aa90aeb2f493ae5136c05e12613a337185bf78e096c430ba6ef18da05dcf"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.3-r1",
+      "source": {
+        "commit": "47b3756413f3a10d20485cbe1af4d64f7c221f47"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.3-r1/rev-1/interface.cwl",
+        "sha256": "4c216e0326f5bb4a36616120f0407fd1c708fad7420fe6eb114f9b6e89987ecd",
+        "bytes": 2318315
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.3-r1/rev-1/review.json",
+        "sha256": "2e7bd78c3d9e42ac788a1df85532e9661a253a4331aedc204ea22316707cd45a"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.4-r1",
+      "source": {
+        "commit": "22df76897d2bb3508be88598c69ecb018357fbf5"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.4-r1/rev-1/interface.cwl",
+        "sha256": "3ff4a9cbe6151d1393a2f12d70a2662c64694e9a65d2f60058fe5af6d285f6fe",
+        "bytes": 2555189
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.4-r1/rev-1/review.json",
+        "sha256": "3fa0d77490393526e634a4f3ba3c6a1fbc80d79446257b633cd11b4e3c464ca0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.5-r1",
+      "source": {
+        "commit": "a0016ad8b7411dce344832c343261fddbb7cdecf"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.5-r1/rev-1/interface.cwl",
+        "sha256": "9c431d73e2c900feed89a35c19d776b7c3046bb27f453c81f0facb66fa96fe0e",
+        "bytes": 2690508
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.5-r1/rev-1/review.json",
+        "sha256": "22af34b614c6087effa6af23032672990ce88e30fd6457a9a53c4e5c27e7096e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.7-r1",
+      "source": {
+        "commit": "54758afed8b3454706dcebbe02a858bd84f7c57d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.7-r1/rev-1/interface.cwl",
+        "sha256": "c36a03aaf16c68c9346219472f2f75d8a9772369ef00db827fa252d88cc3f731",
+        "bytes": 2927620
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.7-r1/rev-1/review.json",
+        "sha256": "fabc6053b3bc49b329e804e62b4739a9e5973b2724cee46f14fb827c78d093f7"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/diamond",
+      "app": "diamond",
+      "command": "taf-diamond",
+      "version_id": "2.2.8-r1",
+      "source": {
+        "commit": "0ee3dd0ccd72e1cf76dcb5b474bef2e8de1221b3"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/diamond/2.2.8-r1/rev-1/interface.cwl",
+        "sha256": "30d20feeca5f9141405a0b8d6b324731508fd521d854c12dcedfd1dc2620c070",
+        "bytes": 3149865
+      },
+      "review": {
+        "path": "entries/bio/tools/diamond/2.2.8-r1/rev-1/review.json",
+        "sha256": "02bd283e377bf24baba3204e5337b594c8c05fcd022ba170fe11b7f4d5e1ef47"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dorado",
+      "app": "dorado",
+      "command": "taf-dorado",
+      "version_id": "2.0.1-r1",
+      "source": {
+        "commit": "ca75c0390df8a9bebdef328d31cd7de3d660ec5d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dorado/2.0.1-r1/rev-1/interface.cwl",
+        "sha256": "583848ca89dd8b60f8aaae833e7c5a7e7a75a148c55f410a235e774a1f36f9c4",
+        "bytes": 991390
+      },
+      "review": {
+        "path": "entries/bio/tools/dorado/2.0.1-r1/rev-1/review.json",
+        "sha256": "17e0d3f5810235be4961f15a2cc706e2b2d1f7a3b117bab4f467289630df1049"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dorado",
+      "app": "dorado",
+      "command": "taf-dorado",
+      "version_id": "2.1.0-r1",
+      "source": {
+        "commit": "6f206b630565f68c41d54a5ce7e65ae1f7a0f412"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dorado/2.1.0-r1/rev-1/interface.cwl",
+        "sha256": "2779384e1dfa4d37f57c467186e0bb70684c0f1a6719b75571cbbc2057e26352",
+        "bytes": 1045696
+      },
+      "review": {
+        "path": "entries/bio/tools/dorado/2.1.0-r1/rev-1/review.json",
+        "sha256": "d9ce7dfc4e4e6cc5a835323f730910cef3289a9215c29f01137e62a59d12bf04"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dorado",
+      "app": "dorado",
+      "command": "taf-dorado",
+      "version_id": "2.1.1-r1",
+      "source": {
+        "commit": "976e9e1fdc3e3e75dfdb4da3a569834d0809fa66"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dorado/2.1.1-r1/rev-1/interface.cwl",
+        "sha256": "c9219075e95ef40f65de4129318ce9e5f20ad61de5f3153042896610ee906437",
+        "bytes": 1066684
+      },
+      "review": {
+        "path": "entries/bio/tools/dorado/2.1.1-r1/rev-1/review.json",
+        "sha256": "3bfb3301ff8a47bbd12d1f0e096af6968820d8201bb043dc938fc0c4eb580c91"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dorado",
+      "app": "dorado",
+      "command": "taf-dorado",
+      "version_id": "2.1.2-r1",
+      "source": {
+        "commit": "4fe8ae12ef1042867dba7ac99114230f01c983f8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dorado/2.1.2-r1/rev-1/interface.cwl",
+        "sha256": "035b1125a568aff6e6a067db0e12a4db03eac509136c66e317f6f3fd555b3f4e",
+        "bytes": 1392877
+      },
+      "review": {
+        "path": "entries/bio/tools/dorado/2.1.2-r1/rev-1/review.json",
+        "sha256": "9fb4d18c448431aaad440016c8d4f6262f977877d76e223e37d12371a9dbbf8c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dorado",
+      "app": "dorado",
+      "command": "taf-dorado",
+      "version_id": "2.1.2-r2",
+      "source": {
+        "commit": "af3e202f888b1154553cd22ce6c9c8e8223a8676"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/dorado/2.1.2-r2/rev-1/interface.cwl",
+        "sha256": "7b20f03b80a60494129731283a93f59493fe1ac1f2fc69d0ca64811db374e78a",
+        "bytes": 1402018
+      },
+      "review": {
+        "path": "entries/bio/tools/dorado/2.1.2-r2/rev-1/review.json",
+        "sha256": "86926cdcf0f166a2f64eedac1715b9e4298590d28c659808ddc256c872ebd9df"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/doubletdetection",
+      "app": "doubletdetection",
+      "command": "taf-doubletdetection",
+      "version_id": "4.3.0.post1-r1",
+      "source": {
+        "commit": "1f2c80f2678cfbcd81403c20cca9e6b72dac18fa"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/doubletdetection/4.3.0.post1-r1/rev-1/interface.cwl",
+        "sha256": "d7d2e8c70f80dd31521f0acfca9747875ce047c30a51a0af6011997d9b429cb6",
+        "bytes": 99794
+      },
+      "review": {
+        "path": "entries/bio/tools/doubletdetection/4.3.0.post1-r1/rev-1/review.json",
+        "sha256": "225a07e2cedc56243ce5467528e69717a604b0823fe8e9ab9027e7e04cd6619c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/drep",
+      "app": "drep",
+      "command": "taf-drep",
+      "version_id": "3.4.2-r1",
+      "source": {
+        "commit": "026dae1cc1bbc7d3466512b1307d710897414246"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/drep/3.4.2-r1/rev-1/interface.cwl",
+        "sha256": "a3fb80b3422d7f9953ad9520f16466d5dd259504cef10495123ddf3abc588485",
+        "bytes": 326109
+      },
+      "review": {
+        "path": "entries/bio/tools/drep/3.4.2-r1/rev-1/review.json",
+        "sha256": "8f26bec4e85a380689ec26c59bb265b9d77fb67de30e07dc87dc1cc38437ce98"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/drep",
+      "app": "drep",
+      "command": "taf-drep",
+      "version_id": "4.0.3-r1",
+      "source": {
+        "commit": "2224e413b5ffc4a37298fee67dfc09a9bfa6ac99"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/drep/4.0.3-r1/rev-1/interface.cwl",
+        "sha256": "3f94bca3552d486524d725e7597f15e7792c194ecebb869dd7bb92515d57807b",
+        "bytes": 436455
+      },
+      "review": {
+        "path": "entries/bio/tools/drep/4.0.3-r1/rev-1/review.json",
+        "sha256": "e4e75bb4c35907c3a38532e6c368a2462d5e25e96979e9024a4722138f216469"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/dssp",
+      "app": "dssp",
+      "command": "taf-dssp",
+      "version_id": "4.6.1-r1",
+      "source": {
+        "commit": "42b95ab27b5b7290d9fdebbd3b0d79882f627b41"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/dssp/4.6.1-r1/rev-2/interface.cwl",
+        "sha256": "e650c433bbc484a1149a0c8afa27bc6befecba5d335cf69c3c32889d2d2a5f1b",
+        "bytes": 212075
+      },
+      "review": {
+        "path": "entries/bio/tools/dssp/4.6.1-r1/rev-2/review.json",
+        "sha256": "1f6b15f47a01496eecc0299217af30a5cc4ed8620c030eac321d06cea1d9d7aa"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/edta",
+      "app": "edta",
+      "command": "taf-edta",
+      "version_id": "2.3.0-r1",
+      "source": {
+        "commit": "f04af76e9a7b8724d6b8aacaf3ee5f513e4007cb"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/edta/2.3.0-r1/rev-1/interface.cwl",
+        "sha256": "cd3a6ccbf50f5cd73b679a8174e3e396aac2a0e8a5e0cc53434788a602437834",
+        "bytes": 148569
+      },
+      "review": {
+        "path": "entries/bio/tools/edta/2.3.0-r1/rev-1/review.json",
+        "sha256": "c6b1cf0028b2b28689596a15e8557b780e673c7505392771c44e5bdc7105a5f5"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/edta",
+      "app": "edta",
+      "command": "taf-edta",
+      "version_id": "2.3.0-r2",
+      "source": {
+        "commit": "2f007933135a2a0a55e594e1db3bb6c5616a92a2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/edta/2.3.0-r2/rev-1/interface.cwl",
+        "sha256": "26c3bafa2f1889ae5a8fc75bfd52bcd9e6edaccb9c9e5923f2931ebafc7803cf",
+        "bytes": 148749
+      },
+      "review": {
+        "path": "entries/bio/tools/edta/2.3.0-r2/rev-1/review.json",
+        "sha256": "a12392754667020ad103dda56fdfc2299cba92796f475d60a3b8939d5832e205"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/effectorp",
       "app": "effectorp",
       "command": "taf-effectorp",
@@ -1599,6 +3439,166 @@
       "review": {
         "path": "entries/bio/tools/effectorp/3.0-r1/rev-1/review.json",
         "sha256": "0bbd988015f2c5e269fed581db6b31cb29b76d8100e6d4af29966185df5b22f2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/eggnog-mapper",
+      "app": "eggnog-mapper",
+      "command": "taf-eggnog-mapper",
+      "version_id": "2.1.15-r1",
+      "source": {
+        "commit": "941fa5c0092aedd2466b68aff2f2523acc0df3e3"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/eggnog-mapper/2.1.15-r1/rev-2/interface.cwl",
+        "sha256": "7c5403746a8f128caf65ed2192ad49a2c41c21667edfb5b924bbbf1b9cda648c",
+        "bytes": 606693
+      },
+      "review": {
+        "path": "entries/bio/tools/eggnog-mapper/2.1.15-r1/rev-2/review.json",
+        "sha256": "303e3a3c694c0eeb733116eebcf33fd22423da7eb10479427d97d958056a8590"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/enrichment-r",
+      "app": "enrichment-r",
+      "command": "taf-enrichment-r",
+      "version_id": "0.1.0-r1",
+      "source": {
+        "commit": "8e88e03bb0e5f39e1aec6e5baa4a1248ed8133da"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/enrichment-r/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "03f2e0983e8fa4e13b15799f537e37fdd0d11a984bb9636ca2b42024a3c5cffa",
+        "bytes": 143287
+      },
+      "review": {
+        "path": "entries/bio/tools/enrichment-r/0.1.0-r1/rev-1/review.json",
+        "sha256": "4bd6785811e90abe5f9964922412ca78c1e57aa992a947cccdec0e2b8199637c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/esm-fold",
+      "app": "esm-fold",
+      "command": "taf-esm-fold",
+      "version_id": "2.0.0-r1",
+      "source": {
+        "commit": "8f56a8a142975e29053ce34052c3969871c583a2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r1/rev-1/interface.cwl",
+        "sha256": "86c578effb117fd8bd4861d04c7cecd923a46e015f6f6bd2a4fdb8f3e866798e",
+        "bytes": 108676
+      },
+      "review": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r1/rev-1/review.json",
+        "sha256": "eb38c4b770b1cb381e6d6713f7d89f808acc4aa41066878c1eab5fa0fc8c5e15"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/esm-fold",
+      "app": "esm-fold",
+      "command": "taf-esm-fold",
+      "version_id": "2.0.0-r2",
+      "source": {
+        "commit": "fc59f209b24d6839c215cf8528a3cf94a95f3e0c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r2/rev-1/interface.cwl",
+        "sha256": "90a88af72ed547d2e1d315140d7d6f313983d387f344625c823ca75760a37f0b",
+        "bytes": 116724
+      },
+      "review": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r2/rev-1/review.json",
+        "sha256": "d3e2e16dcd2c2a11ef0af73a21430e6b787dcc1610ae781d221744649dccb2e1"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/esm-fold",
+      "app": "esm-fold",
+      "command": "taf-esm-fold",
+      "version_id": "2.0.0-r3",
+      "source": {
+        "commit": "f04d581bdd9814f4af919436b22c26367cdb4eab"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r3/rev-1/interface.cwl",
+        "sha256": "2dab58d224004a1ca8cba1a313694e9408c75e5639bb036753c723da2099637f",
+        "bytes": 116774
+      },
+      "review": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r3/rev-1/review.json",
+        "sha256": "759fef40421a96bf261cddf1931bb42ab80077183ebd6e61f70c9c3cdbd9d056"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/esm-fold",
+      "app": "esm-fold",
+      "command": "taf-esm-fold",
+      "version_id": "2.0.0-r4",
+      "source": {
+        "commit": "bea52c5f000f73b9c69214bc08c808bbe335c93a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r4/rev-2/interface.cwl",
+        "sha256": "17ee32f1b9a13c92c15cd5c54762528de8f64f38c26a2de5dc176f8aedb1bc8d",
+        "bytes": 175809
+      },
+      "review": {
+        "path": "entries/bio/tools/esm-fold/2.0.0-r4/rev-2/review.json",
+        "sha256": "9b63ebc68e28b82879d87e9a856f492b88b1de9bac860565c201b3a12a47245d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/evidencemodeler",
+      "app": "evidencemodeler",
+      "command": "taf-evidencemodeler",
+      "version_id": "2.1.0-r1",
+      "source": {
+        "commit": "c457d115d6d4e13ee4c495f603f30eac64974a2c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/evidencemodeler/2.1.0-r1/rev-1/interface.cwl",
+        "sha256": "d8c7dba302f8d633becf1ba5433cf6dcc57ddf239df7617eba8a4b52360d62ba",
+        "bytes": 1057339
+      },
+      "review": {
+        "path": "entries/bio/tools/evidencemodeler/2.1.0-r1/rev-1/review.json",
+        "sha256": "502ebbfb9a6d38646903dc336c88420b841f90fac1e4ff1f40cbff0d3bc8af3f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/evidencemodeler",
+      "app": "evidencemodeler",
+      "command": "taf-evidencemodeler",
+      "version_id": "2.1.0-r2",
+      "source": {
+        "commit": "e4cb9b248fdae1080827f9488586b352b38a22a0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/evidencemodeler/2.1.0-r2/rev-1/interface.cwl",
+        "sha256": "3fd796fad0340ae5bde9967b8d11e1392847d13e3f0d6f9fcb475c1704692c5a",
+        "bytes": 1061544
+      },
+      "review": {
+        "path": "entries/bio/tools/evidencemodeler/2.1.0-r2/rev-1/review.json",
+        "sha256": "59c05ebf24d50a95af56bcebf5970210597dc05a3600e9d9ab201b315c5aec44"
       }
     },
     {
@@ -1782,6 +3782,206 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/fastqc",
+      "app": "fastqc",
+      "command": "taf-fastqc",
+      "version_id": "0.12.1-r1",
+      "source": {
+        "commit": "b2d0f73557f33386000c2d80428a20054192102e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fastqc/0.12.1-r1/rev-1/interface.cwl",
+        "sha256": "94106a7f38317133d803478a95778f430cdb332130e0f7e28ceed58eac7140a7",
+        "bytes": 271012
+      },
+      "review": {
+        "path": "entries/bio/tools/fastqc/0.12.1-r1/rev-1/review.json",
+        "sha256": "507f709d2dd82542a57b985eb37a329d915c4750d1db006f2bc64823f5750cf2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastqc",
+      "app": "fastqc",
+      "command": "taf-fastqc",
+      "version_id": "0.13.0-r1",
+      "source": {
+        "commit": "57a097605849f4202377b64a8da63edad5aecc1f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fastqc/0.13.0-r1/rev-1/interface.cwl",
+        "sha256": "3f82605188aa3424b26fc551df2ddbc6ccd9b9cc380efa47456ae92a3bb6d1a0",
+        "bytes": 322635
+      },
+      "review": {
+        "path": "entries/bio/tools/fastqc/0.13.0-r1/rev-1/review.json",
+        "sha256": "6c929174e22222170086fab53eb1c080609dff0f7c253582cf45cba4cc0d8d80"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fasttree",
+      "app": "fasttree",
+      "command": "taf-fasttree",
+      "version_id": "2.2.0-r1",
+      "source": {
+        "commit": "5fce41b024263915c1c1ee2c744e68596d3383e8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fasttree/2.2.0-r1/rev-1/interface.cwl",
+        "sha256": "70842a3b83e41b941a7efdccdff1018e4139e73a23218ec3caf56db99f2ab234",
+        "bytes": 992420
+      },
+      "review": {
+        "path": "entries/bio/tools/fasttree/2.2.0-r1/rev-1/review.json",
+        "sha256": "e3d51d84bd26efed8a90a6ebcc01a91b674750cef3df2ac50dd2bd85493592bb"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/filtlong",
+      "app": "filtlong",
+      "command": "taf-filtlong",
+      "version_id": "0.3.1-r1",
+      "source": {
+        "commit": "acd149e0a9f749d255ffdecb2f8d08fed71586a9"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/filtlong/0.3.1-r1/rev-1/interface.cwl",
+        "sha256": "46e40bd603d9dfca18b824bd7c34b36573a3de079453c54ea5eadff72af5e5bb",
+        "bytes": 279667
+      },
+      "review": {
+        "path": "entries/bio/tools/filtlong/0.3.1-r1/rev-1/review.json",
+        "sha256": "1bc48721112c0b84d7e41e88b2439d1a4636a6b3a6091d68e2f1dd4e64c9f11d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/flye",
+      "app": "flye",
+      "command": "taf-flye",
+      "version_id": "2.9.6-r1",
+      "source": {
+        "commit": "f02d1c4d13ca038a864215b3f534a046acc400c2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/flye/2.9.6-r1/rev-1/interface.cwl",
+        "sha256": "b22a2f0fab23971aeb01b866662125019403a44721c3c3d4824b6ffaf377688a",
+        "bytes": 442969
+      },
+      "review": {
+        "path": "entries/bio/tools/flye/2.9.6-r1/rev-1/review.json",
+        "sha256": "7eca1539229e14e49c38625feb8fd280fce258eb7c5676dba86674dcaa2bb36d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/foldseek",
+      "app": "foldseek",
+      "command": "taf-foldseek",
+      "version_id": "10-r1",
+      "source": {
+        "commit": "92cb2137e8924d0d724c0f120312984cfe1216ed"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/foldseek/10-r1/rev-2/interface.cwl",
+        "sha256": "3949785c45d0cca6f5372a0141424e013b1a6356fe80395831f2539a72264e59",
+        "bytes": 9458756
+      },
+      "review": {
+        "path": "entries/bio/tools/foldseek/10-r1/rev-2/review.json",
+        "sha256": "4d530393c0296d216e7675f17e697958c605c3793d87e3715d126ed32c175b24"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/foldseek",
+      "app": "foldseek",
+      "command": "taf-foldseek",
+      "version_id": "10-r2",
+      "source": {
+        "commit": "4f7afdb98cc11780baabdc9bf2a3be41fee64daf"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/foldseek/10-r2/rev-2/interface.cwl",
+        "sha256": "a62d1a81c46f25abbe5aad91d8b440cb1743ba6907052d15356c09ebf752e2f2",
+        "bytes": 9458845
+      },
+      "review": {
+        "path": "entries/bio/tools/foldseek/10-r2/rev-2/review.json",
+        "sha256": "8185c6b8e1d88d20b59998d5ab037567599351be6c3aa4aa651432bf47fea60d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fpocket",
+      "app": "fpocket",
+      "command": "taf-fpocket",
+      "version_id": "4.2.3-r1",
+      "source": {
+        "commit": "54f39db68ebe68874091c01eedf7f7a31e480ec7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fpocket/4.2.3-r1/rev-1/interface.cwl",
+        "sha256": "c7bd6a50ba75338327335cb3abab4ddd85279cfaf523f7821a21eddf01dadf11",
+        "bytes": 359348
+      },
+      "review": {
+        "path": "entries/bio/tools/fpocket/4.2.3-r1/rev-1/review.json",
+        "sha256": "95ef9e740752d60d1e46deb6ed6f812f0293efa72921c9e4a5f52a3ae950a8ed"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/freebayes",
+      "app": "freebayes",
+      "command": "taf-freebayes",
+      "version_id": "1.3.10-r1",
+      "source": {
+        "commit": "3d22f01bd3d0871099dc5a3d2719922d989c85c1"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/freebayes/1.3.10-r1/rev-1/interface.cwl",
+        "sha256": "5b2bec842874bf2a14118d4aba18ec93c00edab150549d838e2109a0e940e1eb",
+        "bytes": 750970
+      },
+      "review": {
+        "path": "entries/bio/tools/freebayes/1.3.10-r1/rev-1/review.json",
+        "sha256": "7ee0568895c5ad039e060001f3b9abe1bd733b8d8fe185f33730952a2575589d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/freebayes",
+      "app": "freebayes",
+      "command": "taf-freebayes",
+      "version_id": "1.3.10-r2",
+      "source": {
+        "commit": "735b484349234d20c65160b6c86b2c12d685f069"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/freebayes/1.3.10-r2/rev-1/interface.cwl",
+        "sha256": "398eb1336eda607f32a9ba02bbb1bb85ad75a789e9533dd7b2470e38f8d6da66",
+        "bytes": 757036
+      },
+      "review": {
+        "path": "entries/bio/tools/freebayes/1.3.10-r2/rev-1/review.json",
+        "sha256": "7b655d98ef7e1f4e2fe0b7376d0fc6b1b9e493832472f4ddc7483dc8cebc799e"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/freesasa",
       "app": "freesasa",
       "command": "taf-freesasa",
@@ -1799,6 +3999,106 @@
       "review": {
         "path": "entries/bio/tools/freesasa/2.1.3-r1/rev-1/review.json",
         "sha256": "722633fa7e27ed1965679979a7cdf65f057d4784ccf414db3c337922444a11da"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gatk",
+      "app": "gatk",
+      "command": "taf-gatk",
+      "version_id": "4.6.2.0-r1",
+      "source": {
+        "commit": "1d210d3238057e9b7ea081b4dcd9f9e66245630e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gatk/4.6.2.0-r1/rev-1/interface.cwl",
+        "sha256": "75e0ed90357a30393f3a73850b79a66b7169833dc6f3b5c32c9b4b2c304fa446",
+        "bytes": 11087508
+      },
+      "review": {
+        "path": "entries/bio/tools/gatk/4.6.2.0-r1/rev-1/review.json",
+        "sha256": "1228dc70077cb33aabdf3f560e2912685b9c7e5073c84e05850b6b71ef279a52"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gatk",
+      "app": "gatk",
+      "command": "taf-gatk",
+      "version_id": "4.6.2.0-r2",
+      "source": {
+        "commit": "7d9deb9d44d85fa4c8cd580571fcfdcdbdd4bd82"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gatk/4.6.2.0-r2/rev-1/interface.cwl",
+        "sha256": "c86fa6e0392379790d795732b9d1cac6cf6cb37dbcfa7370c2735cc0e51937fd",
+        "bytes": 11097405
+      },
+      "review": {
+        "path": "entries/bio/tools/gatk/4.6.2.0-r2/rev-1/review.json",
+        "sha256": "ba1d2aec5ef0301b241cc6f26d43a309391f393a3a06e0ef0524df1d08a568f6"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gatk",
+      "app": "gatk",
+      "command": "taf-gatk",
+      "version_id": "4.7.0.0-r1",
+      "source": {
+        "commit": "9dd30c6d5c6b971249944db807d6372048226029"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gatk/4.7.0.0-r1/rev-1/interface.cwl",
+        "sha256": "5e371ab26bf8c9e26261f1fb56d1770aadc94d14c06a71265df80ed84ec8d67e",
+        "bytes": 11171215
+      },
+      "review": {
+        "path": "entries/bio/tools/gatk/4.7.0.0-r1/rev-1/review.json",
+        "sha256": "6871fc001b04503fec8217ddea9037612445e1291896001edc6a62be2a968cd3"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gemmi",
+      "app": "gemmi",
+      "command": "taf-gemmi",
+      "version_id": "0.7.5-r1",
+      "source": {
+        "commit": "c8df306b41f50db72a5f6e566e1a30d1ba263623"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gemmi/0.7.5-r1/rev-1/interface.cwl",
+        "sha256": "d5f73b44c4419ae31a38780d2cf878d8b02e14648010a3760cd5cb86129deb6d",
+        "bytes": 1344850
+      },
+      "review": {
+        "path": "entries/bio/tools/gemmi/0.7.5-r1/rev-1/review.json",
+        "sha256": "150128778fcf4143ddc73132c9a36d6e3579b8afec722259a2f820b4a42b4849"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/genomescope",
+      "app": "genomescope",
+      "command": "taf-genomescope",
+      "version_id": "2.1.0-r1",
+      "source": {
+        "commit": "9544eba68cdd9d259253f8d990eb1a1b02e5a9f6"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/genomescope/2.1.0-r1/rev-1/interface.cwl",
+        "sha256": "8f2734410fdf83ffefecc727966184cd5ce2791ee3ccdd8536e2d83998e6fe94",
+        "bytes": 165988
+      },
+      "review": {
+        "path": "entries/bio/tools/genomescope/2.1.0-r1/rev-1/review.json",
+        "sha256": "984fcdce03ae00c280af797f65f4b95db681ea98953ee8fd148a9ac5a9d71788"
       }
     },
     {
@@ -1842,6 +4142,26 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/gfatools",
+      "app": "gfatools",
+      "command": "taf-gfatools",
+      "version_id": "0.5.5-r1",
+      "source": {
+        "commit": "573a67fb931f0a5f1930bd0cbcf3b644b67b292f"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/gfatools/0.5.5-r1/rev-1/interface.cwl",
+        "sha256": "cdcd5aee72e184d350279bcacfc92ca5704b93b73d8db55ff696918b3ee961ed",
+        "bytes": 465988
+      },
+      "review": {
+        "path": "entries/bio/tools/gfatools/0.5.5-r1/rev-1/review.json",
+        "sha256": "e1b82cb828d020f197edf15258c3d205afbd4f0da153061882b9d499163e3c5e"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/gffread",
       "app": "gffread",
       "command": "taf-gffread",
@@ -1859,6 +4179,46 @@
       "review": {
         "path": "entries/bio/tools/gffread/0.12.9-r1/rev-1/review.json",
         "sha256": "c77a808bb3d71a944022332bdfc568f30bb51a3607e521549b7c796b16972d40"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gget",
+      "app": "gget",
+      "command": "taf-gget",
+      "version_id": "0.30.8-r1",
+      "source": {
+        "commit": "22a63b001f7b5192283d9e3c3b7c698cf749b346"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/gget/0.30.8-r1/rev-1/interface.cwl",
+        "sha256": "4fca4296b742f70a9d2330bf72d898c6e77d06258ef856e8aacb7b12760b64dc",
+        "bytes": 772309
+      },
+      "review": {
+        "path": "entries/bio/tools/gget/0.30.8-r1/rev-1/review.json",
+        "sha256": "ec591b27298f637ff4d19e6f2705c5a64635a0c83197c04ff432474d7e6a2d59"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gget",
+      "app": "gget",
+      "command": "taf-gget",
+      "version_id": "0.30.8-r2",
+      "source": {
+        "commit": "37684209b6c684822e6e2c57f6f74ab067fb1caa"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/gget/0.30.8-r2/rev-1/interface.cwl",
+        "sha256": "eea7c29c52d76629cbb5448476ce2ef7c95cb395f5fec47e6af891e9cb938338",
+        "bytes": 798870
+      },
+      "review": {
+        "path": "entries/bio/tools/gget/0.30.8-r2/rev-1/review.json",
+        "sha256": "c85a28a9e2d2301a2aa6d28709176a40acf0ed7fb7f724687d79bae7d13902b6"
       }
     },
     {
@@ -1959,6 +4319,166 @@
       "review": {
         "path": "entries/bio/tools/goatools/1.6.9-r1/rev-1/review.json",
         "sha256": "018a3460e3f7f84adbea7400389657a836b9fc53cd781b00e37d5048dc54be80"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gtdbtk",
+      "app": "gtdbtk",
+      "command": "taf-gtdbtk",
+      "version_id": "2.7.2-r1",
+      "source": {
+        "commit": "33432a9ca0b33d9a0ff3c5d52aaecd975762d109"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/gtdbtk/2.7.2-r1/rev-2/interface.cwl",
+        "sha256": "6eb416a30feb52f05eb067a3644572a3b1d2f9c2abe86d55ddd0c0dd073f7f20",
+        "bytes": 495863
+      },
+      "review": {
+        "path": "entries/bio/tools/gtdbtk/2.7.2-r1/rev-2/review.json",
+        "sha256": "8b14f075ff81781448d5af0de469e04a1f17a9cccb4f48f9aa6c6f1f78559295"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gtdbtk",
+      "app": "gtdbtk",
+      "command": "taf-gtdbtk",
+      "version_id": "2.8.0-r1",
+      "source": {
+        "commit": "f2f0077b8d13a5c29bef7792978a337dc1f91f23"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/gtdbtk/2.8.0-r1/rev-2/interface.cwl",
+        "sha256": "f3829d4fcdb939e770ce31281d9747e1fddad65e6f7479a214093ab1032fabf9",
+        "bytes": 530103
+      },
+      "review": {
+        "path": "entries/bio/tools/gtdbtk/2.8.0-r1/rev-2/review.json",
+        "sha256": "b2cf7308f1f70d4365709fc91c74682683bd3bdaae7bed1569627495f4f723de"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/haphic",
+      "app": "haphic",
+      "command": "taf-haphic",
+      "version_id": "1.0.7-r1",
+      "source": {
+        "commit": "0eb9165b24bcce5762a9649c3ac31476dbdafb0f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/haphic/1.0.7-r1/rev-1/interface.cwl",
+        "sha256": "83dcfaba5fbce4890f0368f68f76c8a1d3eab2c84a041e5ca6c15f4f90c422f9",
+        "bytes": 804288
+      },
+      "review": {
+        "path": "entries/bio/tools/haphic/1.0.7-r1/rev-1/review.json",
+        "sha256": "fd39fced97c33a67d248c52704c4da8f2e6416e7166d4c1b465331f499b50285"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/haphic",
+      "app": "haphic",
+      "command": "taf-haphic",
+      "version_id": "1.0.7-r2",
+      "source": {
+        "commit": "712597c6a9f0ea65e656a883e8c4cb103b52a0d5"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/haphic/1.0.7-r2/rev-1/interface.cwl",
+        "sha256": "08f0ae811feb06a5c40d4c91f05b0d21de1ca3c361cbf4e1ce578faa911acb0f",
+        "bytes": 842744
+      },
+      "review": {
+        "path": "entries/bio/tools/haphic/1.0.7-r2/rev-1/review.json",
+        "sha256": "b327826b7449c3ad7caa404e9a231cec30fce7646722d34c2d890231f8e259dc"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/hicexplorer",
+      "app": "hicexplorer",
+      "command": "taf-hicexplorer",
+      "version_id": "3.7.6-r1",
+      "source": {
+        "commit": "70db7f1d5471080c8b7f508d4c90def12b7850fa"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/hicexplorer/3.7.6-r1/rev-1/interface.cwl",
+        "sha256": "32e71a88e560b62d8dad0aa212bbd5a3277b7bdd2955b3a2a5d8c16a72501df0",
+        "bytes": 1001236
+      },
+      "review": {
+        "path": "entries/bio/tools/hicexplorer/3.7.6-r1/rev-1/review.json",
+        "sha256": "42bc6810aa2695ebd764eaff7f292b6ada654ea27823ac742acce333b073b5b3"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/hicexplorer",
+      "app": "hicexplorer",
+      "command": "taf-hicexplorer",
+      "version_id": "3.7.6-r2",
+      "source": {
+        "commit": "33c1e2d78e16545ad2688bf2612f0c14851803bc"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/hicexplorer/3.7.6-r2/rev-1/interface.cwl",
+        "sha256": "3bda65140fe9ff24663d7d3331177f5aed0ed878e0bd864bb5abbf0455cb4e97",
+        "bytes": 1009376
+      },
+      "review": {
+        "path": "entries/bio/tools/hicexplorer/3.7.6-r2/rev-1/review.json",
+        "sha256": "32ede5eab7be11801b5172ff8085da8bf9b5ddef2bac233e2bb46c801d3a0c69"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/hifiasm",
+      "app": "hifiasm",
+      "command": "taf-hifiasm",
+      "version_id": "0.25.0-r1",
+      "source": {
+        "commit": "ad2762240ebda048a8148ff8ccb2668d41e87c6e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/hifiasm/0.25.0-r1/rev-1/interface.cwl",
+        "sha256": "73700c8ece66ab619daada9e85789c2fb9ea944fba836cb733f9ca192aaf4755",
+        "bytes": 135570
+      },
+      "review": {
+        "path": "entries/bio/tools/hifiasm/0.25.0-r1/rev-1/review.json",
+        "sha256": "de8d161876c0362bf4ca66ac7bfc11d82ef0fd3b3120ea29e31ca4c2c0591a9d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/hifiasm",
+      "app": "hifiasm",
+      "command": "taf-hifiasm",
+      "version_id": "0.25.0-r2",
+      "source": {
+        "commit": "a528e4e9a51f104d486c9c0660118601aea7abac"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/hifiasm/0.25.0-r2/rev-1/interface.cwl",
+        "sha256": "d73319d7a22f8bd92c67f2988d864ca6f6b709459fe60f46570c99b3ad962e8b",
+        "bytes": 135570
+      },
+      "review": {
+        "path": "entries/bio/tools/hifiasm/0.25.0-r2/rev-1/review.json",
+        "sha256": "3b45fa63b0239cad74582cc92e50c699edfaa715905dfbb7297fd1e415932718"
       }
     },
     {

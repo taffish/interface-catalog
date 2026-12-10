@@ -1,0 +1,2252 @@
+[
+  {
+    "repository": "https://github.com/taffish/bam-qc-flow",
+    "app": "bam-qc-flow",
+    "hub_path": "bio/flows/bam-qc-flow",
+    "command": "taf-bam-qc-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "f6020a8027a26279fde6689af537e7f0a3968d63"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bam-qc-flow",
+    "app": "bam-qc-flow",
+    "hub_path": "bio/flows/bam-qc-flow",
+    "command": "taf-bam-qc-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "27741bad81874b8762b76545520a40a516b87b34"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blast-flow",
+    "app": "blast-flow",
+    "hub_path": "bio/flows/blast-flow",
+    "command": "taf-blast-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "f0f296461274a139e066de4948f8d7a3d2e76d8f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blast-flow",
+    "app": "blast-flow",
+    "hub_path": "bio/flows/blast-flow",
+    "command": "taf-blast-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "3b5f0189e17dcfea59dc3878beda5edceb9a2c67"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blast-flow",
+    "app": "blast-flow",
+    "hub_path": "bio/flows/blast-flow",
+    "command": "taf-blast-flow",
+    "version_id": "0.3.0-r1",
+    "source": {
+      "commit": "d947d850f05f0127f75be0b7f4693a4462e97a64"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/ngs-qc-flow",
+    "app": "ngs-qc-flow",
+    "hub_path": "bio/flows/ngs-qc-flow",
+    "command": "taf-ngs-qc-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "b77cabebedad9ac13266a2916f6fbea494e2cee1"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/ngs-qc-flow",
+    "app": "ngs-qc-flow",
+    "hub_path": "bio/flows/ngs-qc-flow",
+    "command": "taf-ngs-qc-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "e37c8603960ecd5d317e5ca825f17d48a0fbe913"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/ngs-qc-flow",
+    "app": "ngs-qc-flow",
+    "hub_path": "bio/flows/ngs-qc-flow",
+    "command": "taf-ngs-qc-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "7521db5229ddcfa28a286bf4096f4788b7d350aa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/phylogeny-flow",
+    "app": "phylogeny-flow",
+    "hub_path": "bio/flows/phylogeny-flow",
+    "command": "taf-phylogeny-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "1703623000ece9a1f53cdca4585ff598badcabc6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/phylogeny-flow",
+    "app": "phylogeny-flow",
+    "hub_path": "bio/flows/phylogeny-flow",
+    "command": "taf-phylogeny-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "26c89aa7c51e24cf39d728179d6805b45c6d8507"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-standard-flow",
+    "app": "rnaseq-standard-flow",
+    "hub_path": "bio/flows/rna-seq/rnaseq-standard-flow",
+    "command": "taf-rnaseq-standard-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "c8cce618620ccbe4cfa2561dc9e428878dee1623"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-standard-flow",
+    "app": "rnaseq-standard-flow",
+    "hub_path": "bio/flows/rna-seq/rnaseq-standard-flow",
+    "command": "taf-rnaseq-standard-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "448273268746a24fc158c905b2a3343fa39fc3fa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-standard-flow",
+    "app": "rnaseq-standard-flow",
+    "hub_path": "bio/flows/rna-seq/rnaseq-standard-flow",
+    "command": "taf-rnaseq-standard-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "0f126229db8a735b32d49186404b30b616acded4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-standard-flow",
+    "app": "rnaseq-standard-flow",
+    "hub_path": "bio/flows/rna-seq/rnaseq-standard-flow",
+    "command": "taf-rnaseq-standard-flow",
+    "version_id": "0.2.0-r2",
+    "source": {
+      "commit": "ff45a77327d94ef1f8d0e59e6c33013ac8d9ff47"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-standard-flow",
+    "app": "rnaseq-standard-flow",
+    "hub_path": "bio/flows/rna-seq/rnaseq-standard-flow",
+    "command": "taf-rnaseq-standard-flow",
+    "version_id": "0.3.0-r1",
+    "source": {
+      "commit": "54ac107a934f7772bfafa90bdb7c6e1e7210acd4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-alignment-flow",
+    "app": "rnaseq-alignment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-alignment-flow",
+    "command": "taf-rnaseq-alignment-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "966047f143608dac59e9abd57ccff92ad3ba5660"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-alignment-flow",
+    "app": "rnaseq-alignment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-alignment-flow",
+    "command": "taf-rnaseq-alignment-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "62ae82977e8c5c35cc288adfdce9de64db419ca8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-alignment-qc-flow",
+    "app": "rnaseq-alignment-qc-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow",
+    "command": "taf-rnaseq-alignment-qc-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "8bfb188e83def0659d40e43712bce120f002f55c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-alignment-qc-flow",
+    "app": "rnaseq-alignment-qc-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow",
+    "command": "taf-rnaseq-alignment-qc-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "abde7eec0b2a0f66411dae2fb0cc6210a30206be"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-count-flow",
+    "app": "rnaseq-count-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-count-flow",
+    "command": "taf-rnaseq-count-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "7fc85bf6ca29f09eab50c8c35ef45f665e7e18f6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-count-flow",
+    "app": "rnaseq-count-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-count-flow",
+    "command": "taf-rnaseq-count-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "9ae73cdde467a0bd71b46f834c9fabc22059c25e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-de-flow",
+    "app": "rnaseq-de-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-de-flow",
+    "command": "taf-rnaseq-de-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "89397fe4724a1abf7a7a5cf2167d8df4ae5830b7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-de-flow",
+    "app": "rnaseq-de-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-de-flow",
+    "command": "taf-rnaseq-de-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "39f4220d8188a47a4d7fd1251c1ab0825e99962f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-de-flow",
+    "app": "rnaseq-de-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-de-flow",
+    "command": "taf-rnaseq-de-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "b1d03524100dcf85e7b80d08fd2f2f1e6006f255"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-annotation-flow",
+    "app": "rnaseq-denovo-annotation-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow",
+    "command": "taf-rnaseq-denovo-annotation-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "023944f54e7ea58245b81e4d4e725bdda1e154f0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-annotation-flow",
+    "app": "rnaseq-denovo-annotation-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow",
+    "command": "taf-rnaseq-denovo-annotation-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "b86edc3dff7e51027fb887f1a356b5b9c950b786"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-assembly-flow",
+    "app": "rnaseq-denovo-assembly-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow",
+    "command": "taf-rnaseq-denovo-assembly-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "e7daa2c4fc79a15fb29517257d076d87693f9707"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-assembly-flow",
+    "app": "rnaseq-denovo-assembly-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow",
+    "command": "taf-rnaseq-denovo-assembly-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "ba167e98aeaad5548095bd2214c63224e9d33cbb"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-expression-flow",
+    "app": "rnaseq-denovo-expression-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow",
+    "command": "taf-rnaseq-denovo-expression-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "487d475a2c6ca665e520a13e12de16fbcd3562bc"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-denovo-expression-flow",
+    "app": "rnaseq-denovo-expression-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow",
+    "command": "taf-rnaseq-denovo-expression-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "6605ad97bcea7519768f38c174d25baae3b26a49"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+    "app": "rnaseq-enrichment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-enrichment-flow",
+    "command": "taf-rnaseq-enrichment-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "a3d48700cc0550be252ceb575bf8245a0c01c7be"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+    "app": "rnaseq-enrichment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-enrichment-flow",
+    "command": "taf-rnaseq-enrichment-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "7e0d71d8a0e7e66b8bb106cffdfac786b4c19e9d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+    "app": "rnaseq-enrichment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-enrichment-flow",
+    "command": "taf-rnaseq-enrichment-flow",
+    "version_id": "0.1.0-r3",
+    "source": {
+      "commit": "72cb419d99bff464d38cd483ef4a5171407d57c4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+    "app": "rnaseq-enrichment-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-enrichment-flow",
+    "command": "taf-rnaseq-enrichment-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "633a13101b74274ac1abd3c85021c1b61c235494"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-expression-flow",
+    "app": "rnaseq-expression-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-expression-flow",
+    "command": "taf-rnaseq-expression-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "5692ecab17b6a558b4875ad9c534ffc98f8e7115"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-expression-flow",
+    "app": "rnaseq-expression-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-expression-flow",
+    "command": "taf-rnaseq-expression-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "919b315ad3a21068c2b6aacc3afada85b4199efd"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-index-flow",
+    "app": "rnaseq-index-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-index-flow",
+    "command": "taf-rnaseq-index-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "770102b15e67b3433032a70118a89d1022180665"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-index-flow",
+    "app": "rnaseq-index-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-index-flow",
+    "command": "taf-rnaseq-index-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "fdaa4a55f7827a531a7539c48171f69e970efbbc"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "e48f84e8b568d4ab38b13383ebc99b9897d266d3"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "5375eb1853fcf281f7359a3d591ed09f935f0814"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.1.0-r3",
+    "source": {
+      "commit": "f29a04a9de9ad452424aae22b18511c8d721a7e2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.1.0-r4",
+    "source": {
+      "commit": "9c14c028c2fcfd57e9cb1320532c9592741fdbbe"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.2.0-r1",
+    "source": {
+      "commit": "57d2ca6ea190fc7f21908cf04dbfcd88c5eff75c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.2.0-r2",
+    "source": {
+      "commit": "e986d09b236d81fba601d597f2af0b6ac9fb7ed4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.3.0-r1",
+    "source": {
+      "commit": "7af3932513569771cf87c1d3b6115710e48647a2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-report-flow",
+    "app": "rnaseq-report-flow",
+    "hub_path": "bio/flows/rna-seq/subflows/rnaseq-report-flow",
+    "command": "taf-rnaseq-report-flow",
+    "version_id": "0.3.0-r2",
+    "source": {
+      "commit": "3bbbb1b21ab5535c410d39521b587f536bb4d73e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-yeast-get-data",
+    "app": "rnaseq-yeast-get-data",
+    "hub_path": "bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data",
+    "command": "taf-rnaseq-yeast-get-data",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "1f7bdbc18375792e1684c9a578a8b019d46d0b85"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/rnaseq-yeast-get-data",
+    "app": "rnaseq-yeast-get-data",
+    "hub_path": "bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data",
+    "command": "taf-rnaseq-yeast-get-data",
+    "version_id": "0.1.0-r2",
+    "source": {
+      "commit": "554d2e15e21d45a6971ef8e7a5737c4f3f9cc47d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/agat",
+    "app": "agat",
+    "hub_path": "bio/tools/agat",
+    "command": "taf-agat",
+    "version_id": "1.7.0-r1",
+    "source": {
+      "commit": "df1cddbd3a79b2ca80512f98673f5c69ec2f5b75"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.16.2-r1",
+    "source": {
+      "commit": "3c4e21fabf0691cf948b9971d79e8669384c1386"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.17.0-r1",
+    "source": {
+      "commit": "e9cc664a15edd870e0ea20dd3ad838d79e796964"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.17.1-r1",
+    "source": {
+      "commit": "94341a1edb584f2b3dcbd1ee34b583c6f3e8eea0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.18.0-r1",
+    "source": {
+      "commit": "035d60457baed3a94fbd7461b03a6d2aa8ce3c49"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.18.1-r1",
+    "source": {
+      "commit": "a2b4d85aee2ae812f1959bd19084f5eeb2de1a4c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.18.2-r1",
+    "source": {
+      "commit": "f72ed4994712cbff5a9459c099712ab9c8481411"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.18.3-r1",
+    "source": {
+      "commit": "33daf29da5d863428eeca60ac1bf616e720f60a4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/alevin-fry",
+    "app": "alevin-fry",
+    "hub_path": "bio/tools/alevin-fry",
+    "command": "taf-alevin-fry",
+    "version_id": "0.19.0-r1",
+    "source": {
+      "commit": "cd07aa4447b9c2f3837f577bd311a14ab33e547c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/antismash",
+    "app": "antismash",
+    "hub_path": "bio/tools/antismash",
+    "command": "taf-antismash",
+    "version_id": "8.0.4-r2",
+    "source": {
+      "commit": "e38892ebf748a9196f45415c012e70c772e4c5a2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/arriba",
+    "app": "arriba",
+    "hub_path": "bio/tools/arriba",
+    "command": "taf-arriba",
+    "version_id": "2.5.1-r1",
+    "source": {
+      "commit": "61c46896c971f0d9fe5077b4f2db4db59ee01a80"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/ataqv",
+    "app": "ataqv",
+    "hub_path": "bio/tools/ataqv",
+    "command": "taf-ataqv",
+    "version_id": "1.3.1-r1",
+    "source": {
+      "commit": "19b31a6ab3a91fd944b2eefc0ff8a387bef2411d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/augustus",
+    "app": "augustus",
+    "hub_path": "bio/tools/augustus",
+    "command": "taf-augustus",
+    "version_id": "3.5.0-r1",
+    "source": {
+      "commit": "72bb1e3ba02bbc284b61552e11e0b96a9a941dac"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/autodock-vina",
+    "app": "autodock-vina",
+    "hub_path": "bio/tools/autodock-vina",
+    "command": "taf-autodock-vina",
+    "version_id": "1.2.7-r1",
+    "source": {
+      "commit": "9e538ee4f34957d08241604824687e4b74e2d4c6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bakta",
+    "app": "bakta",
+    "hub_path": "bio/tools/bakta",
+    "command": "taf-bakta",
+    "version_id": "1.12.0-r2",
+    "source": {
+      "commit": "e44f55d25875fe41513aec5d36c01ed723b29985"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bakta",
+    "app": "bakta",
+    "hub_path": "bio/tools/bakta",
+    "command": "taf-bakta",
+    "version_id": "1.12.1-r1",
+    "source": {
+      "commit": "7c2f200e9472208ef917e6eb66b7d1e92df2c21f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bakta",
+    "app": "bakta",
+    "hub_path": "bio/tools/bakta",
+    "command": "taf-bakta",
+    "version_id": "1.12.2-r1",
+    "source": {
+      "commit": "5c67812da9f71570477b39c838846764258ab0d0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bamtools",
+    "app": "bamtools",
+    "hub_path": "bio/tools/bamtools",
+    "command": "taf-bamtools",
+    "version_id": "2.5.3-r1",
+    "source": {
+      "commit": "580ad7aa5e1e66b0eba2f075758195746db56b6f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bandage-ng",
+    "app": "bandage-ng",
+    "hub_path": "bio/tools/bandage-ng",
+    "command": "taf-bandage-ng",
+    "version_id": "2026.10.1-r1",
+    "source": {
+      "commit": "4ea4c79f03ffdf3a406784e503f69f14578c65c2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bandage-ng",
+    "app": "bandage-ng",
+    "hub_path": "bio/tools/bandage-ng",
+    "command": "taf-bandage-ng",
+    "version_id": "2026.11.1-r1",
+    "source": {
+      "commit": "9e4c65b33cef10e32ee38930002bb6ab4e0d2ae8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bandage-ng",
+    "app": "bandage-ng",
+    "hub_path": "bio/tools/bandage-ng",
+    "command": "taf-bandage-ng",
+    "version_id": "2026.4.1-r1",
+    "source": {
+      "commit": "fd0279de138eae4c3cadf94bb38c275c5ee61ee8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bandage-ng",
+    "app": "bandage-ng",
+    "hub_path": "bio/tools/bandage-ng",
+    "command": "taf-bandage-ng",
+    "version_id": "2026.6.1-r1",
+    "source": {
+      "commit": "48c9615310957395f2edb4ac2c1794b2449ca619"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bandage-ng",
+    "app": "bandage-ng",
+    "hub_path": "bio/tools/bandage-ng",
+    "command": "taf-bandage-ng",
+    "version_id": "2026.9.1-r1",
+    "source": {
+      "commit": "6653251be4ad2488ee4c37b81e932907a4e15b4b"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/barrnap",
+    "app": "barrnap",
+    "hub_path": "bio/tools/barrnap",
+    "command": "taf-barrnap",
+    "version_id": "1.10.6-r1",
+    "source": {
+      "commit": "b14ba1efc29b724c497dd8e59e8fcfad90ef21e5"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bcftools",
+    "app": "bcftools",
+    "hub_path": "bio/tools/bcftools",
+    "command": "taf-bcftools",
+    "version_id": "1.23.1-r1",
+    "source": {
+      "commit": "fe93f98eb5d664fe64458fd5964d81c49785955e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bcftools",
+    "app": "bcftools",
+    "hub_path": "bio/tools/bcftools",
+    "command": "taf-bcftools",
+    "version_id": "1.23.1-r2",
+    "source": {
+      "commit": "2ce77c0748719e77fe1c2aec0f87815d5b900779"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bcftools",
+    "app": "bcftools",
+    "hub_path": "bio/tools/bcftools",
+    "command": "taf-bcftools",
+    "version_id": "1.24-r1",
+    "source": {
+      "commit": "6f0e3ddc841884727f7308a3a137ef5919f84b4a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bcftools",
+    "app": "bcftools",
+    "hub_path": "bio/tools/bcftools",
+    "command": "taf-bcftools",
+    "version_id": "1.25-r1",
+    "source": {
+      "commit": "c9693fc3f170a4b01e4160997cd8038f1e1e2de3"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/beast2",
+    "app": "beast2",
+    "hub_path": "bio/tools/beast2",
+    "command": "taf-beast2",
+    "version_id": "2.7.8-r1",
+    "source": {
+      "commit": "e794da7eaea2f901cbf4840c831be2381f7c7c4d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bedops",
+    "app": "bedops",
+    "hub_path": "bio/tools/bedops",
+    "command": "taf-bedops",
+    "version_id": "2.4.42-r1",
+    "source": {
+      "commit": "f532649b4a36e9e383c16f9cb4d5609ce3c67de8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bedops",
+    "app": "bedops",
+    "hub_path": "bio/tools/bedops",
+    "command": "taf-bedops",
+    "version_id": "2.4.42-r2",
+    "source": {
+      "commit": "df92e54fb722b8ce56615cb99eaac327585677f8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bedtools",
+    "app": "bedtools",
+    "hub_path": "bio/tools/bedtools",
+    "command": "taf-bedtools",
+    "version_id": "2.31.1-r1",
+    "source": {
+      "commit": "f24ea4d406cb00de1ad5fd812f67008c1fc158c0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bioawk",
+    "app": "bioawk",
+    "hub_path": "bio/tools/bioawk",
+    "command": "taf-bioawk",
+    "version_id": "1.0-r1",
+    "source": {
+      "commit": "cfd78f88447c7dc31c4d9c62d7d8e9207f2f915f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bioconductor-bioviz",
+    "app": "bioconductor-bioviz",
+    "hub_path": "bio/tools/bioconductor-bioviz",
+    "command": "taf-bioconductor-bioviz",
+    "version_id": "3.23-r1",
+    "source": {
+      "commit": "d7cd457e94a9b119024c72de211977dbe3b95d57"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bioconductor-bioviz",
+    "app": "bioconductor-bioviz",
+    "hub_path": "bio/tools/bioconductor-bioviz",
+    "command": "taf-bioconductor-bioviz",
+    "version_id": "3.23-r2",
+    "source": {
+      "commit": "a9aa03ac50b490b1af4aa743b2dbc27d686c7e85"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bioconductor-rnaseq",
+    "app": "bioconductor-rnaseq",
+    "hub_path": "bio/tools/bioconductor-rnaseq",
+    "command": "taf-bioconductor-rnaseq",
+    "version_id": "3.23-r1",
+    "source": {
+      "commit": "cb26b858867006d8646b15b5452e45ad75763b59"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/biser",
+    "app": "biser",
+    "hub_path": "bio/tools/biser",
+    "command": "taf-biser",
+    "version_id": "1.4-r1",
+    "source": {
+      "commit": "9f6e5ad1490747127ad6f898f5d4e1fb664ca11d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/biser",
+    "app": "biser",
+    "hub_path": "bio/tools/biser",
+    "command": "taf-biser",
+    "version_id": "1.4-r2",
+    "source": {
+      "commit": "68beed347d1e1e3eb5e4dcc058d8d9f0f5ad35aa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bismark",
+    "app": "bismark",
+    "hub_path": "bio/tools/bismark",
+    "command": "taf-bismark",
+    "version_id": "3.1.0-r1",
+    "source": {
+      "commit": "a9055792deb43d655a09748fa3b7674775020fe9"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blast",
+    "app": "blast",
+    "hub_path": "bio/tools/blast",
+    "command": "taf-blast",
+    "version_id": "2.17.0-r1",
+    "source": {
+      "commit": "079c3933deb8f08433f057f8440bb2a8e038866d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blobtoolkit",
+    "app": "blobtoolkit",
+    "hub_path": "bio/tools/blobtoolkit",
+    "command": "taf-blobtoolkit",
+    "version_id": "4.5.3-r1",
+    "source": {
+      "commit": "48e7d25cbc9660f018f709cd452c498b8a36b901"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/blobtoolkit",
+    "app": "blobtoolkit",
+    "hub_path": "bio/tools/blobtoolkit",
+    "command": "taf-blobtoolkit",
+    "version_id": "4.5.5-r1",
+    "source": {
+      "commit": "1e902b44f6fdec0356bd88059bbbd2c7960994da"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/boltz",
+    "app": "boltz",
+    "hub_path": "bio/tools/boltz",
+    "command": "taf-boltz",
+    "version_id": "2.2.1-r1",
+    "source": {
+      "commit": "3d6f10fb6d92812b178c25a84b78ca05a40a1c3b"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bowtie2",
+    "app": "bowtie2",
+    "hub_path": "bio/tools/bowtie2",
+    "command": "taf-bowtie2",
+    "version_id": "2.5.5-r1",
+    "source": {
+      "commit": "aed37dd5e60ff98695167d6c53baf972cbb5c92d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bracken",
+    "app": "bracken",
+    "hub_path": "bio/tools/bracken",
+    "command": "taf-bracken",
+    "version_id": "3.1-r1",
+    "source": {
+      "commit": "8ef035b1ab736a91243f581d0975761b5172cfd2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/braker3",
+    "app": "braker3",
+    "hub_path": "bio/tools/braker3",
+    "command": "taf-braker3",
+    "version_id": "3.0.8-r1",
+    "source": {
+      "commit": "c66b5bf3beb24846ffb2833f2e552c8b569f741a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/busco",
+    "app": "busco",
+    "hub_path": "bio/tools/busco",
+    "command": "taf-busco",
+    "version_id": "6.0.0-r1",
+    "source": {
+      "commit": "541b01f555205eb3ac6565b1e9dd983cac9cdd2a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/busco",
+    "app": "busco",
+    "hub_path": "bio/tools/busco",
+    "command": "taf-busco",
+    "version_id": "6.0.0-r2",
+    "source": {
+      "commit": "297b951795aee492d2c674154a3144d4aa652c45"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/busco",
+    "app": "busco",
+    "hub_path": "bio/tools/busco",
+    "command": "taf-busco",
+    "version_id": "6.1.0-r1",
+    "source": {
+      "commit": "fd56e40b744eb9d1a19715cc89cf43e5f65fe0fb"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bustools",
+    "app": "bustools",
+    "hub_path": "bio/tools/bustools",
+    "command": "taf-bustools",
+    "version_id": "0.45.1-r1",
+    "source": {
+      "commit": "19f28466fb1640a0f362fbc03a8052ee52114799"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bustools",
+    "app": "bustools",
+    "hub_path": "bio/tools/bustools",
+    "command": "taf-bustools",
+    "version_id": "0.45.1-r2",
+    "source": {
+      "commit": "dedda500badcba7bb56daa1d5b2ebfeaabf4aaf1"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bwa-mem2",
+    "app": "bwa-mem2",
+    "hub_path": "bio/tools/bwa-mem2",
+    "command": "taf-bwa-mem2",
+    "version_id": "2.3-r1",
+    "source": {
+      "commit": "0c9d5956a08802963e78b8f5953482a83c91ebab"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/bwa",
+    "app": "bwa",
+    "hub_path": "bio/tools/bwa",
+    "command": "taf-bwa",
+    "version_id": "0.7.19-r1",
+    "source": {
+      "commit": "9346cf403c1aa3a6b4070243eaaf765690835479"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cdhit",
+    "app": "cdhit",
+    "hub_path": "bio/tools/cdhit",
+    "command": "taf-cdhit",
+    "version_id": "4.8.1-r1",
+    "source": {
+      "commit": "17ee4305a6472a35fcee9eefa00943acbea025af"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cellbender",
+    "app": "cellbender",
+    "hub_path": "bio/tools/cellbender",
+    "command": "taf-cellbender",
+    "version_id": "0.4.0-r1",
+    "source": {
+      "commit": "1bbf9a0d47c14ae41d31ba77d5163e8942bf37d5"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cellpose",
+    "app": "cellpose",
+    "hub_path": "bio/tools/cellpose",
+    "command": "taf-cellpose",
+    "version_id": "4.2.1.1-r1",
+    "source": {
+      "commit": "26f738465c880a45fd219c5b7bb9a49beee75981"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cellsnp-lite",
+    "app": "cellsnp-lite",
+    "hub_path": "bio/tools/cellsnp-lite",
+    "command": "taf-cellsnp-lite",
+    "version_id": "1.2.4-r1",
+    "source": {
+      "commit": "8d0b738a3c228226d317a7229b9c272f7b32bf67"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/celltypist",
+    "app": "celltypist",
+    "hub_path": "bio/tools/celltypist",
+    "command": "taf-celltypist",
+    "version_id": "1.7.1-r1",
+    "source": {
+      "commit": "3ed4498e24eb427d039124b7ae994e464c88006a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cellxgene",
+    "app": "cellxgene",
+    "hub_path": "bio/tools/cellxgene",
+    "command": "taf-cellxgene",
+    "version_id": "1.3.0-r1",
+    "source": {
+      "commit": "027ec7b26aed30ffe54f995e9d40806a29e0414c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/checkm2",
+    "app": "checkm2",
+    "hub_path": "bio/tools/checkm2",
+    "command": "taf-checkm2",
+    "version_id": "1.1.0-r1",
+    "source": {
+      "commit": "abbf8b898821188f3ecf9226e727e1980953106f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/chromap",
+    "app": "chromap",
+    "hub_path": "bio/tools/chromap",
+    "command": "taf-chromap",
+    "version_id": "0.3.2-r1",
+    "source": {
+      "commit": "7d624997c9b3698610d391b45d7682508ccfb546"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/circos",
+    "app": "circos",
+    "hub_path": "bio/tools/circos",
+    "command": "taf-circos",
+    "version_id": "0.69-10-r1",
+    "source": {
+      "commit": "493d8cd48436f8e134fbd0ee3ed4e995914b3124"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clair3",
+    "app": "clair3",
+    "hub_path": "bio/tools/clair3",
+    "command": "taf-clair3",
+    "version_id": "2.0.2-r1",
+    "source": {
+      "commit": "0ce3e45d14e5508745be1c40949e1869b1e1c198"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clinker",
+    "app": "clinker",
+    "hub_path": "bio/tools/clinker",
+    "command": "taf-clinker",
+    "version_id": "0.0.32-r1",
+    "source": {
+      "commit": "6d8ebdc652c45072dd02023457a7bfca3624cd2c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.12.0-r1",
+    "source": {
+      "commit": "51d7f6a58ddd87cbd176fa19c805472457ac7e0c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.12.2-r1",
+    "source": {
+      "commit": "a0b024fa1a8d4a9a862f0a0cc12ea3faebf4c146"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.13.0-r1",
+    "source": {
+      "commit": "a64e85fae31ce558358bb978fb3164b0e1b9c13c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.13.1-r1",
+    "source": {
+      "commit": "80ea660f6ad77eff7d1ac4c1de2e990b6ae56fc7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.13.2-r1",
+    "source": {
+      "commit": "28b6c97313aa75ed0d9f55e24a60886aa17ea549"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clipkit",
+    "app": "clipkit",
+    "hub_path": "bio/tools/clipkit",
+    "command": "taf-clipkit",
+    "version_id": "2.14.0-r1",
+    "source": {
+      "commit": "1099fbbb245126b830863a3d5662abf478734c4a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/clustal-omega",
+    "app": "clustal-omega",
+    "hub_path": "bio/tools/clustal-omega",
+    "command": "taf-clustal-omega",
+    "version_id": "1.2.4-r1",
+    "source": {
+      "commit": "f2c44943d515d1e284960fa01eec22142a7a2a12"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cnvkit",
+    "app": "cnvkit",
+    "hub_path": "bio/tools/cnvkit",
+    "command": "taf-cnvkit",
+    "version_id": "0.9.14-r1",
+    "source": {
+      "commit": "b62c16d39a022ad9dfe8390b075b4b74204e8b6e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/compleasm",
+    "app": "compleasm",
+    "hub_path": "bio/tools/compleasm",
+    "command": "taf-compleasm",
+    "version_id": "0.2.10-r1",
+    "source": {
+      "commit": "3e601fcb692cd290268123e1d905c6c0f7bdf4f4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/compleasm",
+    "app": "compleasm",
+    "hub_path": "bio/tools/compleasm",
+    "command": "taf-compleasm",
+    "version_id": "0.2.7-r1",
+    "source": {
+      "commit": "35cb8bf48f1dcbde73254c35d8e248dfaec20e56"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/compleasm",
+    "app": "compleasm",
+    "hub_path": "bio/tools/compleasm",
+    "command": "taf-compleasm",
+    "version_id": "0.2.7-r2",
+    "source": {
+      "commit": "0439d497907abdbdc00678e10774640c52fd830f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/compleasm",
+    "app": "compleasm",
+    "hub_path": "bio/tools/compleasm",
+    "command": "taf-compleasm",
+    "version_id": "0.2.8-r1",
+    "source": {
+      "commit": "dc4784c9bc47dce5fe3f7afbedcf9f4199d3e3dd"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/compleasm",
+    "app": "compleasm",
+    "hub_path": "bio/tools/compleasm",
+    "command": "taf-compleasm",
+    "version_id": "0.2.9-r1",
+    "source": {
+      "commit": "b36e50e402706672c15b5e5e9e6ccf926fc19655"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cooler",
+    "app": "cooler",
+    "hub_path": "bio/tools/cooler",
+    "command": "taf-cooler",
+    "version_id": "0.10.4-r1",
+    "source": {
+      "commit": "56067b61901c97caf579ec72c9f0547c60272099"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cooler",
+    "app": "cooler",
+    "hub_path": "bio/tools/cooler",
+    "command": "taf-cooler",
+    "version_id": "0.11.0-r1",
+    "source": {
+      "commit": "b7a9e855e072a3d0b37c6400d416b8f4a77f18c0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cooler",
+    "app": "cooler",
+    "hub_path": "bio/tools/cooler",
+    "command": "taf-cooler",
+    "version_id": "0.12.1-r1",
+    "source": {
+      "commit": "5888362d8bbe1d39f793c4752e816e6052e79112"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cooltools",
+    "app": "cooltools",
+    "hub_path": "bio/tools/cooltools",
+    "command": "taf-cooltools",
+    "version_id": "0.7.1-r2",
+    "source": {
+      "commit": "cd1bf704b121f500b27c4e04e04b8794b4198c66"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/coverm",
+    "app": "coverm",
+    "hub_path": "bio/tools/coverm",
+    "command": "taf-coverm",
+    "version_id": "0.7.0-r1",
+    "source": {
+      "commit": "1365cbd94811291cdc35ea20154300959b8164a7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/coverm",
+    "app": "coverm",
+    "hub_path": "bio/tools/coverm",
+    "command": "taf-coverm",
+    "version_id": "0.8.0-r2",
+    "source": {
+      "commit": "2b2d2385bd6d341e8554d73d75a273c94b6fbd50"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cpc2",
+    "app": "cpc2",
+    "hub_path": "bio/tools/cpc2",
+    "command": "taf-cpc2",
+    "version_id": "1.0.1-r1",
+    "source": {
+      "commit": "007aff10f8cc9a28d09046aaf16f34cb372a3f34"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/craq",
+    "app": "craq",
+    "hub_path": "bio/tools/craq",
+    "command": "taf-craq",
+    "version_id": "1.10-r1",
+    "source": {
+      "commit": "8dc0a64c9024aeddb9d216ee831ffc1cca6e9168"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/csvtk",
+    "app": "csvtk",
+    "hub_path": "bio/tools/csvtk",
+    "command": "taf-csvtk",
+    "version_id": "0.37.0-r1",
+    "source": {
+      "commit": "3a8e1f8581e9f6fde43ddc82ee5ae00715d2daad"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/csvtk",
+    "app": "csvtk",
+    "hub_path": "bio/tools/csvtk",
+    "command": "taf-csvtk",
+    "version_id": "0.38.0-r1",
+    "source": {
+      "commit": "43fd3dd0e39028ee5086e20a822a54c497df45da"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/csvtk",
+    "app": "csvtk",
+    "hub_path": "bio/tools/csvtk",
+    "command": "taf-csvtk",
+    "version_id": "0.39.0-r1",
+    "source": {
+      "commit": "139bce3c0d1538fe31af9e6bec9381483e10d7f6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cufflinks",
+    "app": "cufflinks",
+    "hub_path": "bio/tools/cufflinks",
+    "command": "taf-cufflinks",
+    "version_id": "2.2.1-r1",
+    "source": {
+      "commit": "df980626337cbf77b9c1588179ec1bc6b31f6194"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cufflinks",
+    "app": "cufflinks",
+    "hub_path": "bio/tools/cufflinks",
+    "command": "taf-cufflinks",
+    "version_id": "2.2.1-r2",
+    "source": {
+      "commit": "1955211ea5f2e0bc82d0ca9f234524b7785aa3ca"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cufflinks",
+    "app": "cufflinks",
+    "hub_path": "bio/tools/cufflinks",
+    "command": "taf-cufflinks",
+    "version_id": "2.2.1-r3",
+    "source": {
+      "commit": "afcec5a489aa383b62c30bb0b8355e23f81c644f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cutadapt",
+    "app": "cutadapt",
+    "hub_path": "bio/tools/cutadapt",
+    "command": "taf-cutadapt",
+    "version_id": "5.2-r1",
+    "source": {
+      "commit": "6bd13ec36062bf40c1ff2e438dd166ed9ff102b0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cutesv",
+    "app": "cutesv",
+    "hub_path": "bio/tools/cutesv",
+    "command": "taf-cutesv",
+    "version_id": "2.1.3-r1",
+    "source": {
+      "commit": "0874bb16ad9313f73e089f45c6d4f793f49cbd08"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cutesv",
+    "app": "cutesv",
+    "hub_path": "bio/tools/cutesv",
+    "command": "taf-cutesv",
+    "version_id": "2.1.4-r1",
+    "source": {
+      "commit": "cd06498fc7b4d1b4377f16e112aa62de05f20345"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/cytoscape",
+    "app": "cytoscape",
+    "hub_path": "bio/tools/cytoscape",
+    "command": "taf-cytoscape",
+    "version_id": "3.10.5-r1",
+    "source": {
+      "commit": "e1d817aa767795e9ddb1b5d3e21c7254d59f8552"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dada2",
+    "app": "dada2",
+    "hub_path": "bio/tools/dada2",
+    "command": "taf-dada2",
+    "version_id": "1.40.0-r1",
+    "source": {
+      "commit": "942415067924df029b479e8af95178c36dc33bff"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/das-tool",
+    "app": "das_tool",
+    "hub_path": "bio/tools/das_tool",
+    "command": "taf-das_tool",
+    "version_id": "1.1.7-r1",
+    "source": {
+      "commit": "36bdb6fec194289b307e889efdec9254bc6931a6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/deepbgc",
+    "app": "deepbgc",
+    "hub_path": "bio/tools/deepbgc",
+    "command": "taf-deepbgc",
+    "version_id": "0.1.31-r1",
+    "source": {
+      "commit": "b085cacb78db8dea6f821b56751316224d7ff2d7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/deeptools",
+    "app": "deeptools",
+    "hub_path": "bio/tools/deeptools",
+    "command": "taf-deeptools",
+    "version_id": "3.5.6-r1",
+    "source": {
+      "commit": "3c0703dd30c1920a5012928e94c0522c86526e26"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/deeptools",
+    "app": "deeptools",
+    "hub_path": "bio/tools/deeptools",
+    "command": "taf-deeptools",
+    "version_id": "4.0.0-r1",
+    "source": {
+      "commit": "4fc9497f1231978f44cea2f87235ad8e5baeba9e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/deepvariant",
+    "app": "deepvariant",
+    "hub_path": "bio/tools/deepvariant",
+    "command": "taf-deepvariant",
+    "version_id": "1.10.0-r2",
+    "source": {
+      "commit": "2c9f13004a3150ad5a901866456c3c306cd7a6a3"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/delly",
+    "app": "delly",
+    "hub_path": "bio/tools/delly",
+    "command": "taf-delly",
+    "version_id": "2.5.1-r1",
+    "source": {
+      "commit": "69fdf60c471d0374279473e0a5868917ee9ef140"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/delly",
+    "app": "delly",
+    "hub_path": "bio/tools/delly",
+    "command": "taf-delly",
+    "version_id": "2.6.0-r1",
+    "source": {
+      "commit": "6e139ac3930339bfc06b602b428e1465f584e078"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/delly",
+    "app": "delly",
+    "hub_path": "bio/tools/delly",
+    "command": "taf-delly",
+    "version_id": "2.7.0-r2",
+    "source": {
+      "commit": "0411c3a32722954a9c7f539dbb9e4774271329c4"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/delly",
+    "app": "delly",
+    "hub_path": "bio/tools/delly",
+    "command": "taf-delly",
+    "version_id": "2.8.1-r1",
+    "source": {
+      "commit": "0879a66a8576285a711db3b39ce9feacf6025e69"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.1-r1",
+    "source": {
+      "commit": "05c44a9a47524ab351cbef785af8f3549790b851"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.2-r1",
+    "source": {
+      "commit": "b84123d3ebf43221fc9d6922ba34a3cad900a60e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.3-r1",
+    "source": {
+      "commit": "47b3756413f3a10d20485cbe1af4d64f7c221f47"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.4-r1",
+    "source": {
+      "commit": "22df76897d2bb3508be88598c69ecb018357fbf5"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.5-r1",
+    "source": {
+      "commit": "a0016ad8b7411dce344832c343261fddbb7cdecf"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.7-r1",
+    "source": {
+      "commit": "54758afed8b3454706dcebbe02a858bd84f7c57d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/diamond",
+    "app": "diamond",
+    "hub_path": "bio/tools/diamond",
+    "command": "taf-diamond",
+    "version_id": "2.2.8-r1",
+    "source": {
+      "commit": "0ee3dd0ccd72e1cf76dcb5b474bef2e8de1221b3"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dorado",
+    "app": "dorado",
+    "hub_path": "bio/tools/dorado",
+    "command": "taf-dorado",
+    "version_id": "2.0.1-r1",
+    "source": {
+      "commit": "ca75c0390df8a9bebdef328d31cd7de3d660ec5d"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dorado",
+    "app": "dorado",
+    "hub_path": "bio/tools/dorado",
+    "command": "taf-dorado",
+    "version_id": "2.1.0-r1",
+    "source": {
+      "commit": "6f206b630565f68c41d54a5ce7e65ae1f7a0f412"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dorado",
+    "app": "dorado",
+    "hub_path": "bio/tools/dorado",
+    "command": "taf-dorado",
+    "version_id": "2.1.1-r1",
+    "source": {
+      "commit": "976e9e1fdc3e3e75dfdb4da3a569834d0809fa66"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dorado",
+    "app": "dorado",
+    "hub_path": "bio/tools/dorado",
+    "command": "taf-dorado",
+    "version_id": "2.1.2-r1",
+    "source": {
+      "commit": "4fe8ae12ef1042867dba7ac99114230f01c983f8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dorado",
+    "app": "dorado",
+    "hub_path": "bio/tools/dorado",
+    "command": "taf-dorado",
+    "version_id": "2.1.2-r2",
+    "source": {
+      "commit": "af3e202f888b1154553cd22ce6c9c8e8223a8676"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/doubletdetection",
+    "app": "doubletdetection",
+    "hub_path": "bio/tools/doubletdetection",
+    "command": "taf-doubletdetection",
+    "version_id": "4.3.0.post1-r1",
+    "source": {
+      "commit": "1f2c80f2678cfbcd81403c20cca9e6b72dac18fa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/drep",
+    "app": "drep",
+    "hub_path": "bio/tools/drep",
+    "command": "taf-drep",
+    "version_id": "3.4.2-r1",
+    "source": {
+      "commit": "026dae1cc1bbc7d3466512b1307d710897414246"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/drep",
+    "app": "drep",
+    "hub_path": "bio/tools/drep",
+    "command": "taf-drep",
+    "version_id": "4.0.3-r1",
+    "source": {
+      "commit": "2224e413b5ffc4a37298fee67dfc09a9bfa6ac99"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/dssp",
+    "app": "dssp",
+    "hub_path": "bio/tools/dssp",
+    "command": "taf-dssp",
+    "version_id": "4.6.1-r1",
+    "source": {
+      "commit": "42b95ab27b5b7290d9fdebbd3b0d79882f627b41"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/edta",
+    "app": "edta",
+    "hub_path": "bio/tools/edta",
+    "command": "taf-edta",
+    "version_id": "2.3.0-r1",
+    "source": {
+      "commit": "f04af76e9a7b8724d6b8aacaf3ee5f513e4007cb"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/edta",
+    "app": "edta",
+    "hub_path": "bio/tools/edta",
+    "command": "taf-edta",
+    "version_id": "2.3.0-r2",
+    "source": {
+      "commit": "2f007933135a2a0a55e594e1db3bb6c5616a92a2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/effectorp",
+    "app": "effectorp",
+    "hub_path": "bio/tools/effectorp",
+    "command": "taf-effectorp",
+    "version_id": "3.0-r1",
+    "source": {
+      "commit": "8de9db34c708b3e6729a3d408f68bcdb0a1cd630"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/eggnog-mapper",
+    "app": "eggnog-mapper",
+    "hub_path": "bio/tools/eggnog-mapper",
+    "command": "taf-eggnog-mapper",
+    "version_id": "2.1.15-r1",
+    "source": {
+      "commit": "941fa5c0092aedd2466b68aff2f2523acc0df3e3"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/enrichment-r",
+    "app": "enrichment-r",
+    "hub_path": "bio/tools/enrichment-r",
+    "command": "taf-enrichment-r",
+    "version_id": "0.1.0-r1",
+    "source": {
+      "commit": "8e88e03bb0e5f39e1aec6e5baa4a1248ed8133da"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/esm-fold",
+    "app": "esm-fold",
+    "hub_path": "bio/tools/esm-fold",
+    "command": "taf-esm-fold",
+    "version_id": "2.0.0-r1",
+    "source": {
+      "commit": "8f56a8a142975e29053ce34052c3969871c583a2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/esm-fold",
+    "app": "esm-fold",
+    "hub_path": "bio/tools/esm-fold",
+    "command": "taf-esm-fold",
+    "version_id": "2.0.0-r2",
+    "source": {
+      "commit": "fc59f209b24d6839c215cf8528a3cf94a95f3e0c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/esm-fold",
+    "app": "esm-fold",
+    "hub_path": "bio/tools/esm-fold",
+    "command": "taf-esm-fold",
+    "version_id": "2.0.0-r3",
+    "source": {
+      "commit": "f04d581bdd9814f4af919436b22c26367cdb4eab"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/esm-fold",
+    "app": "esm-fold",
+    "hub_path": "bio/tools/esm-fold",
+    "command": "taf-esm-fold",
+    "version_id": "2.0.0-r4",
+    "source": {
+      "commit": "bea52c5f000f73b9c69214bc08c808bbe335c93a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/evidencemodeler",
+    "app": "evidencemodeler",
+    "hub_path": "bio/tools/evidencemodeler",
+    "command": "taf-evidencemodeler",
+    "version_id": "2.1.0-r1",
+    "source": {
+      "commit": "c457d115d6d4e13ee4c495f603f30eac64974a2c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/evidencemodeler",
+    "app": "evidencemodeler",
+    "hub_path": "bio/tools/evidencemodeler",
+    "command": "taf-evidencemodeler",
+    "version_id": "2.1.0-r2",
+    "source": {
+      "commit": "e4cb9b248fdae1080827f9488586b352b38a22a0"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/f5c",
+    "app": "f5c",
+    "hub_path": "bio/tools/f5c",
+    "command": "taf-f5c",
+    "version_id": "1.6-r1",
+    "source": {
+      "commit": "484b72b922474890697da4a2fe2430dc550d2398"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/f5c",
+    "app": "f5c",
+    "hub_path": "bio/tools/f5c",
+    "command": "taf-f5c",
+    "version_id": "1.7-r1",
+    "source": {
+      "commit": "66d386ea331877deb49ea176b4558ba06568ee33"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.3-r2",
+    "source": {
+      "commit": "3cfaed27f69307b91d04914e23658993f2a73e51"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.3-r3",
+    "source": {
+      "commit": "a3c5b770b129bc58be0ced7291ca010bd5e9e5c2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.4-r1",
+    "source": {
+      "commit": "70d6b3c036219a6190e60a30ac5721e46e84767c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.5-r1",
+    "source": {
+      "commit": "5da2c2cfec7d328af8b60c73a93d1d7d438ca9c7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.6-r1",
+    "source": {
+      "commit": "0571f60d0476006a73b0fa575e42412b20a5a39e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.3.7-r1",
+    "source": {
+      "commit": "0f4198bfbd61fb5fb44aa83ad70b55652f820b56"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastp",
+    "app": "fastp",
+    "hub_path": "bio/tools/fastp",
+    "command": "taf-fastp",
+    "version_id": "1.4.0-r1",
+    "source": {
+      "commit": "c6eb7d3a1aad47075e4349308b48ae7a1732945a"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastqc",
+    "app": "fastqc",
+    "hub_path": "bio/tools/fastqc",
+    "command": "taf-fastqc",
+    "version_id": "0.12.1-r1",
+    "source": {
+      "commit": "b2d0f73557f33386000c2d80428a20054192102e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fastqc",
+    "app": "fastqc",
+    "hub_path": "bio/tools/fastqc",
+    "command": "taf-fastqc",
+    "version_id": "0.13.0-r1",
+    "source": {
+      "commit": "57a097605849f4202377b64a8da63edad5aecc1f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fasttree",
+    "app": "fasttree",
+    "hub_path": "bio/tools/fasttree",
+    "command": "taf-fasttree",
+    "version_id": "2.2.0-r1",
+    "source": {
+      "commit": "5fce41b024263915c1c1ee2c744e68596d3383e8"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/filtlong",
+    "app": "filtlong",
+    "hub_path": "bio/tools/filtlong",
+    "command": "taf-filtlong",
+    "version_id": "0.3.1-r1",
+    "source": {
+      "commit": "acd149e0a9f749d255ffdecb2f8d08fed71586a9"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/flye",
+    "app": "flye",
+    "hub_path": "bio/tools/flye",
+    "command": "taf-flye",
+    "version_id": "2.9.6-r1",
+    "source": {
+      "commit": "f02d1c4d13ca038a864215b3f534a046acc400c2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/foldseek",
+    "app": "foldseek",
+    "hub_path": "bio/tools/foldseek",
+    "command": "taf-foldseek",
+    "version_id": "10-r1",
+    "source": {
+      "commit": "92cb2137e8924d0d724c0f120312984cfe1216ed"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/foldseek",
+    "app": "foldseek",
+    "hub_path": "bio/tools/foldseek",
+    "command": "taf-foldseek",
+    "version_id": "10-r2",
+    "source": {
+      "commit": "4f7afdb98cc11780baabdc9bf2a3be41fee64daf"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/fpocket",
+    "app": "fpocket",
+    "hub_path": "bio/tools/fpocket",
+    "command": "taf-fpocket",
+    "version_id": "4.2.3-r1",
+    "source": {
+      "commit": "54f39db68ebe68874091c01eedf7f7a31e480ec7"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/freebayes",
+    "app": "freebayes",
+    "hub_path": "bio/tools/freebayes",
+    "command": "taf-freebayes",
+    "version_id": "1.3.10-r1",
+    "source": {
+      "commit": "3d22f01bd3d0871099dc5a3d2719922d989c85c1"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/freebayes",
+    "app": "freebayes",
+    "hub_path": "bio/tools/freebayes",
+    "command": "taf-freebayes",
+    "version_id": "1.3.10-r2",
+    "source": {
+      "commit": "735b484349234d20c65160b6c86b2c12d685f069"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/freesasa",
+    "app": "freesasa",
+    "hub_path": "bio/tools/freesasa",
+    "command": "taf-freesasa",
+    "version_id": "2.1.3-r1",
+    "source": {
+      "commit": "e527764ae69ebb46cefb5369358563103e2fa25c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gatk",
+    "app": "gatk",
+    "hub_path": "bio/tools/gatk",
+    "command": "taf-gatk",
+    "version_id": "4.6.2.0-r1",
+    "source": {
+      "commit": "1d210d3238057e9b7ea081b4dcd9f9e66245630e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gatk",
+    "app": "gatk",
+    "hub_path": "bio/tools/gatk",
+    "command": "taf-gatk",
+    "version_id": "4.6.2.0-r2",
+    "source": {
+      "commit": "7d9deb9d44d85fa4c8cd580571fcfdcdbdd4bd82"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gatk",
+    "app": "gatk",
+    "hub_path": "bio/tools/gatk",
+    "command": "taf-gatk",
+    "version_id": "4.7.0.0-r1",
+    "source": {
+      "commit": "9dd30c6d5c6b971249944db807d6372048226029"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gemmi",
+    "app": "gemmi",
+    "hub_path": "bio/tools/gemmi",
+    "command": "taf-gemmi",
+    "version_id": "0.7.5-r1",
+    "source": {
+      "commit": "c8df306b41f50db72a5f6e566e1a30d1ba263623"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/genomescope",
+    "app": "genomescope",
+    "hub_path": "bio/tools/genomescope",
+    "command": "taf-genomescope",
+    "version_id": "2.1.0-r1",
+    "source": {
+      "commit": "9544eba68cdd9d259253f8d990eb1a1b02e5a9f6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/genrich",
+    "app": "genrich",
+    "hub_path": "bio/tools/genrich",
+    "command": "taf-genrich",
+    "version_id": "0.6.1-r1",
+    "source": {
+      "commit": "8f8033e7a1e027d882fcc7c19ee267e9b9302b59"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/genrich",
+    "app": "genrich",
+    "hub_path": "bio/tools/genrich",
+    "command": "taf-genrich",
+    "version_id": "0.6.2-r1",
+    "source": {
+      "commit": "598a3a75a0002ea93ee4e12f4c39639a600ae229"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gfatools",
+    "app": "gfatools",
+    "hub_path": "bio/tools/gfatools",
+    "command": "taf-gfatools",
+    "version_id": "0.5.5-r1",
+    "source": {
+      "commit": "573a67fb931f0a5f1930bd0cbcf3b644b67b292f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gffread",
+    "app": "gffread",
+    "hub_path": "bio/tools/gffread",
+    "command": "taf-gffread",
+    "version_id": "0.12.9-r1",
+    "source": {
+      "commit": "fc64d8696df5870ddd60dffa22d3f1ef6155c045"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gget",
+    "app": "gget",
+    "hub_path": "bio/tools/gget",
+    "command": "taf-gget",
+    "version_id": "0.30.8-r1",
+    "source": {
+      "commit": "22a63b001f7b5192283d9e3c3b7c698cf749b346"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gget",
+    "app": "gget",
+    "hub_path": "bio/tools/gget",
+    "command": "taf-gget",
+    "version_id": "0.30.8-r2",
+    "source": {
+      "commit": "37684209b6c684822e6e2c57f6f74ab067fb1caa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/goatools",
+    "app": "goatools",
+    "hub_path": "bio/tools/goatools",
+    "command": "taf-goatools",
+    "version_id": "1.6.5-r1",
+    "source": {
+      "commit": "0f2e8dea8e024b00255dea3d297538856d558304"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/goatools",
+    "app": "goatools",
+    "hub_path": "bio/tools/goatools",
+    "command": "taf-goatools",
+    "version_id": "1.6.6-r1",
+    "source": {
+      "commit": "63bcc8fa09bbb6d0bd561c441e9a0da77f7183f6"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/goatools",
+    "app": "goatools",
+    "hub_path": "bio/tools/goatools",
+    "command": "taf-goatools",
+    "version_id": "1.6.7-r1",
+    "source": {
+      "commit": "21ce34b2adde0c035aed4a9f7085930a0d557a37"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/goatools",
+    "app": "goatools",
+    "hub_path": "bio/tools/goatools",
+    "command": "taf-goatools",
+    "version_id": "1.6.8-r1",
+    "source": {
+      "commit": "dc6da6fee139dd2f765eadf5ee2e5a2ab45fdb4c"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/goatools",
+    "app": "goatools",
+    "hub_path": "bio/tools/goatools",
+    "command": "taf-goatools",
+    "version_id": "1.6.9-r1",
+    "source": {
+      "commit": "5faba30459498237acb16a123cc322cabd3207f2"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gtdbtk",
+    "app": "gtdbtk",
+    "hub_path": "bio/tools/gtdbtk",
+    "command": "taf-gtdbtk",
+    "version_id": "2.7.2-r1",
+    "source": {
+      "commit": "33432a9ca0b33d9a0ff3c5d52aaecd975762d109"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/gtdbtk",
+    "app": "gtdbtk",
+    "hub_path": "bio/tools/gtdbtk",
+    "command": "taf-gtdbtk",
+    "version_id": "2.8.0-r1",
+    "source": {
+      "commit": "f2f0077b8d13a5c29bef7792978a337dc1f91f23"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/haphic",
+    "app": "haphic",
+    "hub_path": "bio/tools/haphic",
+    "command": "taf-haphic",
+    "version_id": "1.0.7-r1",
+    "source": {
+      "commit": "0eb9165b24bcce5762a9649c3ac31476dbdafb0f"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/haphic",
+    "app": "haphic",
+    "hub_path": "bio/tools/haphic",
+    "command": "taf-haphic",
+    "version_id": "1.0.7-r2",
+    "source": {
+      "commit": "712597c6a9f0ea65e656a883e8c4cb103b52a0d5"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/hicexplorer",
+    "app": "hicexplorer",
+    "hub_path": "bio/tools/hicexplorer",
+    "command": "taf-hicexplorer",
+    "version_id": "3.7.6-r1",
+    "source": {
+      "commit": "70db7f1d5471080c8b7f508d4c90def12b7850fa"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/hicexplorer",
+    "app": "hicexplorer",
+    "hub_path": "bio/tools/hicexplorer",
+    "command": "taf-hicexplorer",
+    "version_id": "3.7.6-r2",
+    "source": {
+      "commit": "33c1e2d78e16545ad2688bf2612f0c14851803bc"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/hifiasm",
+    "app": "hifiasm",
+    "hub_path": "bio/tools/hifiasm",
+    "command": "taf-hifiasm",
+    "version_id": "0.25.0-r1",
+    "source": {
+      "commit": "ad2762240ebda048a8148ff8ccb2668d41e87c6e"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/hifiasm",
+    "app": "hifiasm",
+    "hub_path": "bio/tools/hifiasm",
+    "command": "taf-hifiasm",
+    "version_id": "0.25.0-r2",
+    "source": {
+      "commit": "a528e4e9a51f104d486c9c0660118601aea7abac"
+    }
+  },
+  {
+    "repository": "https://github.com/taffish/seqkit",
+    "app": "seqkit",
+    "hub_path": "bio/tools/seqkit",
+    "command": "taf-seqkit",
+    "version_id": "2.14.0-r1",
+    "source": {
+      "commit": "c0dc08bbd759af24f6e434837e3ea479627fa812"
+    }
+  }
+]
