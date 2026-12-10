@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "manifest_url": "https://raw.githubusercontent.com/taffish/interface-catalog/fad73c0fc603b841c0967561cdb5507f93052656/releases/2026-12-10.3/snapshot.json",
-  "manifest_sha256": "f422f84b71a398155cd8113fa939a741f15e66eaaf8f69aac89800017f0ef5d4"
+  "manifest_url": "https://raw.githubusercontent.com/taffish/interface-catalog/613364b153948a152f25b3dda961ce03aee88a8d/releases/2026-12-10.4/snapshot.json",
+  "manifest_sha256": "84967ab484c53333eb5d00375ed14d86239edebb63029bb5a8e9292916dc5942"
 }
