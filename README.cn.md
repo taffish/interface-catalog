@@ -14,6 +14,12 @@ ZIP 里只有总清单及每个已启用版本的两份文件，没有 App 程�
 
 校验仓库副本时可使用[本批 App 来源锚点](releases/2026-12-10.3/app-source-anchors.json)，它们由 App Index 和各仓库固定发行标签重建。独立验真时请对照可信 App Index 与发行源码；需要固定下载地址时，用完整提交 SHA 代替 `main`。
 
+### 程序如何发现最新快照
+
+从 `main` 读取 [`latest.json`](latest.json) 即可发现正式快照。[v1 格式](schema/latest-v1.schema.json)只有 `schema_version`、`manifest_url` 和 `manifest_sha256`。按该固定 URL 取得发布清单，先核对**清单原文字节**的 SHA-256，再读取其中的代号、ZIP 文件名（相对于清单）、字节数和 ZIP 自身的 SHA-256。不要从 `main` 下载 ZIP。
+
+发布分两步：先将新一代不可变快照加入 `releases/<代号>/`，再更新 `latest.json`，指向首次加入该代清单的完整提交。普通提交不更新指针。它只声明 GitHub 上的正式快照，不代表 Gitee 镜像已验收，也不授权生产 App Index 推进指针。
+
 ## 用测试包联调
 
 [下载测试 ZIP](tests/fixtures/interface-catalog-fixture.zip) · [SHA-256](tests/fixtures/interface-catalog-fixture.zip.sha256) · [独立测试锚点](tests/fixtures/release-anchor.json)
@@ -25,10 +31,10 @@ ZIP 共 1,991 字节，包含一份清单，以及虚构 App `fixture-tool 1.0.0
 ```sh
 python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.3/app-source-anchors.json
 python3 -B scripts/validate_catalog.py tests/fixtures/snapshot --anchors tests/fixtures/release-anchor.json
-python3 -B -m unittest discover -s tests -p test_catalog.py
+python3 -B -m unittest discover -s tests
 ```
 
-第一项校验正式清单，第二项应读到一个合成测试条目。字段含义见[清单格式](schema/catalog-v1.schema.json)。这些检查核对元数据与原文字节，不安装或运行 App。
+第一项校验正式清单，第二项应读到一个合成测试条目。字段含义见[清单格式](schema/catalog-v1.schema.json)。发现入口测试需要含固定发行提交及其历史的 Git 仓库副本；它离线读取该提交的文件内容，不安装或运行 App。
 
 ## 许可
 

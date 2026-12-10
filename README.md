@@ -14,6 +14,12 @@ The ZIP contains the catalog and the two files it references for each enabled ve
 
 To verify a checkout, use this [set of App source anchors](releases/2026-12-10.3/app-source-anchors.json), rebuilt from the App Index and the corresponding release tags. For independent verification, compare these records with a trusted App Index and release sources. To pin a download, use a full commit SHA in place of `main`.
 
+### Find the current snapshot
+
+Machines read [`latest.json`](latest.json) from `main` for discovery. Its [v1 schema](schema/latest-v1.schema.json) contains only `schema_version`, `manifest_url` and `manifest_sha256`. Fetch that exact URL and verify the SHA-256 of the **manifest bytes**. The manifest identifies the generation and gives the ZIP filename (relative to the manifest), byte count and SHA-256. Do not download the ZIP from `main`.
+
+Publish in two steps: first add a new immutable snapshot under `releases/<generation>/`; then update `latest.json` to the full commit that introduced its manifest. Ordinary commits leave the pointer unchanged. This pointer announces the GitHub snapshot only: it does not certify a Gitee mirror or authorize promotion in the production App Index.
+
 ## Test a consumer
 
 [Download the test ZIP](tests/fixtures/interface-catalog-fixture.zip) · [SHA-256](tests/fixtures/interface-catalog-fixture.zip.sha256) · [Independent test anchor](tests/fixtures/release-anchor.json)
@@ -25,10 +31,10 @@ From a checkout with Python 3.11 or later:
 ```sh
 python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.3/app-source-anchors.json
 python3 -B scripts/validate_catalog.py tests/fixtures/snapshot --anchors tests/fixtures/release-anchor.json
-python3 -B -m unittest discover -s tests -p test_catalog.py
+python3 -B -m unittest discover -s tests
 ```
 
-The first check validates the published catalog; the second expects one synthetic test entry. See the [schema](schema/catalog-v1.schema.json). These checks validate metadata and bytes; they do not install or run an App.
+The first check validates the published catalog; the second expects one synthetic test entry. See the [schema](schema/catalog-v1.schema.json). The discovery tests need a Git checkout with the pinned release commit and its history and read the release blobs offline. These checks do not install or run an App.
 
 ## License
 
