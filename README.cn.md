@@ -6,13 +6,13 @@
 
 ## 下载参数库
 
-[下载 2026-12-10.2 整包 ZIP](releases/2026-12-10.2/interface-catalog.zip) · [SHA-256](releases/2026-12-10.2/interface-catalog.zip.sha256) · [收录数量和范围](releases/2026-12-10.2/snapshot.json)
+[下载 2026-12-10.3 整包 ZIP](releases/2026-12-10.3/interface-catalog.zip) · [SHA-256](releases/2026-12-10.3/interface-catalog.zip.sha256) · [收录数量和范围](releases/2026-12-10.3/snapshot.json)
 
-[上一版（99 个 App 版本）](releases/2026-12-10.1/interface-catalog.zip)仍可单独下载。本版保留其所有描述和审核件。
+本快照收录 115 个 App、231 个包装版本。[上一代（225 版）](releases/2026-12-10.2/interface-catalog.zip)与[首代（99 版）](releases/2026-12-10.1/interface-catalog.zip)均可单独下载。已发布的描述和审核件逐字节不变。
 
 ZIP 里只有总清单及每个已启用版本的两份文件，没有 App 程序、镜像或测试数据。各版审核记录列出已描述的范围和验证边界。这些条目经过 AI 辅助审阅和静态检查；本批免独立真人首次使用走查，未将其记为已完成。在 GitHub 发布参数库，不代表当前 TAFFISH 客户端已开启自动下载，也不改变 App Index。
 
-校验仓库副本时可使用[本批 App 来源锚点](releases/2026-12-10.2/app-source-anchors.json)，它们由 App Index 和各仓库固定发行标签重建。独立验真时请对照可信 App Index 与发行源码；需要固定下载地址时，用完整提交 SHA 代替 `main`。
+校验仓库副本时可使用[本批 App 来源锚点](releases/2026-12-10.3/app-source-anchors.json)，它们由 App Index 和各仓库固定发行标签重建。独立验真时请对照可信 App Index 与发行源码；需要固定下载地址时，用完整提交 SHA 代替 `main`。
 
 ## 用测试包联调
 
@@ -23,7 +23,7 @@ ZIP 共 1,991 字节，包含一份清单，以及虚构 App `fixture-tool 1.0.0
 在仓库根目录用 Python 3.11 或更新版本运行：
 
 ```sh
-python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.2/app-source-anchors.json
+python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.3/app-source-anchors.json
 python3 -B scripts/validate_catalog.py tests/fixtures/snapshot --anchors tests/fixtures/release-anchor.json
 python3 -B -m unittest discover -s tests -p test_catalog.py
 ```

@@ -962,6 +962,26 @@
       }
     },
     {
+      "repository": "https://github.com/taffish/abricate",
+      "app": "abricate",
+      "command": "taf-abricate",
+      "version_id": "1.4.0-r1",
+      "source": {
+        "commit": "edf81d31bd6cb54f04e82fe0c951d5dda74fc98d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/abricate/1.4.0-r1/rev-4/interface.cwl",
+        "sha256": "9f31788109dfb1f3bfc0034a690f230e2a4b447255fc56f7066cb77b84dc6eb4",
+        "bytes": 10123
+      },
+      "review": {
+        "path": "entries/bio/tools/abricate/1.4.0-r1/rev-4/review.json",
+        "sha256": "672e2f295cd2520d979e3d6b5603f534c5b97885a6ac02f458c6304e5b9f105c"
+      }
+    },
+    {
       "repository": "https://github.com/taffish/agat",
       "app": "agat",
       "command": "taf-agat",
@@ -1139,6 +1159,26 @@
       "review": {
         "path": "entries/bio/tools/alevin-fry/0.19.0-r1/rev-4/review.json",
         "sha256": "717f73c49f57832da937eb2a90c9b1a7ad1bfbb1418ee2ab9e33e90b5a111add"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/amrfinderplus",
+      "app": "amrfinderplus",
+      "command": "taf-amrfinderplus",
+      "version_id": "4.2.7-r1",
+      "source": {
+        "commit": "b9dbacaf781987128cf74dae2eddab49d9b65ee0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/amrfinderplus/4.2.7-r1/rev-3/interface.cwl",
+        "sha256": "ca687b53ee9f9b8ed31457f3b38cf78fde9a5824bbb7abbe97e5405d26cd9c6b",
+        "bytes": 10239
+      },
+      "review": {
+        "path": "entries/bio/tools/amrfinderplus/4.2.7-r1/rev-3/review.json",
+        "sha256": "2f09fbb9b024b77bdcfdfe779577199fcdcbbd8c4fc6cbeb0fad7776850b77fe"
       }
     },
     {
@@ -4319,6 +4359,86 @@
       "review": {
         "path": "entries/bio/tools/goatools/1.6.9-r1/rev-1/review.json",
         "sha256": "018a3460e3f7f84adbea7400389657a836b9fc53cd781b00e37d5048dc54be80"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gromacs",
+      "app": "gromacs",
+      "command": "taf-gromacs",
+      "version_id": "2026.2-r1",
+      "source": {
+        "commit": "c3d638a21139848058fa23c37d6ec4014dfdfac1"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/gromacs/2026.2-r1/rev-5/interface.cwl",
+        "sha256": "0fac324adb2243d2caabb4b7cf7f957f77d45acc73045b2b7fd66e1bc871a674",
+        "bytes": 1986834
+      },
+      "review": {
+        "path": "entries/bio/tools/gromacs/2026.2-r1/rev-5/review.json",
+        "sha256": "ea20d1b56fff9822a4959eecfe8c9268342ddd0a9b67fe7c3a72adb35053d2b9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gromacs",
+      "app": "gromacs",
+      "command": "taf-gromacs",
+      "version_id": "2026.2-r2",
+      "source": {
+        "commit": "98efc21b15237d165cdf8954e45941154588933c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/gromacs/2026.2-r2/rev-5/interface.cwl",
+        "sha256": "06285daddef091fadf35db21ea065563a01e441da887bcdf1da089ed61b7ec86",
+        "bytes": 1998548
+      },
+      "review": {
+        "path": "entries/bio/tools/gromacs/2026.2-r2/rev-5/review.json",
+        "sha256": "b1f75824d9069b97312232b04e15527c58e623128d5440da3ab7213e477c690a"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gromacs",
+      "app": "gromacs",
+      "command": "taf-gromacs",
+      "version_id": "2026.3-r1",
+      "source": {
+        "commit": "8af115df44dbdc54f111eced1fa77c049b80e10f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/gromacs/2026.3-r1/rev-5/interface.cwl",
+        "sha256": "0663c557edc4efdeb019b4e59ea8aa123d81e9d306bd3b97147f40eafc5013c4",
+        "bytes": 2028034
+      },
+      "review": {
+        "path": "entries/bio/tools/gromacs/2026.3-r1/rev-5/review.json",
+        "sha256": "6f6e9f6815ba49aa15880f5be680a0db6b8854cf7ac5c842d15331e51480de7d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gromacs",
+      "app": "gromacs",
+      "command": "taf-gromacs",
+      "version_id": "2026.4-r1",
+      "source": {
+        "commit": "a94cdadfdff5e80c632881ec3cf35f632533e084"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/gromacs/2026.4-r1/rev-5/interface.cwl",
+        "sha256": "16e39fb8d8811f1b6e33f33009503f96e2eef8edb79cdeb2105e39f1d191bfc0",
+        "bytes": 2043648
+      },
+      "review": {
+        "path": "entries/bio/tools/gromacs/2026.4-r1/rev-5/review.json",
+        "sha256": "3966476efe9b2aa124bc029e79fdb1ed74e4ca7726d21064111750aa11963a67"
       }
     },
     {
