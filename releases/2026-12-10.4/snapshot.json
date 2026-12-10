@@ -1,0 +1,35 @@
+{
+  "generation": "2026-12-10.4",
+  "apps": 115,
+  "app_versions": 231,
+  "catalog_sha256": "61a06f3838f76a0180a85f385810d4c6a0fcb0862fecffe672a270b1eaf64516",
+  "archive": {
+    "filename": "interface-catalog.zip",
+    "bytes": 20070145,
+    "sha256": "38ca4b6385efe9068dcc886170bf2c73f7dadf8bbbf921fdc4976cf16fbe78a4",
+    "members": 463,
+    "source": {
+      "commit": "fad73c0fc603b841c0967561cdb5507f93052656",
+      "path": "releases/2026-12-10.3/interface-catalog.zip"
+    },
+    "parts": {
+      "source": {
+        "commit": "415f2aacf18ace997b336ea9254fff5a8b3fe908",
+        "path": "releases/2026-12-10.3/interface-catalog.zip.parts"
+      },
+      "bytes": 288,
+      "sha256": "89cecb4b6bddf4c36a6968bc66ded9f804300b123dba1c5d965fbe357200a7ac",
+      "part_bytes": 8388608,
+      "count": 3
+    }
+  },
+  "app_source_anchors": {
+    "filename": "app-source-anchors.json",
+    "sha256": "9eb06a7a1a4f8c42359dd2ffa0ac077d652a4a814b8be48dae665ddc372263d2",
+    "source": {
+      "commit": "fad73c0fc603b841c0967561cdb5507f93052656",
+      "path": "releases/2026-12-10.3/app-source-anchors.json"
+    }
+  },
+  "locations_version": 1
+}

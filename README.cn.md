@@ -16,9 +16,17 @@ ZIP 里只有总清单及每个已启用版本的两份文件，没有 App 程�
 
 ### 程序如何发现最新快照
 
-从 `main` 读取 [`latest.json`](latest.json) 即可发现正式快照。[v1 格式](schema/latest-v1.schema.json)只有 `schema_version`、`manifest_url` 和 `manifest_sha256`。按该固定 URL 取得发布清单，先核对**清单原文字节**的 SHA-256，再读取其中的代号、ZIP 文件名（相对于清单）、字节数和 ZIP 自身的 SHA-256。不要从 `main` 下载 ZIP。
+从 `main` 读取 [`latest.json`](latest.json) 即可发现正式快照。[v1 格式](schema/latest-v1.schema.json)只有 `schema_version`、`manifest_url` 和 `manifest_sha256`。按该固定 URL 取得发布清单，先核对**清单原文字节**的 SHA-256，再读取其中的代号、ZIP 位置、字节数和 ZIP 自身的 SHA-256。不要从 `main` 下载 ZIP。
 
-发布分两步：先将新一代不可变快照加入 `releases/<代号>/`，再更新 `latest.json`，指向首次加入该代清单的完整提交。普通提交不更新指针。它只声明 GitHub 上的正式快照，不代表 Gitee 镜像已验收，也不授权生产 App Index 推进指针。
+发布分两步：先将新一代不可变快照加入 `releases/<代号>/`，再更新 `latest.json`，指向首次加入该代清单的完整提交。普通提交不更新指针。该入口只公布正式快照，不会自动推进生产 App Index 的指针。
+
+### 整包与可选分片
+
+[2026-12-10.4 发布清单](releases/2026-12-10.4/snapshot.json) 引用的是 **2026-12-10.3 的同一个 ZIP**。它描述文件，不指定下载站点；没有更新 App 或修改参数描述。
+
+- **取整包：** `locations_version: 1` 用 `archive.source` 和 `app_source_anchors.source` 标明 ZIP 和来源锚点。每个位置由完整 Git 提交和本仓库内的相对路径组成。取这两份文件，核对摘要、ZIP 字节数、包内清单及其引用的成员即可；不需要分片表或镜像。没有位置字段的旧清单仍从清单所在提交和目录读取文件。
+- **按分片取（可选）：** `archive.parts.source` 指向分片校验表，可以晚于整包提交。先按 `archive.parts.bytes` 和 `sha256` 核验表本身，再读取每行的小写 SHA-256、两个空格及从 `interface-catalog.zip.part-aa` 起连续编号的文件名。从表所在的固定提交、同一目录取片，逐片验摘要和长度。总片数为 `count`；除末片外每片恰为 `part_bytes`（最多 8 MiB），末片取剩余字节。按顺序拼接后，仍以**整包的字节数和 SHA-256**为准。
+- **站点由客户端配置选择**，不写进这份清单或 App Index。读取清单和资源时保留提交及仓库内路径。失败时不静默换站，也不覆盖本地已验证的旧包。
 
 ## 用测试包联调
 

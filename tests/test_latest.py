@@ -11,6 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from validate_catalog import CatalogError, check_shape, decode, read_member
+from release_locations import release_locations, verify_parts
 
 SCHEMA = decode(read_member(ROOT, "schema/latest-v1.schema.json"), "latest schema")
 
@@ -21,6 +22,12 @@ def git(*args):
 
 def sha256(raw):
     return hashlib.sha256(raw).hexdigest()
+
+
+def asset_blob(source, manifest_commit):
+    commit, path = source
+    git("merge-base", "--is-ancestor", commit, manifest_commit)
+    return git("cat-file", "blob", f"{commit}:{path}")
 
 
 class LatestPointer(unittest.TestCase):
@@ -46,14 +53,22 @@ class LatestPointer(unittest.TestCase):
         self.assertEqual(sha256(raw), self.pointer["manifest_sha256"])
         snapshot = decode(raw, path)
         self.assertEqual(snapshot["generation"], generation)
+        zip_loc, anchors_loc, parts_loc = release_locations(snapshot, commit)
         archive = snapshot["archive"]
         self.assertEqual(archive["filename"], "interface-catalog.zip")
-        data = blob(folder + archive["filename"])
+        data = asset_blob(zip_loc, commit)
         self.assertEqual(len(data), archive["bytes"])
         self.assertEqual(sha256(data), archive["sha256"])
+        if parts_loc is not None:
+            # Each part uses the table's commit (not necessarily the ZIP's commit).
+            table = asset_blob(parts_loc, commit)
+            part_commit, part_path = parts_loc
+            part_dir = part_path.rsplit("/", 1)[0]
+            verify_parts(archive, table, lambda name, size:
+                         git("cat-file", "blob", f"{part_commit}:{part_dir}/{name}"))
         anchors = snapshot["app_source_anchors"]
         self.assertEqual(anchors["filename"], "app-source-anchors.json")
-        self.assertEqual(sha256(blob(folder + anchors["filename"])), anchors["sha256"])
+        self.assertEqual(sha256(asset_blob(anchors_loc, commit)), anchors["sha256"])
 
         with zipfile.ZipFile(io.BytesIO(data)) as zf:
             catalog = zf.read("catalog.json")

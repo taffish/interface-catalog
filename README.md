@@ -16,9 +16,17 @@ To verify a checkout, use this [set of App source anchors](releases/2026-12-10.3
 
 ### Find the current snapshot
 
-Machines read [`latest.json`](latest.json) from `main` for discovery. Its [v1 schema](schema/latest-v1.schema.json) contains only `schema_version`, `manifest_url` and `manifest_sha256`. Fetch that exact URL and verify the SHA-256 of the **manifest bytes**. The manifest identifies the generation and gives the ZIP filename (relative to the manifest), byte count and SHA-256. Do not download the ZIP from `main`.
+Machines read [`latest.json`](latest.json) from `main` for discovery. Its [v1 schema](schema/latest-v1.schema.json) contains only `schema_version`, `manifest_url` and `manifest_sha256`. Fetch that exact URL and verify the SHA-256 of the **manifest bytes**. The manifest identifies the generation, the ZIP and its expected byte count and SHA-256. Do not download the ZIP from `main`.
 
-Publish in two steps: first add a new immutable snapshot under `releases/<generation>/`; then update `latest.json` to the full commit that introduced its manifest. Ordinary commits leave the pointer unchanged. This pointer announces the GitHub snapshot only: it does not certify a Gitee mirror or authorize promotion in the production App Index.
+Publish in two steps: first add a new immutable snapshot under `releases/<generation>/`; then update `latest.json` to the full commit that introduced its manifest. Ordinary commits leave the pointer unchanged. Discovery announces the official snapshot; it does not promote the production App Index pointer.
+
+### Archive and optional parts
+
+The [2026-12-10.4 release manifest](releases/2026-12-10.4/snapshot.json) points to the **same ZIP** as 2026-12-10.3. It describes files, not download sites; no App or interface revision has changed.
+
+- **Whole ZIP:** with `locations_version: 1`, read `archive.source` and `app_source_anchors.source`. Each contains a full Git commit and a path relative to this repository. Fetch those exact files, verify their digests and the ZIP byte count, then check the catalog and its referenced members. No parts list or mirror is needed. Older manifests without locations use the files beside the manifest at the same commit.
+- **Parts (optional):** `archive.parts.source` locates a checksum list. It may use a later commit than the ZIP. Verify the list against `archive.parts.bytes` and `sha256` before using it. Each line contains a lowercase SHA-256, two spaces and a sequential filename starting at `interface-catalog.zip.part-aa`. Fetch from the list's pinned directory; check each digest and length. There must be `count` parts, each non-final part exactly `part_bytes` (at most 8 MiB), and the final part the remaining bytes. Join in order and verify against the **whole ZIP's** byte count and SHA-256.
+- **Site selection** belongs to the client, not to this manifest or the App Index. Use the configured repository endpoint for the manifest and its assets, keeping the original commit and path. Do not silently switch sites on failure or replace a previously verified local copy.
 
 ## Test a consumer
 
