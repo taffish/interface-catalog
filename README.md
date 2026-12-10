@@ -2,7 +2,15 @@
 
 [简体中文](README.cn.md)
 
-This catalog associates a TAFFISH App release with its parameter description (`interface.cwl`) and review record (`review.json`). The [root catalog](catalog.json) lists enabled entries only. **It is currently empty.** The ZIP below is for integration tests; it is not a production catalog or an installable App.
+This catalog associates each listed TAFFISH App release with one parameter description (`interface.cwl`) and its public review (`review.json`). Match the exact App, wrapper version (including `-rN`) and source commit in the [catalog](catalog.json). A description revision is not a new App release.
+
+## Download the catalog
+
+[Download the 2026-12-10.1 ZIP](releases/2026-12-10.1/interface-catalog.zip) · [SHA-256](releases/2026-12-10.1/interface-catalog.zip.sha256) · [Contents and scope](releases/2026-12-10.1/snapshot.json)
+
+The ZIP contains the catalog and the two files it references for each enabled version. It contains no App software, images or test data. Each review records the declared coverage and limits of the checks. The first edition used AI-assisted review and static checks; an independent human first-use walkthrough was waived, not performed. Publishing this snapshot on GitHub does not enable automatic downloads in the TAFFISH CLI or change the App Index.
+
+To verify a checkout, use this [set of App source anchors](releases/2026-12-10.1/app-source-anchors.json), rebuilt from the App Index and the corresponding release tags. For independent verification, compare these records with a trusted App Index and release sources. To pin a download, use a full commit SHA in place of `main`.
 
 ## Test a consumer
 
@@ -13,13 +21,13 @@ The 1,991-byte ZIP contains a catalog and two files for the fictional `fixture-t
 From a checkout with Python 3.11 or later:
 
 ```sh
-python3 -B scripts/validate_catalog.py
+python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.1/app-source-anchors.json
 python3 -B scripts/validate_catalog.py tests/fixtures/snapshot --anchors tests/fixtures/release-anchor.json
 python3 -B -m unittest discover -s tests -p test_catalog.py
 ```
 
-The first check expects zero enabled entries; the second expects one test entry. The [schema](schema/catalog-v1.schema.json) describes the catalog format. These checks verify metadata and bytes; they do not install or run an App or enable catalog downloads in TAFFISH Core.
+The first check validates the published catalog; the second expects one synthetic test entry. See the [schema](schema/catalog-v1.schema.json). These checks validate metadata and bytes; they do not install or run an App.
 
 ## License
 
-The original catalog code, schema, documentation and synthetic fixtures in this commit are licensed under [Apache-2.0](LICENSE). This does not change the license of any third-party software, descriptor or evidence.
+TAFFISH-authored catalog code, schema, documentation, descriptions, public reviews and fixtures are licensed under [Apache-2.0](LICENSE); attribution: **TAFFISH contributors**. Third-party material retains its own terms. Each published review includes the license texts and attributions applicable to its entry, including in the offline ZIP.

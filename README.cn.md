@@ -2,7 +2,15 @@
 
 [English](README.md)
 
-本库按 TAFFISH App 的确切发行版关联参数描述（`interface.cwl`）与审核记录（`review.json`）。[根目录的有效清单](catalog.json)只列已启用的条目，**目前为空**。下面的 ZIP 用于开发联调，不是正式参数库，也不是可安装的 App。
+本库为收录的每个 TAFFISH App 发行版提供一份参数描述（`interface.cwl`）和一份公开审核记录（`review.json`）。请在[有效清单](catalog.json)中匹配 App、完整包装版本（含 `-rN`）及源码提交。描述修订不是 App 新版本。
+
+## 下载参数库
+
+[下载 2026-12-10.1 整包 ZIP](releases/2026-12-10.1/interface-catalog.zip) · [SHA-256](releases/2026-12-10.1/interface-catalog.zip.sha256) · [收录数量和范围](releases/2026-12-10.1/snapshot.json)
+
+ZIP 里只有总清单及每个已启用版本的两份文件，没有 App 程序、镜像或测试数据。各版审核记录列出已描述的范围和验证边界。首批经过 AI 辅助审阅和静态检查；本批免独立真人首次使用走查，未将其记为已完成。在 GitHub 发布参数库，不代表当前 TAFFISH 客户端已开启自动下载，也不改变 App Index。
+
+校验仓库副本时可使用[本批 App 来源锚点](releases/2026-12-10.1/app-source-anchors.json)，它们由 App Index 和各仓库固定发行标签重建。独立验真时请对照可信 App Index 与发行源码；需要固定下载地址时，用完整提交 SHA 代替 `main`。
 
 ## 用测试包联调
 
@@ -13,13 +21,13 @@ ZIP 共 1,991 字节，包含一份清单，以及虚构 App `fixture-tool 1.0.0
 在仓库根目录用 Python 3.11 或更新版本运行：
 
 ```sh
-python3 -B scripts/validate_catalog.py
+python3 -B scripts/validate_catalog.py --anchors releases/2026-12-10.1/app-source-anchors.json
 python3 -B scripts/validate_catalog.py tests/fixtures/snapshot --anchors tests/fixtures/release-anchor.json
 python3 -B -m unittest discover -s tests -p test_catalog.py
 ```
 
-第一项应读到 0 个有效条目，第二项应读到 1 个测试条目。[清单格式](schema/catalog-v1.schema.json)说明字段含义。这些检查核对元数据与原文字节，不安装或运行 App，也不代表 TAFFISH Core 已接入此库。
+第一项校验正式清单，第二项应读到一个合成测试条目。字段含义见[清单格式](schema/catalog-v1.schema.json)。这些检查核对元数据与原文字节，不安装或运行 App。
 
 ## 许可
 
-本次提交中的自有代码、清单格式、文档和合成测试样例采用 [Apache-2.0](LICENSE)。第三方软件、描述文件和证据材料的许可不因收录而改变。
+TAFFISH 原创的库代码、清单格式、文档、参数描述、公开审核记录和测试样例采用 [Apache-2.0](LICENSE)，署名 **TAFFISH contributors**。第三方材料保留原许可；每个公开审核件随附适用的许可全文和署名，离线 ZIP 中同样可查。

@@ -1,4 +1,1985 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "repository": "https://github.com/taffish/bam-qc-flow",
+      "app": "bam-qc-flow",
+      "command": "taf-bam-qc-flow",
+      "version_id": "0.1.0-r1",
+      "source": {
+        "commit": "f6020a8027a26279fde6689af537e7f0a3968d63"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/bam-qc-flow/0.1.0-r1/rev-2/interface.cwl",
+        "sha256": "babfe3d4446d7724e01157bb878133744486325fe4bdf27d3549c437fac07533",
+        "bytes": 29409
+      },
+      "review": {
+        "path": "entries/bio/flows/bam-qc-flow/0.1.0-r1/rev-2/review.json",
+        "sha256": "7685f590423bdfdebcf6aae176ba25191473d6522be94502f71a3f66bd9f89c8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bam-qc-flow",
+      "app": "bam-qc-flow",
+      "command": "taf-bam-qc-flow",
+      "version_id": "0.2.0-r1",
+      "source": {
+        "commit": "27741bad81874b8762b76545520a40a516b87b34"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/flows/bam-qc-flow/0.2.0-r1/rev-3/interface.cwl",
+        "sha256": "7a0838da180b4554e07d912d5d2258c4c236ad9717a5cea0f7c12ca6bc8d37bc",
+        "bytes": 29124
+      },
+      "review": {
+        "path": "entries/bio/flows/bam-qc-flow/0.2.0-r1/rev-3/review.json",
+        "sha256": "5f3e63e6dc74bf24eadaa12f41a1b515c963a2dc8fe2b6b7e209e3f7e8766fc9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blast-flow",
+      "app": "blast-flow",
+      "command": "taf-blast-flow",
+      "version_id": "0.1.0-r2",
+      "source": {
+        "commit": "f0f296461274a139e066de4948f8d7a3d2e76d8f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/blast-flow/0.1.0-r2/rev-2/interface.cwl",
+        "sha256": "d6be4df94acf685d261c6a01ee2d937994cfbb696c1bbe5e258659b9c1fd2c41",
+        "bytes": 40657
+      },
+      "review": {
+        "path": "entries/bio/flows/blast-flow/0.1.0-r2/rev-2/review.json",
+        "sha256": "a51b006b28ab51f92f4905bac75d4e2ee842209770b643aeb00e5b097da65a96"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blast-flow",
+      "app": "blast-flow",
+      "command": "taf-blast-flow",
+      "version_id": "0.2.0-r1",
+      "source": {
+        "commit": "3b5f0189e17dcfea59dc3878beda5edceb9a2c67"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/blast-flow/0.2.0-r1/rev-1/interface.cwl",
+        "bytes": 50226,
+        "sha256": "38d0414afbf7b481e442db856e207ed3b02a167c148b9b5986b8e0dcba91e186"
+      },
+      "review": {
+        "path": "entries/bio/flows/blast-flow/0.2.0-r1/rev-1/review.json",
+        "sha256": "5186d6baf122168733a57cf23aa0d772849aa673f873818924beeefa040d1c9e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/blast-flow",
+      "app": "blast-flow",
+      "command": "taf-blast-flow",
+      "version_id": "0.3.0-r1",
+      "source": {
+        "commit": "d947d850f05f0127f75be0b7f4693a4462e97a64"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/blast-flow/0.3.0-r1/rev-1/interface.cwl",
+        "bytes": 51708,
+        "sha256": "75a9e1f0d4edd4830406e0a87e67049a96d5f5f20ce7997470837be568af3464"
+      },
+      "review": {
+        "path": "entries/bio/flows/blast-flow/0.3.0-r1/rev-1/review.json",
+        "sha256": "05eae6e85454224cbb515e64994d26d335206bdad40099fcbe644873453a7881"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/ngs-qc-flow",
+      "app": "ngs-qc-flow",
+      "command": "taf-ngs-qc-flow",
+      "version_id": "0.1.0-r1",
+      "source": {
+        "commit": "b77cabebedad9ac13266a2916f6fbea494e2cee1"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.1.0-r1/rev-2/interface.cwl",
+        "sha256": "26a82f0698e7b40910046e76a91f56fdb0f3876f728618a8f2c76f765d186cf5",
+        "bytes": 56312
+      },
+      "review": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.1.0-r1/rev-2/review.json",
+        "sha256": "b61fce7519839a1bdea665c0fc002ec7e002ed2c81486cfcf615161e600cd445"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/ngs-qc-flow",
+      "app": "ngs-qc-flow",
+      "command": "taf-ngs-qc-flow",
+      "version_id": "0.1.0-r2",
+      "source": {
+        "commit": "e37c8603960ecd5d317e5ca825f17d48a0fbe913"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "25d5fd33c37f7602db421b9265853f9b72fd76f3174850d80bc3c1434ce42d07",
+        "bytes": 55420
+      },
+      "review": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.1.0-r2/rev-1/review.json",
+        "sha256": "d4387f9fbac98bf67a6ff273214283b0ab14b180608ab60ea2248cd8ac7f9a26"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/ngs-qc-flow",
+      "app": "ngs-qc-flow",
+      "command": "taf-ngs-qc-flow",
+      "version_id": "0.2.0-r1",
+      "source": {
+        "commit": "7521db5229ddcfa28a286bf4096f4788b7d350aa"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.2.0-r1/rev-1/interface.cwl",
+        "sha256": "98bdab5a5479ec98e46ad97cbd09eb0c1495baff869d4d309298cb180063a134",
+        "bytes": 60298
+      },
+      "review": {
+        "path": "entries/bio/flows/ngs-qc-flow/0.2.0-r1/rev-1/review.json",
+        "sha256": "9eb0ed1b4feec566ed52ff759bed1546e8a278ca1643d5a1eeefee1711279751"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/phylogeny-flow",
+      "app": "phylogeny-flow",
+      "command": "taf-phylogeny-flow",
+      "version_id": "0.1.0-r1",
+      "source": {
+        "commit": "1703623000ece9a1f53cdca4585ff598badcabc6"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/phylogeny-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "76cbfc79899566c2df1e0047aceb80adb63e91f37238f7ce0b8ee1c02c0a2f4c",
+        "bytes": 55906
+      },
+      "review": {
+        "path": "entries/bio/flows/phylogeny-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "e889decb4a75a6fd471529017d968c3a0425660386541457647a85fadc0c673e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/phylogeny-flow",
+      "app": "phylogeny-flow",
+      "command": "taf-phylogeny-flow",
+      "version_id": "0.2.0-r1",
+      "source": {
+        "commit": "26c89aa7c51e24cf39d728179d6805b45c6d8507"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/phylogeny-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "5aa729bf30c2d666a47f48ee3169a1d28969cc3f587b93e614a95721c7663304",
+        "bytes": 59323
+      },
+      "review": {
+        "path": "entries/bio/flows/phylogeny-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "2a3f6fe26c0c0a6351db4d3226be66f79328fea8b26fe03bcc2bdb50602c2d48"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-standard-flow",
+      "app": "rnaseq-standard-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-standard-flow",
+      "source": {
+        "commit": "c8cce618620ccbe4cfa2561dc9e428878dee1623"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "8f60d0d42d9b7a4051410e2be865b5b2474e2fd41f565f30c50730a4798eff81",
+        "bytes": 110626
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "0127cbc42b2e27061f6b52a27c0fe336433d2a78d409efb566a66d8f7bbff229"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-standard-flow",
+      "app": "rnaseq-standard-flow",
+      "version_id": "0.1.0-r2",
+      "command": "taf-rnaseq-standard-flow",
+      "source": {
+        "commit": "448273268746a24fc158c905b2a3343fa39fc3fa"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "e51398683def2ff03cad3b976a5d00e8261581d79a8b9b5bd84a4f54a6f84a25",
+        "bytes": 112886
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.1.0-r2/rev-1/review.json",
+        "sha256": "5a4706577fdbcab5a00ca2727b96097c018aa51604663ca46ed1db763d2daa7e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-standard-flow",
+      "app": "rnaseq-standard-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-standard-flow",
+      "source": {
+        "commit": "0f126229db8a735b32d49186404b30b616acded4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.2.0-r1/rev-1/interface.cwl",
+        "sha256": "3c55f6fa156e9ec756d19dbc493c7b009d9b42a0339a2c462efc470a2f081032",
+        "bytes": 159889
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.2.0-r1/rev-1/review.json",
+        "sha256": "9228ad48422f4451459bc122d2d839fec49b5222585389ad56df442c20acc867"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-standard-flow",
+      "app": "rnaseq-standard-flow",
+      "version_id": "0.2.0-r2",
+      "command": "taf-rnaseq-standard-flow",
+      "source": {
+        "commit": "ff45a77327d94ef1f8d0e59e6c33013ac8d9ff47"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.2.0-r2/rev-1/interface.cwl",
+        "sha256": "e75db67462168d9c2a50d03af87f9740f3430e81868a4c772b2f6a4aca8f9020",
+        "bytes": 162640
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.2.0-r2/rev-1/review.json",
+        "sha256": "9f00fc8c5c382ab7d0172862f4554267d08b90ffe62abe517ecc6f7707b005a0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-standard-flow",
+      "app": "rnaseq-standard-flow",
+      "version_id": "0.3.0-r1",
+      "command": "taf-rnaseq-standard-flow",
+      "source": {
+        "commit": "54ac107a934f7772bfafa90bdb7c6e1e7210acd4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.3.0-r1/rev-2/interface.cwl",
+        "sha256": "8aca2a72ab7dcdfba24284f0062f721064a2f8051db11c0651fbab8aecdc5bf2",
+        "bytes": 191383
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/rnaseq-standard-flow/0.3.0-r1/rev-2/review.json",
+        "sha256": "2bd9d33f3f5c51ebfa78a8c38dcac9cafe2aa54cb9f9bd4060e6bc41a997ffd9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-alignment-flow",
+      "app": "rnaseq-alignment-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-alignment-flow",
+      "source": {
+        "commit": "966047f143608dac59e9abd57ccff92ad3ba5660"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-flow/0.1.0-r1/rev-2/interface.cwl",
+        "sha256": "52185bd62721fe91016002f21587f91112d0896583a50e1ae44e62bb8e085604",
+        "bytes": 40089
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-flow/0.1.0-r1/rev-2/review.json",
+        "sha256": "cc8bea0cbf10cc2d9d6987a21a6f26f40f5cce9927f2d8d23a12d191fab8ac0c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-alignment-flow",
+      "app": "rnaseq-alignment-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-alignment-flow",
+      "source": {
+        "commit": "62ae82977e8c5c35cc288adfdce9de64db419ca8"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-flow/0.2.0-r1/rev-3/interface.cwl",
+        "sha256": "c1c746a447c508ce4cbf7aa63f257b392943a15c318946d30d9e88210192b43b",
+        "bytes": 43934
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-flow/0.2.0-r1/rev-3/review.json",
+        "sha256": "b9a70ef8c7ac533b4e0b8f480cd346db8b24be3359b9420558591320ecb26563"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-alignment-qc-flow",
+      "app": "rnaseq-alignment-qc-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-alignment-qc-flow",
+      "source": {
+        "commit": "8bfb188e83def0659d40e43712bce120f002f55c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "2292e4964eb3331111941efe7913977fdb2c46204550298735178b128c7f5cc5",
+        "bytes": 48708
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "ffe937e9a14726f0d6912815d656370fbb4bdfeec473dc4093a31549d0fd546d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-alignment-qc-flow",
+      "app": "rnaseq-alignment-qc-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-alignment-qc-flow",
+      "source": {
+        "commit": "abde7eec0b2a0f66411dae2fb0cc6210a30206be"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "2528700fb957b6dc3375fd43acf9be165186b146db9bd51d013dc5209d5736e1",
+        "bytes": 52717
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-alignment-qc-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "59623bf0b5064993d93b6132e8ac0cfda1f1172900b2243d0b675f3c9526d7b8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-count-flow",
+      "app": "rnaseq-count-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-count-flow",
+      "source": {
+        "commit": "7fc85bf6ca29f09eab50c8c35ef45f665e7e18f6"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-count-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "e6735be80a2f357b2b8d101f51f28e42ddfd46b5e0bb7d51a4e1a4978713d27c",
+        "bytes": 37351
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-count-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "d081cea8d47db4c89a1e9ed32acdd48d8e9f97bb1d6acce31854e5d4966adf0c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-count-flow",
+      "app": "rnaseq-count-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-count-flow",
+      "source": {
+        "commit": "9ae73cdde467a0bd71b46f834c9fabc22059c25e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-count-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "702817768441ee8bad32b4826d39611ee6a19ef9f2d761e9923e32b8233af690",
+        "bytes": 39728
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-count-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "757bddbfb0ec26f1620f1ac1e11d2b60d748f604078b674a6b5c42dc1c9a982e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-de-flow",
+      "app": "rnaseq-de-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-de-flow",
+      "source": {
+        "commit": "89397fe4724a1abf7a7a5cf2167d8df4ae5830b7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "7ef405bb7568cf487a3fc53fd1c9a314e5b158376e086614d3450a5580ab14d6",
+        "bytes": 70728
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "962e9a7b75369c8532fc96ac19d4ea937607730884b761b3178e9ca558a88c26"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-de-flow",
+      "app": "rnaseq-de-flow",
+      "version_id": "0.1.0-r2",
+      "command": "taf-rnaseq-de-flow",
+      "source": {
+        "commit": "39f4220d8188a47a4d7fd1251c1ab0825e99962f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "60da964c21e822da2b6ed17b2d645a984b329d79c06482b136d4689389b50bba",
+        "bytes": 76380
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.1.0-r2/rev-1/review.json",
+        "sha256": "d4d4439b6a0459fd095be870aaada6d7bfbeb6cdc633a24b394137fd0c3fe930"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-de-flow",
+      "app": "rnaseq-de-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-de-flow",
+      "source": {
+        "commit": "b1d03524100dcf85e7b80d08fd2f2f1e6006f255"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "245a1dba71cfb9d4ed2df3382b6e8b2a01e5280a6f8980f6cf954506474f78ac",
+        "bytes": 79639
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-de-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "0cae214855d158465e1d12d04627fe8f145b1e94275892f587f6ca0740a5752b"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-annotation-flow",
+      "app": "rnaseq-denovo-annotation-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-denovo-annotation-flow",
+      "source": {
+        "commit": "023944f54e7ea58245b81e4d4e725bdda1e154f0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "a47e76d605582bcc4af8888b88854915ba62fdadbea6d16c212b81d29ab2faec",
+        "bytes": 45553
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "03260f102c891baf32bc489352fd771b073e8ea10847e84f7f0dd9f0facb8797"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-annotation-flow",
+      "app": "rnaseq-denovo-annotation-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-denovo-annotation-flow",
+      "source": {
+        "commit": "b86edc3dff7e51027fb887f1a356b5b9c950b786"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "5447f2227f202ff5b1065f31db857b3f37a7052628bd9ff8a31b7f9942150246",
+        "bytes": 48934
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-annotation-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "1e8a627e865aab3b7fb7fecf9a9edecc689621f77abf69bbff07125b93985819"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-assembly-flow",
+      "app": "rnaseq-denovo-assembly-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-denovo-assembly-flow",
+      "source": {
+        "commit": "e7daa2c4fc79a15fb29517257d076d87693f9707"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "917f852931e26dc62e3cf6c728b23bbb6ecaf0d9ac0c398c84958433b9f763b3",
+        "bytes": 43401
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "3390a6e2a0f895df71dd9d52f3520e43321416d0318170996d763f596334a169"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-assembly-flow",
+      "app": "rnaseq-denovo-assembly-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-denovo-assembly-flow",
+      "source": {
+        "commit": "ba167e98aeaad5548095bd2214c63224e9d33cbb"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "8dbf98b115746059c776c198eb1d217512d81159915d98ae453238e4fd3b9768",
+        "bytes": 47857
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-assembly-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "5a3c40953d1470d78d642d87c6d27f37feac571c9577bdd80e2a8f4346d718ae"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-expression-flow",
+      "app": "rnaseq-denovo-expression-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-denovo-expression-flow",
+      "source": {
+        "commit": "487d475a2c6ca665e520a13e12de16fbcd3562bc"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "5c2b9090e6bc0a0d497de5c42e2478e90525ee2589a2f28c448bb5fc658c796a",
+        "bytes": 61852
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "3c80aa80b15297b30deb602f78b82cabb7204d38b0d109ff0071ecaccdaba956"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-denovo-expression-flow",
+      "app": "rnaseq-denovo-expression-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-denovo-expression-flow",
+      "source": {
+        "commit": "6605ad97bcea7519768f38c174d25baae3b26a49"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "d14d6c364fb0c1b3ab7e44d92a0ad797224e1aa1ed2ec99bccf3e91de03cffc7",
+        "bytes": 66697
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-denovo-expression-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "1e89c1baaa18d9724ecf68b0c22740af0a42df5bb105889127a8ce1ad37598da"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+      "app": "rnaseq-enrichment-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-enrichment-flow",
+      "source": {
+        "commit": "a3d48700cc0550be252ceb575bf8245a0c01c7be"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "3ca66e2934fe71063dad4c8228eb0d1a1f038f0cd45fe0cdfec2cd6d1692232b",
+        "bytes": 57773
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "d015bb34241ffba651876cf60b9bad6f8f6549ef95a0c9dd40d4e75ec781323e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+      "app": "rnaseq-enrichment-flow",
+      "version_id": "0.1.0-r2",
+      "command": "taf-rnaseq-enrichment-flow",
+      "source": {
+        "commit": "7e0d71d8a0e7e66b8bb106cffdfac786b4c19e9d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "7bf663554b77ad846213111fd65c4aa5341ad48be541dd6b9a5c52ac619986a1",
+        "bytes": 60992
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r2/rev-1/review.json",
+        "sha256": "ff9175db82d2b1abbd4a9bef9305477dffa96c4d4137ceefb9e897f75df7d0f8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+      "app": "rnaseq-enrichment-flow",
+      "version_id": "0.1.0-r3",
+      "command": "taf-rnaseq-enrichment-flow",
+      "source": {
+        "commit": "72cb419d99bff464d38cd483ef4a5171407d57c4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r3/rev-1/interface.cwl",
+        "sha256": "593b0cccfd8548e3aeeb2e0bc7fb6b57626ecd4e31f52b5fb1c6c2966183d296",
+        "bytes": 64827
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.1.0-r3/rev-1/review.json",
+        "sha256": "b2e772a31a147da928c8a71c5c4dc2e8d6cb8343aec82937813ded18a0f48a0a"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-enrichment-flow",
+      "app": "rnaseq-enrichment-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-enrichment-flow",
+      "source": {
+        "commit": "633a13101b74274ac1abd3c85021c1b61c235494"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "e99b9e9cdac423b43655ee761bab5871b50834f0a119ee07cfb6d586877d4263",
+        "bytes": 70335
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-enrichment-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "69fbb9b6d26d738c24e2a8ae44386bbdcb8f92dae9ea40f4f4ea963eb7c48d28"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-expression-flow",
+      "app": "rnaseq-expression-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-expression-flow",
+      "source": {
+        "commit": "5692ecab17b6a558b4875ad9c534ffc98f8e7115"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-expression-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "2f1e67f67870e391d12f9524bae6bf36ab1edc745e52078279b307a9067cb001",
+        "bytes": 47990
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-expression-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "9b17e6c883c97379e5b9a3e8c9f16141c999d50387cf4c324603cf10c6b0e980"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-expression-flow",
+      "app": "rnaseq-expression-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-expression-flow",
+      "source": {
+        "commit": "919b315ad3a21068c2b6aacc3afada85b4199efd"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-expression-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "82c0fddde639c8a4cb1f1dfea964627a19e2fe5edb5549aa08141116d16bb24d",
+        "bytes": 53232
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-expression-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "1765949fc0aef901e8f75b64b6899a6acad5a3c13142ea001d38b94876de0e00"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-index-flow",
+      "app": "rnaseq-index-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-index-flow",
+      "source": {
+        "commit": "770102b15e67b3433032a70118a89d1022180665"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-index-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "ae339ccea4cb888ddb974edeb956d3ba6573aadd86a94b552fef72e3abf2be0c",
+        "bytes": 50145
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-index-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "3d928b121af0bf9f94695bd7b3cea9175b6a7095f681bc392be23ebccdbd34e3"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-index-flow",
+      "app": "rnaseq-index-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-index-flow",
+      "source": {
+        "commit": "fdaa4a55f7827a531a7539c48171f69e970efbbc"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-index-flow/0.2.0-r1/rev-2/interface.cwl",
+        "sha256": "451a36d3ada6c9879543e861dd619fbddb9cba082dfab126964e28f7bfab5f92",
+        "bytes": 53681
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-index-flow/0.2.0-r1/rev-2/review.json",
+        "sha256": "4b78b7acf49cebd52f0e941d6d305a252bd9c763772fb4d3b148ce7d47d8bd58"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "e48f84e8b568d4ab38b13383ebc99b9897d266d3"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "2b8bb6379cafe3e80bb54337c2ef1f20a3dd1e38f0f863084b1e2265889f86a3",
+        "bytes": 63197
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r1/rev-1/review.json",
+        "sha256": "3103a798181ac5c2d86cdacf88036afbfe295aec3ffcbc01e23ec2c03d7e7f12"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.1.0-r2",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "5375eb1853fcf281f7359a3d591ed09f935f0814"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "17db2a74fb0ace65fe9d4dd1b4ddf3aabe93c691a7aa19bd126e8633067b4acb",
+        "bytes": 92097
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r2/rev-1/review.json",
+        "sha256": "449c89e6df681d1aa9a5117db8b529d3c3f6ca26f9af27e3a4dc270f0773d6a0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.1.0-r3",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "f29a04a9de9ad452424aae22b18511c8d721a7e2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r3/rev-1/interface.cwl",
+        "sha256": "63bfedc5492c732abadc5422d5397cb54a939c357193c3257affe7c6425b7962",
+        "bytes": 94341
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r3/rev-1/review.json",
+        "sha256": "70d45a8b3e8d29ed9208fbe511234b670e73469c251461fa6848824de29ddc8a"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.1.0-r4",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "9c14c028c2fcfd57e9cb1320532c9592741fdbbe"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r4/rev-1/interface.cwl",
+        "sha256": "d99661ed254a4fff8a577682041f26518124fa8d657218e19a74db9ac5297dcd",
+        "bytes": 98083
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.1.0-r4/rev-1/review.json",
+        "sha256": "498186bb0a06e37f4d583f4f339a9fb335eda6c46e78a7cc4c6c846f4dfbad73"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.2.0-r1",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "57d2ca6ea190fc7f21908cf04dbfcd88c5eff75c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.2.0-r1/rev-1/interface.cwl",
+        "sha256": "a72e9e489726554c90cf196a322a5eb733ad70998135a237c3473c333336436d",
+        "bytes": 198499
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.2.0-r1/rev-1/review.json",
+        "sha256": "2e82ebd39b5cf86c4e4e40f6c044eed57fe3f3ce5508e4a7c4806d1fa1713f2e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "version_id": "0.2.0-r2",
+      "command": "taf-rnaseq-report-flow",
+      "source": {
+        "commit": "e986d09b236d81fba601d597f2af0b6ac9fb7ed4"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.2.0-r2/rev-1/interface.cwl",
+        "sha256": "9301462a9fdea133d2431f813817dc388971f721fc7196d5d34403c0b7b7593f",
+        "bytes": 203717
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.2.0-r2/rev-1/review.json",
+        "sha256": "9388d561831a24a9af3bfd736f71a93038d2f30adcb8daab9b341c6f84a24b9c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "command": "taf-rnaseq-report-flow",
+      "version_id": "0.3.0-r1",
+      "source": {
+        "commit": "7af3932513569771cf87c1d3b6115710e48647a2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.3.0-r1/rev-1/interface.cwl",
+        "sha256": "ae4e097c559110a9adc90b0124e04b37d4e3fb3b3e47c70605469c9a9fd0d12c",
+        "bytes": 222019
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.3.0-r1/rev-1/review.json",
+        "sha256": "1f30cf6ec9a9328de6f0243a4a63a38315e19ac35cedb94806c08c2dbad60da4"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-report-flow",
+      "app": "rnaseq-report-flow",
+      "command": "taf-rnaseq-report-flow",
+      "version_id": "0.3.0-r2",
+      "source": {
+        "commit": "3bbbb1b21ab5535c410d39521b587f536bb4d73e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.3.0-r2/rev-1/interface.cwl",
+        "sha256": "e46cee9191162f0b3c5a2e367f8a732fb5541de1abcb4122154cbf0e8f9f8315",
+        "bytes": 227481
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/subflows/rnaseq-report-flow/0.3.0-r2/rev-1/review.json",
+        "sha256": "ad076606aae51832ef1696dde490ec631c1fbd7e9835ab6f501b053cdf925d51"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-yeast-get-data",
+      "app": "rnaseq-yeast-get-data",
+      "command": "taf-rnaseq-yeast-get-data",
+      "version_id": "0.1.0-r1",
+      "source": {
+        "commit": "1f7bdbc18375792e1684c9a578a8b019d46d0b85"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data/0.1.0-r1/rev-1/interface.cwl",
+        "sha256": "eb2b1f2066e1c02a30b1830b33ceffb8debb4fd74805aac187429105edbdf523",
+        "bytes": 70837
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data/0.1.0-r1/rev-1/review.json",
+        "sha256": "3dcad7017a18864fa5fc6bb8ec62ab8dea6c0cc1cd5fe70d9dccec19b1a77e60"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/rnaseq-yeast-get-data",
+      "app": "rnaseq-yeast-get-data",
+      "command": "taf-rnaseq-yeast-get-data",
+      "version_id": "0.1.0-r2",
+      "source": {
+        "commit": "554d2e15e21d45a6971ef8e7a5737c4f3f9cc47d"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data/0.1.0-r2/rev-1/interface.cwl",
+        "sha256": "4daa80876147eabc5285eb09e5455b1b690d181dbeb489257fafc59573c2b67b",
+        "bytes": 81711
+      },
+      "review": {
+        "path": "entries/bio/flows/rna-seq/test-data/yeast/rnaseq-yeast-get-data/0.1.0-r2/rev-1/review.json",
+        "sha256": "c43fb8d0383a91ddc148d915d44c22bbe6b77c892de3696236557019d967bbc0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.16.2-r1",
+      "source": {
+        "commit": "3c4e21fabf0691cf948b9971d79e8669384c1386"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.16.2-r1/rev-4/interface.cwl",
+        "sha256": "2e7f34e57b1920dc919cba6f39d91c2ae564e9be17cd74405dcb1bb474776682",
+        "bytes": 526491
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.16.2-r1/rev-4/review.json",
+        "sha256": "6f994c90f97e2ff3996817a1b75c55f28f863016e177496cd951706703a15ee4"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.17.0-r1",
+      "source": {
+        "commit": "e9cc664a15edd870e0ea20dd3ad838d79e796964"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.17.0-r1/rev-4/interface.cwl",
+        "sha256": "567ce7b1ee2e4b6ff66d865153e88938ff94f1c766ac086d30b877714c9933b7",
+        "bytes": 466842
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.17.0-r1/rev-4/review.json",
+        "sha256": "c1a2a7340f1631302dc74aa5f7a1e532b8f4f20610bf7ffa644b8af9ecc412e9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.17.1-r1",
+      "source": {
+        "commit": "94341a1edb584f2b3dcbd1ee34b583c6f3e8eea0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.17.1-r1/rev-4/interface.cwl",
+        "sha256": "cb1ab3ab0228f6cb2a5b3b734b807ba20e1a660fd7f1ce38f857599804bf7ba7",
+        "bytes": 491242
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.17.1-r1/rev-4/review.json",
+        "sha256": "c8624d4cd9651fd41b27b94dfa3f01dede6938c960a9aec213951744ea3341bb"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.18.0-r1",
+      "source": {
+        "commit": "035d60457baed3a94fbd7461b03a6d2aa8ce3c49"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 5,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.18.0-r1/rev-5/interface.cwl",
+        "sha256": "177f54e5f4cd81487fab83a130f509045d4b220f7ebdebf0463e22bfbbe4707e",
+        "bytes": 533791
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.18.0-r1/rev-5/review.json",
+        "sha256": "46ea689ef64f30f1905f505d2e3ebf831b9d832659cf42d13d84feef1bf2f196"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "command": "taf-alevin-fry",
+      "version_id": "0.18.1-r1",
+      "source": {
+        "commit": "a2b4d85aee2ae812f1959bd19084f5eeb2de1a4c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 4,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.18.1-r1/rev-4/interface.cwl",
+        "sha256": "04d87d41084d37ef57b4d0b31cea91a070d34e379b0f5ef5d9c794af30ef665a",
+        "bytes": 533791
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.18.1-r1/rev-4/review.json",
+        "sha256": "714b40a9f8c4c4aed887487de9f4aced3b80af63cadc441c3414dd34ba88caf6"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bamtools",
+      "app": "bamtools",
+      "command": "taf-bamtools",
+      "version_id": "2.5.3-r1",
+      "source": {
+        "commit": "580ad7aa5e1e66b0eba2f075758195746db56b6f"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-2/interface.cwl",
+        "sha256": "62c7e219c697df20841bc54031982cd4567d8d0c97678e0f76256c5fca90d356",
+        "bytes": 535647
+      },
+      "review": {
+        "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-2/review.json",
+        "sha256": "4e8db3aada52b242e5b32d7e7543b8e7aa5e2861eeb40e1830ebe8d2d3725f1e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bustools",
+      "app": "bustools",
+      "command": "taf-bustools",
+      "version_id": "0.45.1-r1",
+      "source": {
+        "commit": "19f28466fb1640a0f362fbc03a8052ee52114799"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bustools/0.45.1-r1/rev-1/interface.cwl",
+        "sha256": "e87fcea20b04ecf96a774c96facc612b681fd918f96cffbb7c93ded4d8fbdbae",
+        "bytes": 912765
+      },
+      "review": {
+        "path": "entries/bio/tools/bustools/0.45.1-r1/rev-1/review.json",
+        "sha256": "d70b9a9066b2fea320f8d5b14d6ac4d3cb38b5417041a485efe343318b175b05"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/bustools",
+      "app": "bustools",
+      "command": "taf-bustools",
+      "version_id": "0.45.1-r2",
+      "source": {
+        "commit": "dedda500badcba7bb56daa1d5b2ebfeaabf4aaf1"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bustools/0.45.1-r2/rev-1/interface.cwl",
+        "sha256": "9d34caff778291e8d459adc6a016920d33ba4fa0a66d0b464553a14d474e5c21",
+        "bytes": 912395
+      },
+      "review": {
+        "path": "entries/bio/tools/bustools/0.45.1-r2/rev-1/review.json",
+        "sha256": "40857d2b3f301c476a61a5da2cbe9a38dd02f583e33ce08c8c973459819d9007"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cellbender",
+      "app": "cellbender",
+      "command": "taf-cellbender",
+      "version_id": "0.4.0-r1",
+      "source": {
+        "commit": "1bbf9a0d47c14ae41d31ba77d5163e8942bf37d5"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellbender/0.4.0-r1/rev-1/interface.cwl",
+        "sha256": "ae61c720863d7fe419140d2e756f889a56eba3421d4eea976a3fa7b60fae0c8a",
+        "bytes": 255596
+      },
+      "review": {
+        "path": "entries/bio/tools/cellbender/0.4.0-r1/rev-1/review.json",
+        "sha256": "55e7d925a1442bd27d37014ff85bf0be562fa79a644bec790623db1d736d28c0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cellpose",
+      "app": "cellpose",
+      "command": "taf-cellpose",
+      "version_id": "4.2.1.1-r1",
+      "source": {
+        "commit": "26f738465c880a45fd219c5b7bb9a49beee75981"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellpose/4.2.1.1-r1/rev-1/interface.cwl",
+        "sha256": "b92158a1d0855ae0cc20048f1692d32facda8ada67e7b4dcae1e861538d6d302",
+        "bytes": 333272
+      },
+      "review": {
+        "path": "entries/bio/tools/cellpose/4.2.1.1-r1/rev-1/review.json",
+        "sha256": "723d2b3039d480b85361d1216880312d28d13184a9a611c341c0b4c928d97df0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/celltypist",
+      "app": "celltypist",
+      "command": "taf-celltypist",
+      "version_id": "1.7.1-r1",
+      "source": {
+        "commit": "3ed4498e24eb427d039124b7ae994e464c88006a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/interface.cwl",
+        "sha256": "e9ea041f52f0fe12c0c3cd9360d10cdff75a1c7329bb1f63f7119522ec5c8c95",
+        "bytes": 234025
+      },
+      "review": {
+        "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/review.json",
+        "sha256": "e31390d18b0b5de3ab213104f7e5c6bd8483bf5242767c3d0e16b8444d0423fd"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/chromap",
+      "app": "chromap",
+      "command": "taf-chromap",
+      "version_id": "0.3.2-r1",
+      "source": {
+        "commit": "7d624997c9b3698610d391b45d7682508ccfb546"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/chromap/0.3.2-r1/rev-1/interface.cwl",
+        "sha256": "c1a1c8abc7bcf61dc8d2bbd5014787fba78d29af4b7023875d13fa1d193162c1",
+        "bytes": 428249
+      },
+      "review": {
+        "path": "entries/bio/tools/chromap/0.3.2-r1/rev-1/review.json",
+        "sha256": "b1a14efd2b362fdca4f5b67710323db4187620bf86892a59fb9b1e03f286d3c8"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clair3",
+      "app": "clair3",
+      "command": "taf-clair3",
+      "version_id": "2.0.2-r1",
+      "source": {
+        "commit": "0ce3e45d14e5508745be1c40949e1869b1e1c198"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/clair3/2.0.2-r1/rev-3/interface.cwl",
+        "sha256": "45de1ed360ecd1b5366883d373e1ded5c6a64cdf4a80b0449a2a4811313bff3c",
+        "bytes": 3109692
+      },
+      "review": {
+        "path": "entries/bio/tools/clair3/2.0.2-r1/rev-3/review.json",
+        "sha256": "707f7049998b676a8c7bddd77955e641e4b44996de385a4dad0c5c446f213c33"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.12.0-r1",
+      "source": {
+        "commit": "51d7f6a58ddd87cbd176fa19c805472457ac7e0c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.12.0-r1/rev-2/interface.cwl",
+        "sha256": "21dd99a5961118631c6ac97837d83bc941fd1a678e8f39d986fbf5fe1375bb1b",
+        "bytes": 314080
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.12.0-r1/rev-2/review.json",
+        "sha256": "a782a8405e391bc927b2132569c422998a0c8dc3e8ba0fff553ebd4759bbadee"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.12.2-r1",
+      "source": {
+        "commit": "a0b024fa1a8d4a9a862f0a0cc12ea3faebf4c146"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.12.2-r1/rev-2/interface.cwl",
+        "sha256": "5f4af68121609511dcc5946920561cd2ce9affb0f1fe9fa2ce04bb1aac5d7fe9",
+        "bytes": 318093
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.12.2-r1/rev-2/review.json",
+        "sha256": "70420b9a9043a40ac161b43572732d42daf259c8ebcec8f103ec8ad9655c3b04"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.13.0-r1",
+      "source": {
+        "commit": "a64e85fae31ce558358bb978fb3164b0e1b9c13c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.13.0-r1/rev-2/interface.cwl",
+        "sha256": "ec41aa213e570cfef3777c340244a425d9e44973e60fd31dcab13cff166b8422",
+        "bytes": 386215
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.13.0-r1/rev-2/review.json",
+        "sha256": "87e4d6405bdf8116dceb39cf42c9cb7a9051cc2f0a8a6e7fa57d4780e73b734d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.13.1-r1",
+      "source": {
+        "commit": "80ea660f6ad77eff7d1ac4c1de2e990b6ae56fc7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.13.1-r1/rev-2/interface.cwl",
+        "sha256": "cbf2ad7ef4f2d4ce6a959b565d1fb8a2c6e7dc7caf1cf8b361eddc8416b6193a",
+        "bytes": 400447
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.13.1-r1/rev-2/review.json",
+        "sha256": "0cfe24ef410921da8334681398ce440db26391ca5eeb7bf23f1077b8f3ae54a0"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.13.2-r1",
+      "source": {
+        "commit": "28b6c97313aa75ed0d9f55e24a60886aa17ea549"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.13.2-r1/rev-2/interface.cwl",
+        "sha256": "9b2f653fa828f581af94bb505da78250d4e77b15b4161bfac53be2dc6db120aa",
+        "bytes": 400447
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.13.2-r1/rev-2/review.json",
+        "sha256": "c656a1ebdf5d4c02a994fc9dd85f3da1f2ff45994a0a8bd27cf23fa48a0843ae"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/clipkit",
+      "app": "clipkit",
+      "command": "taf-clipkit",
+      "version_id": "2.14.0-r1",
+      "source": {
+        "commit": "1099fbbb245126b830863a3d5662abf478734c4a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/clipkit/2.14.0-r1/rev-2/interface.cwl",
+        "sha256": "bc21f5bfdc75777b2183ba04d623d1326a526318cc534eeb69955c81dc4da188",
+        "bytes": 481754
+      },
+      "review": {
+        "path": "entries/bio/tools/clipkit/2.14.0-r1/rev-2/review.json",
+        "sha256": "edf5e0dcb48377b2218c539add7c6394456239f02b0ad6b864ca0113cd3cf4ea"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cooler",
+      "app": "cooler",
+      "version_id": "0.10.4-r1",
+      "command": "taf-cooler",
+      "source": {
+        "commit": "56067b61901c97caf579ec72c9f0547c60272099"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cooler/0.10.4-r1/rev-2/interface.cwl",
+        "sha256": "3cfbdc8875f99719a04313227c7cb1fa4b8c863fb9cc0ea106b2fa03427732eb",
+        "bytes": 924737
+      },
+      "review": {
+        "path": "entries/bio/tools/cooler/0.10.4-r1/rev-2/review.json",
+        "sha256": "9c7daa2fb3f38683c524387d426d0132f8abe85b6bbffe0ab6a03b4ca9d75b11"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cooler",
+      "app": "cooler",
+      "version_id": "0.11.0-r1",
+      "command": "taf-cooler",
+      "source": {
+        "commit": "b7a9e855e072a3d0b37c6400d416b8f4a77f18c0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/cooler/0.11.0-r1/rev-3/interface.cwl",
+        "sha256": "0a85963471967cb151b0dd768343518c7e7c68dab5722697b773039ac78efebf",
+        "bytes": 1074630
+      },
+      "review": {
+        "path": "entries/bio/tools/cooler/0.11.0-r1/rev-3/review.json",
+        "sha256": "21e4b1d5d8ee5f36fa294af862c38cf278758405629853663a37ca3bdfd2411d"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cooler",
+      "app": "cooler",
+      "version_id": "0.12.1-r1",
+      "command": "taf-cooler",
+      "source": {
+        "commit": "5888362d8bbe1d39f793c4752e816e6052e79112"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/cooler/0.12.1-r1/rev-3/interface.cwl",
+        "sha256": "e3bc8c6ba33f6c53439337351d54c5dc101482d0341423ff7d57719d963f5c3c",
+        "bytes": 1158752
+      },
+      "review": {
+        "path": "entries/bio/tools/cooler/0.12.1-r1/rev-3/review.json",
+        "sha256": "85d68c7e7bed03201d8f136af2c1939c90672bd2c0bc0fef3a8f1335af4ab564"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cooltools",
+      "app": "cooltools",
+      "version_id": "0.7.1-r2",
+      "command": "taf-cooltools",
+      "source": {
+        "commit": "cd1bf704b121f500b27c4e04e04b8794b4198c66"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-2/interface.cwl",
+        "sha256": "3903b173323de6cd52119c240ed3af53a52b8954fe401ce8fbdba03bf6224cf2",
+        "bytes": 820888
+      },
+      "review": {
+        "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-2/review.json",
+        "sha256": "86b02cff784b4a7d4e468ce1920c5b0765c522eb0cd38a5be6216a4b859dcb90"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/craq",
+      "app": "craq",
+      "version_id": "1.10-r1",
+      "command": "taf-craq",
+      "source": {
+        "commit": "8dc0a64c9024aeddb9d216ee831ffc1cca6e9168"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/craq/1.10-r1/rev-2/interface.cwl",
+        "sha256": "d4d88b1a1e03dc4fc76857aaee551d797dbe9bf4de5ee80774fb57c8916c38de",
+        "bytes": 286276
+      },
+      "review": {
+        "path": "entries/bio/tools/craq/1.10-r1/rev-2/review.json",
+        "sha256": "1b3ec431273c384618973ce01a21f8f04e06e39409b1a702d6f3db95b04a4edd"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/csvtk",
+      "app": "csvtk",
+      "version_id": "0.37.0-r1",
+      "command": "taf-csvtk",
+      "source": {
+        "commit": "3a8e1f8581e9f6fde43ddc82ee5ae00715d2daad"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/csvtk/0.37.0-r1/rev-2/interface.cwl",
+        "sha256": "fe0f62084c20426b1f48664e534db6817a68c9b56bdd7f177d09b69479d7cf79",
+        "bytes": 3896852
+      },
+      "review": {
+        "path": "entries/bio/tools/csvtk/0.37.0-r1/rev-2/review.json",
+        "sha256": "a934464340ba6ccbc16d93c1b9c6cef50646a6eafff648db32635ef7afec39e9"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/csvtk",
+      "app": "csvtk",
+      "version_id": "0.38.0-r1",
+      "command": "taf-csvtk",
+      "source": {
+        "commit": "43fd3dd0e39028ee5086e20a822a54c497df45da"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/csvtk/0.38.0-r1/rev-2/interface.cwl",
+        "sha256": "bd066195db40bf125b84d2e06180ebded93cf514e4a782cc7dafac360050837c",
+        "bytes": 4463425
+      },
+      "review": {
+        "path": "entries/bio/tools/csvtk/0.38.0-r1/rev-2/review.json",
+        "sha256": "c76a10e0e0374029ea40055978ddbb290528c49637060900657ba29fae9ea41f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/csvtk",
+      "app": "csvtk",
+      "version_id": "0.39.0-r1",
+      "command": "taf-csvtk",
+      "source": {
+        "commit": "139bce3c0d1538fe31af9e6bec9381483e10d7f6"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/csvtk/0.39.0-r1/rev-2/interface.cwl",
+        "sha256": "28f9ffe8e26dbf9a868ae47b7a1c5f0a8aea7d44abd2b43685399462d46e6084",
+        "bytes": 4605804
+      },
+      "review": {
+        "path": "entries/bio/tools/csvtk/0.39.0-r1/rev-2/review.json",
+        "sha256": "a09c1b642707e5b7c4e7b1c1f349a445d6d9a999c15127134ed48a45a0c70d76"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cutadapt",
+      "app": "cutadapt",
+      "version_id": "5.2-r1",
+      "command": "taf-cutadapt",
+      "source": {
+        "commit": "6bd13ec36062bf40c1ff2e438dd166ed9ff102b0"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cutadapt/5.2-r1/rev-2/interface.cwl",
+        "sha256": "60f174059b1ab215612a7c59354c35a498967bdd0420ab77f41e728d87075e9c",
+        "bytes": 746486
+      },
+      "review": {
+        "path": "entries/bio/tools/cutadapt/5.2-r1/rev-2/review.json",
+        "sha256": "161ad21c82903ccc57893c605c164ee2235f7a73bb8b6bf2acee936d6a7ce129"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cutesv",
+      "app": "cutesv",
+      "command": "taf-cutesv",
+      "version_id": "2.1.3-r1",
+      "source": {
+        "commit": "0874bb16ad9313f73e089f45c6d4f793f49cbd08"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cutesv/2.1.3-r1/rev-1/interface.cwl",
+        "sha256": "f3e68edbdeb42fd0c86c35a6eee192437c7ff0cdddf108b1e31180eefde6f593",
+        "bytes": 184033
+      },
+      "review": {
+        "path": "entries/bio/tools/cutesv/2.1.3-r1/rev-1/review.json",
+        "sha256": "e23228709a418b59066c53ae959d0071ffc59b852a5d7533e88fcaa278c113bb"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cutesv",
+      "app": "cutesv",
+      "command": "taf-cutesv",
+      "version_id": "2.1.4-r1",
+      "source": {
+        "commit": "cd06498fc7b4d1b4377f16e112aa62de05f20345"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cutesv/2.1.4-r1/rev-1/interface.cwl",
+        "sha256": "477bb3392b58d0ddc25fa9974ccc044eba3dcedc593fd708a554c6408e8ecab3",
+        "bytes": 201414
+      },
+      "review": {
+        "path": "entries/bio/tools/cutesv/2.1.4-r1/rev-1/review.json",
+        "sha256": "c8a53f7f9b1c41ee118a777668767c13fb0f7559ef7a6c1c5ece9b0e85e2f09f"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/cytoscape",
+      "app": "cytoscape",
+      "command": "taf-cytoscape",
+      "version_id": "3.10.5-r1",
+      "source": {
+        "commit": "e1d817aa767795e9ddb1b5d3e21c7254d59f8552"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/cytoscape/3.10.5-r1/rev-2/interface.cwl",
+        "sha256": "3d8b83587be6afb5ac4a22c81a6e7eaa557dc8444ff8b853a4f13c7c823b592e",
+        "bytes": 112845
+      },
+      "review": {
+        "path": "entries/bio/tools/cytoscape/3.10.5-r1/rev-2/review.json",
+        "sha256": "0ec3dce4f69af685731a8d50b8c2a9f6b5c21eddb9e4d819bf354a737546207c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/effectorp",
+      "app": "effectorp",
+      "command": "taf-effectorp",
+      "version_id": "3.0-r1",
+      "source": {
+        "commit": "8de9db34c708b3e6729a3d408f68bcdb0a1cd630"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/effectorp/3.0-r1/rev-1/interface.cwl",
+        "sha256": "ff7991ff3286d0ccd9fe5398bd449a853562423befc7d062762610f1868a6191",
+        "bytes": 8153
+      },
+      "review": {
+        "path": "entries/bio/tools/effectorp/3.0-r1/rev-1/review.json",
+        "sha256": "0bbd988015f2c5e269fed581db6b31cb29b76d8100e6d4af29966185df5b22f2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/f5c",
+      "app": "f5c",
+      "command": "taf-f5c",
+      "version_id": "1.6-r1",
+      "source": {
+        "commit": "484b72b922474890697da4a2fe2430dc550d2398"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/f5c/1.6-r1/rev-3/interface.cwl",
+        "sha256": "c1ef28df22309252774f1cfcd4b4e24a9bfe76e746fece66e4a4aa342c8d9513",
+        "bytes": 366903
+      },
+      "review": {
+        "path": "entries/bio/tools/f5c/1.6-r1/rev-3/review.json",
+        "sha256": "e37ae086687b0780f4b27f4eaa37a8e2a6487c9a3e1dd47c4584cc92dab6b034"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/f5c",
+      "app": "f5c",
+      "command": "taf-f5c",
+      "version_id": "1.7-r1",
+      "source": {
+        "commit": "66d386ea331877deb49ea176b4558ba06568ee33"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/f5c/1.7-r1/rev-3/interface.cwl",
+        "sha256": "8e06df4ba70b0653ffa52bbdd1f1d072038777a192caa1ddf62a9b3c338b2231",
+        "bytes": 384637
+      },
+      "review": {
+        "path": "entries/bio/tools/f5c/1.7-r1/rev-3/review.json",
+        "sha256": "90ecc113791bc288f01cb253963a71baf8077b705fc4405a4a899f4c58b3d469"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.3-r2",
+      "source": {
+        "commit": "3cfaed27f69307b91d04914e23658993f2a73e51"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.3-r2/rev-3/interface.cwl",
+        "sha256": "70fdeba6774b3ae3763c874837154a994fc02068aec22656b0a73f0da084d306",
+        "bytes": 743720
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.3-r2/rev-3/review.json",
+        "sha256": "6de3df1534068c55bbadfb12e6f3989d164f0073409e4678aae0e4d85058c09b"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.3-r3",
+      "source": {
+        "commit": "a3c5b770b129bc58be0ced7291ca010bd5e9e5c2"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.3-r3/rev-3/interface.cwl",
+        "sha256": "50e7ff14a04d1147159de125250ea76f58d094d980264d9d628b70fa4ccfc3b4",
+        "bytes": 760215
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.3-r3/rev-3/review.json",
+        "sha256": "7e915ef5e2cb22516158994515826cd371af078aabe63c98bc93fa9345da8d30"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.4-r1",
+      "source": {
+        "commit": "70d6b3c036219a6190e60a30ac5721e46e84767c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.4-r1/rev-2/interface.cwl",
+        "sha256": "7e5191aede68e0ebd5115784700f4d14270c8cc5d6913e56a8bcf2a2f86f24e7",
+        "bytes": 781815
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.4-r1/rev-2/review.json",
+        "sha256": "6435d68e8b52ea15a7465d9589563b37eddf1b4e1c426163872a133f42aa8c24"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.5-r1",
+      "source": {
+        "commit": "5da2c2cfec7d328af8b60c73a93d1d7d438ca9c7"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.5-r1/rev-2/interface.cwl",
+        "sha256": "5491bdfa2a6c1048a28359e0a92ecb95d600b2e7dd8ae9c302b769471686ff71",
+        "bytes": 789573
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.5-r1/rev-2/review.json",
+        "sha256": "f5b4bfc2f3627afa25f83b8163b80516a0bd9ab8535430a3bad383159e99e748"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.6-r1",
+      "source": {
+        "commit": "0571f60d0476006a73b0fa575e42412b20a5a39e"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.6-r1/rev-2/interface.cwl",
+        "sha256": "9b0d978fc0eded302de35983fbbac38f7a009b36e68827ecd91ea55e9dc0cc3f",
+        "bytes": 795117
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.6-r1/rev-2/review.json",
+        "sha256": "421b2f47ad403d73b8b7d38a5e65600d1b917c2bf462e91b0779a0e4471b8b20"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.3.7-r1",
+      "source": {
+        "commit": "0f4198bfbd61fb5fb44aa83ad70b55652f820b56"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.7-r1/rev-2/interface.cwl",
+        "sha256": "9b437fdee0055db31b8a14e78d563d07f3b48bd4131a67cabb911dbb0e821f33",
+        "bytes": 819239
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.7-r1/rev-2/review.json",
+        "sha256": "d0e1feb85b15210027fbd8e21454bc8a0421dbee23245bc3dfc369034d42b401"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "command": "taf-fastp",
+      "version_id": "1.4.0-r1",
+      "source": {
+        "commit": "c6eb7d3a1aad47075e4349308b48ae7a1732945a"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 2,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.4.0-r1/rev-2/interface.cwl",
+        "sha256": "4f28afb575955db6f6adb770442abfeee36ae5339515d7567ea0e032dc6c1a7e",
+        "bytes": 864752
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.4.0-r1/rev-2/review.json",
+        "sha256": "285470728f975753d3ba8242f15e85e75ce67a8483e72219b507632ecdbb04a4"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/freesasa",
+      "app": "freesasa",
+      "command": "taf-freesasa",
+      "version_id": "2.1.3-r1",
+      "source": {
+        "commit": "e527764ae69ebb46cefb5369358563103e2fa25c"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/freesasa/2.1.3-r1/rev-1/interface.cwl",
+        "sha256": "8d9e4e90741b12d66fb71ac0963deeef8c208cc2a983662371369f087d3e9ca3",
+        "bytes": 537574
+      },
+      "review": {
+        "path": "entries/bio/tools/freesasa/2.1.3-r1/rev-1/review.json",
+        "sha256": "722633fa7e27ed1965679979a7cdf65f057d4784ccf414db3c337922444a11da"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/genrich",
+      "app": "genrich",
+      "command": "taf-genrich",
+      "version_id": "0.6.1-r1",
+      "source": {
+        "commit": "8f8033e7a1e027d882fcc7c19ee267e9b9302b59"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/genrich/0.6.1-r1/rev-1/interface.cwl",
+        "sha256": "1a67f783fd44b82cfa9ce29f378d1bb0787c884f6ef1ed369116fef5facf3db4",
+        "bytes": 404598
+      },
+      "review": {
+        "path": "entries/bio/tools/genrich/0.6.1-r1/rev-1/review.json",
+        "sha256": "ce4a379a964ef3a6b9a257beb6f42a16e27487f4a3c3d602e0cf6edab227c90c"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/genrich",
+      "app": "genrich",
+      "command": "taf-genrich",
+      "version_id": "0.6.2-r1",
+      "source": {
+        "commit": "598a3a75a0002ea93ee4e12f4c39639a600ae229"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/genrich/0.6.2-r1/rev-1/interface.cwl",
+        "sha256": "2196afb8a17181926b9cdc5880db3382a0650703addb50dd61dc5777c0430070",
+        "bytes": 474585
+      },
+      "review": {
+        "path": "entries/bio/tools/genrich/0.6.2-r1/rev-1/review.json",
+        "sha256": "33634c539628bd5d582a1a55dd6a195b94417310d5ba021be5770bcd137d6342"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/gffread",
+      "app": "gffread",
+      "command": "taf-gffread",
+      "version_id": "0.12.9-r1",
+      "source": {
+        "commit": "fc64d8696df5870ddd60dffa22d3f1ef6155c045"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/gffread/0.12.9-r1/rev-1/interface.cwl",
+        "sha256": "b95af6b98d0a9f7fec80fb887c16ccd9e43116759d13ac0596f25c3bdd587591",
+        "bytes": 732840
+      },
+      "review": {
+        "path": "entries/bio/tools/gffread/0.12.9-r1/rev-1/review.json",
+        "sha256": "c77a808bb3d71a944022332bdfc568f30bb51a3607e521549b7c796b16972d40"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "command": "taf-goatools",
+      "version_id": "1.6.5-r1",
+      "source": {
+        "commit": "0f2e8dea8e024b00255dea3d297538856d558304"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.5-r1/rev-1/interface.cwl",
+        "sha256": "8f2d7aeadd448ad90295bba3f910b79b6abe50f0d161d2f69a9f2a594f3a8d01",
+        "bytes": 587782
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.5-r1/rev-1/review.json",
+        "sha256": "fd1778d95715549bb9f232aa526837a1097a2cd260405eb263ad518ecf790955"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "command": "taf-goatools",
+      "version_id": "1.6.6-r1",
+      "source": {
+        "commit": "63bcc8fa09bbb6d0bd561c441e9a0da77f7183f6"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.6-r1/rev-1/interface.cwl",
+        "sha256": "2028db4b1bc2c1616da0b47761ba9e8cbc7994f3cad8cb4ae3e3fc5665eee781",
+        "bytes": 799513
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.6-r1/rev-1/review.json",
+        "sha256": "c9d3ad7999410acec5acf3cd79c493a804ab62085aa7cddf050db690fd3c8c7e"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "command": "taf-goatools",
+      "version_id": "1.6.7-r1",
+      "source": {
+        "commit": "21ce34b2adde0c035aed4a9f7085930a0d557a37"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.7-r1/rev-1/interface.cwl",
+        "sha256": "e864fa5db29771c0ea131144bfdbfee8ffdea895fb6abea251125b85eac8d364",
+        "bytes": 800403
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.7-r1/rev-1/review.json",
+        "sha256": "0379e5d3fde78c9cad3c401fa8ca62d3bbf5e9e0a8861aba227fe1afd67e18b2"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "command": "taf-goatools",
+      "version_id": "1.6.8-r1",
+      "source": {
+        "commit": "dc6da6fee139dd2f765eadf5ee2e5a2ab45fdb4c"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.8-r1/rev-1/interface.cwl",
+        "sha256": "cce56234a4ea5f1a546f5b155e73296d35ce47f4e57cac05806963671834fba0",
+        "bytes": 821187
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.8-r1/rev-1/review.json",
+        "sha256": "2a694909cfe46139a5da7e92ec410687cd8fb720c37adc1e3c88986be1297572"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "command": "taf-goatools",
+      "version_id": "1.6.9-r1",
+      "source": {
+        "commit": "5faba30459498237acb16a123cc322cabd3207f2"
+      },
+      "description_revision": 1,
+      "profile": "help-v1-draft5",
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.9-r1/rev-1/interface.cwl",
+        "sha256": "0f7a3b47ea6518db4070f543006f214968baf913cefa48c623dc1c1aad830b3d",
+        "bytes": 845386
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.9-r1/rev-1/review.json",
+        "sha256": "018a3460e3f7f84adbea7400389657a836b9fc53cd781b00e37d5048dc54be80"
+      }
+    },
+    {
+      "repository": "https://github.com/taffish/seqkit",
+      "app": "seqkit",
+      "version_id": "2.14.0-r1",
+      "command": "taf-seqkit",
+      "source": {
+        "commit": "c0dc08bbd759af24f6e434837e3ea479627fa812"
+      },
+      "profile": "help-v1-draft5",
+      "description_revision": 8,
+      "interface": {
+        "path": "entries/bio/tools/seqkit/2.14.0-r1/rev-8/interface.cwl",
+        "sha256": "16a86b0c4baf2e9d374f45635674e97c6aebd4d05a38b0d70351c47e33c8d6d9",
+        "bytes": 3697368
+      },
+      "review": {
+        "path": "entries/bio/tools/seqkit/2.14.0-r1/rev-8/review.json",
+        "sha256": "5563474f8a8c801b274af09c8dbddd4b858100e359067c3400f10448510000d0"
+      }
+    }
+  ]
 }
