@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TAFFISH Interface Catalog v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "profile", "entries"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "profile": {"const": "help-v1"},
+    "entries": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "name": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^entries/([A-Za-z0-9][A-Za-z0-9_.-]*/){3,}[A-Za-z0-9][A-Za-z0-9._+-]*-r[1-9][0-9]*/rev-[1-9][0-9]*/(interface[.]cwl|review[.]json)$"
+        },
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "app", "version_id", "command", "source", "description_revision", "interface", "review"],
+      "properties": {
+        "repository": {"type": "string", "pattern": "^https://github[.]com/taffish/[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+        "app": {"$ref": "#/$defs/name"},
+        "version_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*-r[1-9][0-9]*$"},
+        "command": {"$ref": "#/$defs/name"},
+        "source": {
+          "description": "The App release commit, not the catalog commit.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["commit"],
+          "properties": {"commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"}}
+        },
+        "description_revision": {"type": "integer", "minimum": 1},
+        "interface": {
+          "$ref": "#/$defs/file",
+          "type": "object",
+          "properties": {"path": {"type": "string", "pattern": "/interface[.]cwl$"}}
+        },
+        "review": {
+          "$ref": "#/$defs/file",
+          "type": "object",
+          "properties": {"path": {"type": "string", "pattern": "/review[.]json$"}}
+        }
+      }
+    }
+  }
+}
