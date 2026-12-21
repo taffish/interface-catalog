@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/autodock-vina",
+  "app": "autodock-vina",
+  "version_id": "1.2.7-r1",
+  "command": "taf-autodock-vina",
+  "source": {
+    "commit": "9e538ee4f34957d08241604824687e4b74e2d4c6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "7e481b75861d79e53db99d3b28b2462120dfe6527d1f3e54878f3cc75234da51"
+  },
+  "verification": "Checked 11 entries of the 1.2.7-r1 release using TAFFISH 0.13.0 and the matching Linux ARM64 image on Docker Desktop. All 82 examples ran with isolated synthetic inputs where needed. Four host actions and 78 container calls were checked against full CWL bindings. Separate controls covered parser boundaries, side effects, incomplete writes, history and two SD readers.",
+  "limitations": "These checks cover the command and file contracts. They do not validate scientific results, other architectures, a real terminal or user programs. After mapping inputs, 71 examples support automatic preview. Five receptor calls, five export calls and one Python script require manual checks of actual words. Inspect option-like names, lists, configuration, map prefixes, repeated options and every write destination, including hidden files and prompt history. A successful exit can skip records. SD text on stdout has an extra newline that can yield a trailing reader error. Use a named file when needed. This release rejects --log. File collection is manual.",
+  "attribution": "Original interface descriptions based on the TAFFISH release launcher and documentation, the AutoDock Vina 1.2.7 sources and help, Meeko 0.7.1 scripts and help, and CPython 3.10.20 sources and help. Vina credits J. Eberhardt et al. (2021, DOI 10.1021/acs.jcim.1c00203) and O. Trott and A. J. Olson (2010, DOI 10.1002/jcc.21334). The respective upstream licenses apply to their software."
+}
