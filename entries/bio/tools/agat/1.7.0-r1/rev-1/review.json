@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/agat",
+ "app": "agat",
+ "version_id": "1.7.0-r1",
+ "command": "taf-agat",
+ "source": {
+  "commit": "df1cddbd3a79b2ca80512f98673f5c69ec2f5b75"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "2d8442946819f0d3be30c9b1cbddd2e27c4ccaee98c32a699ffdc64c198d06ed"
+ },
+ "verification": "The original checks covered the TAFFISH launcher, AGAT commands and 78 installed scripts. They captured arguments at the container client boundary and tested native commands separately on small offline fixtures in the pinned linux/amd64 image. Earlier reviews checked usage exits, log setup, writer initialization, option checks and attribute edits, including source-only boundary checks. This wording update preserves all 425 uses and examples, bindings, result conditions and risk declarations. The offline review compared the seven affected scripts and eight help input lists with the installed source and saved observations, including a child with a matching tag under a parent without that tag. It does not establish full wrapper execution, scientific validity or approval. No new native runs were made.",
+ "limitations": "Seven scripts still fail 22 requested uses. The keep filter can retain other types, the implicit comparison folder is missing, reports can be empty, the function loader fails, missing tags remain absent, reversed coordinates can accompany unchanged FASTA and splitting can stop before the second part. Inspect partial outputs even after a zero exit. In the attribute-value filter, a selected parent without the tag prevents separate tests on its descendants. Check the selected level and compare IDs in all partitions. Standard output can mix retained and rejected rows even at verbosity 0. Check secondary accession markers before EMBLmyGFF3 mode to avoid runaway diagnostics. Verify staged BAM paths and shared values starting with a hyphen. Work in a fresh directory with backups because logs and files can be replaced or deleted. The pinned CWL reader rejects explicit record arrays. Hub can reject even omitted arrays, preview arguments and some operators. Seven help queries exclude data arrays and configuration help with export accepts a path. These eight input lists differ from the original review plan. Check native results manually. External lookups were disabled. Empty strings and 0 can reject a required word, broaden a selection or restore a default. Check free-form lists, attribute pairs, collisions, mask length and active level names manually where automatic result prediction stops. A bare name can remove an attribute even with --cp. A protected name or invalid item can leave an empty destination.",
+ "attribution": "TAFFISH packages taf-agat 1.7.0-r1 under Apache-2.0 at https://github.com/taffish/agat. Upstream AGAT 1.7.0 is distributed under GPL-3.0 by NBISweden/AGAT at https://github.com/NBISweden/AGAT/releases/tag/v1.7.0. The package cites J. Dainat, Another Gtf/Gff Analysis Toolkit (AGAT), Plant and Animal Genome XXIX Conference, 2022, and https://doi.org/10.5281/zenodo.3552717."
+}
