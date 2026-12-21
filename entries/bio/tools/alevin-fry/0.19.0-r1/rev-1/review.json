@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.19.0-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "cd07aa4447b9c2f3837f577bd311a14ab33e547c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "d693ea9826626054566fe88dbe9d49588fa9c0bbf572536adde08bd71d23f214"
+  },
+  "verification": "Reviewed the release launcher, package sources, native parser and help. Used the Linux arm64 release with isolated synthetic fixtures for barcode filtering, collation, gene and probe counts, inference, ATAC sorting, local resources and QCatch reporting. Compared produced files, companion labels, diagnostics and representative rejected combinations.",
+  "limitations": "No automatic collection is specified for variable destination paths or in-place working directories. Check writable mounts, paths, companion files and metadata before use. Verify cell-calling stages, requested outputs, matrix dimensions, row labels and diagnostic messages after exit. No valid barcodes can leave a report directory empty even with a zero exit status. The tests cover software behavior on synthetic data and do not establish scientific validity or cross-platform equivalence.",
+  "attribution": "Interface text based on TAFFISH alevin-fry 0.19.0-r1, upstream alevin-fry v0.19.0 and QCatch 0.2.14. The component licenses and third-party notices are distributed with the package. External resources require their own rights review."
+}
