@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ataqv",
+  "app": "ataqv",
+  "version_id": "1.5.0-r1",
+  "command": "taf-ataqv",
+  "source": {
+    "commit": "99fa1957f401e0576ad48c7f3b14a1d3d282ba1c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "b927599e6c83e4c1efa718590c2b73c8a8ef67b2be3cfb079d37434cb881b0fe"
+  },
+  "verification": "Checked all nine entry paths with TAFFISH 0.13.0 and the 1.5.0-r1 Linux amd64 release in Docker. Additional direct checks used that image under emulation and compared the release launcher with a prepublication arm64 build. Synthetic checks covered QC, standard input versus file paths, argument parsing, incomplete inputs, index mismatch, report replacement, Chrome interaction and downloads, isolated HTTP reads and service signals. These are software checks only.",
+  "limitations": "Check every mapped argument after shell decoding. A file named -f can enable replacement and retain sensitive backups. Choose explicit ./ or absolute paths. A bare - for the BAM may read stdin. Verify completeness, stderr, totals and the matching index even at status zero. Repeat multiple exclusion options manually. Recheck mapping quality medians, peak intersections and truncated logs. Peak-reference calculate fails. Use a bundled or local reference. Isolate both unauthenticated services and verify browser and backend behavior locally.",
+  "attribution": "Original English description based on TAFFISH ataqv v1.5.0-r1, the ParkerLab/ataqv 1.5.0 program, its authors and contributors, and TAFFISH report and viewer sources. The package identifies Apache-2.0 for packaging and GPL-3.0-or-later for upstream and report modifications. See the distributed copyright and license notices."
+}
