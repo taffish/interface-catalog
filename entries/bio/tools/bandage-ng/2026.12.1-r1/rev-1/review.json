@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.12.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "99a144b6d88757eb4214fd000f04a31bb9a89120"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "7967f7efff6081bb0a37c1806cd8217971750903907e3495e7b4f3fb7fdd8ed1"
+ },
+ "verification": "Checked 57 entry points and 98 complete examples for the 2026.12.1-r1 wrapper. Compared argument vectors, native output, file contents and failure cases on linux/amd64 with the indexed image. In isolated X11 sessions, opened and drew a small fictional graph, exported a layout and opened a second file. Checked the supervised viewer page, local RFB response, session logs and shutdown. The compiler preview was inspected as text.",
+ "limitations": "This is an interface and packaging check using synthetic files. It makes no scientific or cross-platform claim. No external viewer connection or public port was tested. Verify display access, readiness, graph contents, permissions and final paths for each run. Use Draw graph if startup leaves an empty canvas. SVG and query report writes can fail despite a zero exit. Malformed GFA input can produce an empty or partial reduction and truncate the target, even with a zero exit. Check the actual files, diagnostics and processed query count. Output suffixes and private log names may require manual collection.",
+ "attribution": "Based on the TAFFISH bandage-ng 2026.12.1-r1 package and the BandageNG v2026.12.1 release at https://github.com/asl/BandageNG. The upstream code credits Ryan Wick and Anton Korobeynikov. TAFFISH packaging is Apache-2.0. BandageNG is GPL-3.0-or-later. The package includes an export correction and preserves dependency notices. The original Bandage publication is Wick et al., Bioinformatics (2015), DOI 10.1093/bioinformatics/btv383."
+}
