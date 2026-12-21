@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bcftools",
+  "app": "bcftools",
+  "version_id": "1.25-r1",
+  "command": "taf-bcftools",
+  "source": {
+    "commit": "c9693fc3f170a4b01e4160997cd8038f1e1e2de3"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "27230cdeba49f459f78ada2307a53d2aac74f0f776a0426e15e39fd97ecefb18"
+  },
+  "verification": "Checked the packaged command, bundled plugin and helper interfaces against the 1.25-r1 release and the Linux amd64 image. Compared argument order, streams and generated files for 320 examples using small synthetic format fixtures. Validation covers command behavior and file readability. It does not establish scientific suitability.",
+  "limitations": "The ordinary-to-local tag2tag conversions are unfinished. A tabix header replacement corrupted the body of the tested single-block VCF. Use bcftools reheader and verify the resulting records. Single-value and multi-value exclusions in smpl-stats both terminated abnormally in separate checks. Avoid exclusion and use the inclusion example when appropriate. Omit the indel-stats bin override. Verify output encoding, index destinations and literal dash filenames separately. Protect all existing paths before running. The image lacks a TeX engine for summary PDFs and requires a display for interactive plots. Use saved figures in headless sessions. Review plugin verbosity, output paths, script inputs, downloads and service settings before running. Dynamic file sets require manual collection.",
+  "attribution": "Command behavior and option meanings are based on BCFtools 1.25 and HTSlib 1.25 from Genome Research Ltd and their contributors, and the TAFFISH bcftools 1.25-r1 release. The separately distributed command-line tools, scripts and web assets retain their respective notices and licenses."
+}

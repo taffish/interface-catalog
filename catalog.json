@@ -226,6 +226,31 @@
         "bytes": 18005,
         "sha256": "9265ad53e4961704b5b90f2f42e065c3f66215165cf0e9c519c76e33470575f6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bcftools",
+      "app": "bcftools",
+      "version_id": "1.25-r1",
+      "command": "taf-bcftools",
+      "source": {
+        "commit": "c9693fc3f170a4b01e4160997cd8038f1e1e2de3"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bcftools/1.25-r1/rev-1/interface.cwl",
+        "bytes": 2113867,
+        "sha256": "27230cdeba49f459f78ada2307a53d2aac74f0f776a0426e15e39fd97ecefb18"
+      },
+      "review": {
+        "path": "entries/bio/tools/bcftools/1.25-r1/rev-1/review.json",
+        "bytes": 1820,
+        "sha256": "e86192664da87a9263574d9ac378735eeebc3c3c58f7026b3756f695dc942437"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bcftools/1.25-r1/rev-1/interface.zip",
+        "bytes": 244055,
+        "sha256": "c6823d2d844b6032cf2ae4d669044545764a573ea019d3c221f6ba0784d8ecbc"
+      }
     }
   ]
 }
