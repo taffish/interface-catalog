@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/barrnap",
+  "app": "barrnap",
+  "version_id": "1.10.6-r1",
+  "command": "taf-barrnap",
+  "source": {
+    "commit": "b14ba1efc29b724c497dd8e59e8fcfad90ef21e5"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "409bc8a40d603e625c1dbc22a72794fc41baca8eb9226ac9915fa36cfe9f8326"
+  },
+  "verification": "Checked the pinned launcher and parser, package and native queries, three documented helper queries, and compiler previews. Ran the Linux amd64 release image with TAFFISH 0.13.0 and synthetic no-hit records. Checked input order, standard streams, file changes, error cases, and a private database build followed by offline reuse of all three groups. Compared the CWL bindings for all 26 examples with the observed calls. Compared protected and writable BED files, debug names, group-specific files and independent output paths offline as a non-root user.",
+  "limitations": "The package is 1.10.6-r1 and the native banner reads 1.10.5. On the tested image, short inputs skipped the coding branch with a warning. Longer inputs with --mrna or --all reached an invalid path formed from two matches for transterm, despite the data file being present. They exited with status 20 before reporting or extracting hits. Check stderr and exit status. Leave both switches off to run the other branches. No biological accuracy or other platform was assessed. Use a fresh writable directory with barrnap.bed absent. A failed write can silently reuse readable old intervals and yield false hit records even when the report shows zero features and the exit status is 0. Keep inputs, --outseq, captures and debug files distinct. Overlaps can erase inputs or working files even on failure. If an output or working name is occupied or a path is unresolved, stop before copying the command, running it, predicting success or collecting files. Check input integrity and compare the new BED and extracted records with the report. Confirm a private writable destination before rebuilding in place. The successful build used cached and downloaded resources. Network, storage and file checks remain necessary.",
+  "attribution": "Based on the TAFFISH Barrnap package (Apache-2.0), its documentation and the bundled upstream software. Cite Torsten Seemann, Barrnap, https://github.com/tseemann/barrnap (GPL-3.0). The package identifies Rfam material under CC0 and data derived from UniProt/Swiss-Prot under CC BY 4.0. Consult the respective projects for the terms of their tools and datasets."
+}
