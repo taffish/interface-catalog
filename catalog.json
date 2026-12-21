@@ -151,6 +151,31 @@
         "bytes": 13276,
         "sha256": "2abc72fb0d309c5357bec8689f963a82d77b029e345dd1637fb1b1d555c22a2f"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bamtools",
+      "app": "bamtools",
+      "version_id": "2.5.3-r1",
+      "command": "taf-bamtools",
+      "source": {
+        "commit": "580ad7aa5e1e66b0eba2f075758195746db56b6f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-1/interface.cwl",
+        "bytes": 368573,
+        "sha256": "bfb7dbe85a69c5afb85ae46f50a7ab6d07d2dedbbcd0952a9f70800541f1027e"
+      },
+      "review": {
+        "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-1/review.json",
+        "bytes": 1757,
+        "sha256": "e0b562f24c33c21df111e38d8e8195d9c710b6d5745741248e08a35c8ba2f9de"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bamtools/2.5.3-r1/rev-1/interface.zip",
+        "bytes": 49022,
+        "sha256": "9ef025d19550da06d2ea55869a8def4d71d7a73f34743790ae30954ca17b0bf4"
+      }
     }
   ]
 }

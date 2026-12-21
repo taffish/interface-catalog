@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bamtools",
+  "app": "bamtools",
+  "version_id": "2.5.3-r1",
+  "command": "taf-bamtools",
+  "source": {
+    "commit": "580ad7aa5e1e66b0eba2f075758195746db56b6f"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "bfb7dbe85a69c5afb85ae46f50a7ab6d07d2dedbbcd0952a9f70800541f1027e"
+  },
+  "verification": "Checked the release launcher, Linux arm64 image and source for BamTools 2.5.3-r1. Initialized 77 complete CWL examples and replayed all 77 through the launcher. Two reproduce native failures. Compared 156 more synthetic cases for index choice, interval boundaries, filter comparisons, group names and record retention. Checked streams, exit status, stored records and file changes.",
+  "limitations": "For automatic indexed access use a matching .bai beside every BAM. A .bti alone can leave a scan that misses an entire interval across references. Regional conversion also needs an explicit -in. Verify text matches manually, especially prefixes, suffixes and whitespace. An array-valued tag can lose the first match and route later missing values to none. Empty naming options can create hidden files or merge distinct labels. Explicit -minMQ stops resolve. Preserve a copy of candidate names before marking. Tagless JSON can be malformed. Check quoting of repeated -in rows and collect files manually. Other architectures, backends and product interfaces were not tested.",
+  "attribution": "Original English descriptions based on TAFFISH bamtools 2.5.3-r1 (Apache-2.0) and BamTools v2.5.3 (MIT, copyright 2009–2010 Derek Barnett, Erik Garrison, Gabor Marth and Michael Stromberg). Source repositories are https://github.com/taffish/bamtools and https://github.com/pezmaster31/bamtools."
+}
