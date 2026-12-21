@@ -51,6 +51,31 @@
         "bytes": 57858,
         "sha256": "37e6e2c85df8c18fa88fdd0e5b8d28c795db134e5c4dfc0fcfba4d25145c5add"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/arriba",
+      "app": "arriba",
+      "version_id": "2.5.1-r1",
+      "command": "taf-arriba",
+      "source": {
+        "commit": "61c46896c971f0d9fe5077b4f2db4db59ee01a80"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/arriba/2.5.1-r1/rev-1/interface.cwl",
+        "bytes": 324331,
+        "sha256": "fc9b57cf1e50e551b23e7228ebd0b768da970873cbed5b8a450296bdafb6d18f"
+      },
+      "review": {
+        "path": "entries/bio/tools/arriba/2.5.1-r1/rev-1/review.json",
+        "bytes": 1543,
+        "sha256": "3f975705bbe6da457026cc103ca547c153c3f5024bfca8e3468bf0b73753495c"
+      },
+      "archive": {
+        "path": "entries/bio/tools/arriba/2.5.1-r1/rev-1/interface.zip",
+        "bytes": 57494,
+        "sha256": "6f188cec9ba6aa9a0089b983ebefaa86d0274db6cf5ec2822dcbd353e516fb91"
+      }
     }
   ]
 }

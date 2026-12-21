@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/arriba",
+  "app": "arriba",
+  "version_id": "2.5.1-r1",
+  "command": "taf-arriba",
+  "source": {
+    "commit": "61c46896c971f0d9fe5077b4f2db4db59ee01a80"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "fc9b57cf1e50e551b23e7228ebd0b768da970873cbed5b8a450296bdafb6d18f"
+  },
+  "verification": "Checked the pinned TAFFISH release and Arriba 2.5.1 parsers on Linux amd64. Compared 14 entry points, 178 inputs and 33 examples against independent inventories and received words. Reopened synthetic tables, BAMs, indexes and PDF pages. Checked the full CWL graph, all fragments and isolated package validation.",
+  "limitations": "Both FASTQ layouts wrote two tables but failed during sorting with one and eight threads on the available host. The sorted BAM was empty and no index was produced. The separate small-memory control is not workflow success. Color optimization can leave a partial PDF. Check attached values, list boundaries, destination globs, existing indexes, missing inputs, exon comparisons and count denominators. Reference acquisition used small isolated synthetic sources. Live downloads, production-scale resources, biological accuracy and clinical use were outside these checks.",
+  "attribution": "TAFFISH packaging for Arriba 2.5.1-r1 is Apache-2.0. The release identifies Arriba as MIT/Expat and draw_fusions.R as GPL-3.0-only. Retain upstream license and database credits. Cite Uhrig et al., Genome Research 31, 448–460 (2021), DOI 10.1101/gr.257246.119."
+}
