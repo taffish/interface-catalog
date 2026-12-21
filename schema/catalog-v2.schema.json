@@ -22,7 +22,7 @@
       "properties": {
         "path": {
           "type": "string",
-          "pattern": "^entries/([A-Za-z0-9][A-Za-z0-9_.-]*/){3,}[A-Za-z0-9][A-Za-z0-9._+-]*-r[1-9][0-9]*/rev-[1-9][0-9]*/(interface[.]cwl|review[.]json)$"
+          "pattern": "^entries/([A-Za-z0-9][A-Za-z0-9_.-]*/){3,}[A-Za-z0-9][A-Za-z0-9._+-]*-r[1-9][0-9]*/rev-[1-9][0-9]*/(interface[.]cwl|review[.]json|interface[.]zip)$"
         },
         "bytes": {"type": "integer", "minimum": 1},
         "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
@@ -31,7 +31,7 @@
     "entry": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["repository", "app", "version_id", "command", "source", "description_revision", "interface", "review"],
+      "required": ["repository", "app", "version_id", "command", "source", "description_revision", "interface", "review", "archive"],
       "properties": {
         "repository": {"type": "string", "pattern": "^https://github[.]com/taffish/[A-Za-z0-9][A-Za-z0-9_.-]*$"},
         "app": {"$ref": "#/$defs/name"},
@@ -48,12 +48,21 @@
         "interface": {
           "$ref": "#/$defs/file",
           "type": "object",
-          "properties": {"path": {"type": "string", "pattern": "/interface[.]cwl$"}}
+          "properties": {"path": {"type": "string", "pattern": "/interface[.]cwl$"}, "bytes": {"type": "integer", "maximum": 33554432}}
         },
         "review": {
           "$ref": "#/$defs/file",
           "type": "object",
-          "properties": {"path": {"type": "string", "pattern": "/review[.]json$"}}
+          "properties": {"path": {"type": "string", "pattern": "/review[.]json$"}, "bytes": {"type": "integer", "maximum": 33554432}}
+        },
+        "archive": {
+          "description": "ZIP containing the exact interface.cwl and review.json bytes at its root.",
+          "$ref": "#/$defs/file",
+          "type": "object",
+          "properties": {
+            "path": {"type": "string", "pattern": "/interface[.]zip$"},
+            "bytes": {"type": "integer", "maximum": 8388608}
+          }
         }
       }
     }
