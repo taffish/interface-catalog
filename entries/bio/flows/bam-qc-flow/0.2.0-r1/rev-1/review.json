@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bam-qc-flow",
+  "app": "bam-qc-flow",
+  "version_id": "0.2.0-r1",
+  "command": "taf-bam-qc-flow",
+  "source": {
+    "commit": "27741bad81874b8762b76545520a40a516b87b34"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "480855887d3e9691706f367c2b87177cbc7e9a009b79d5e78c69968200079f54"
+  },
+  "verification": "Read the release TAF and installed launcher, rebuilt the flow and checked all four entries with a strict offline CWL reader. Ran the four standard tasks on synthetic fixtures and checked the manifests, counts, interval files and embedded HTML. Verified host actions, history appends and child blocks. Compared redirected coverage output and MultiQC data with and without -A. Repeated a sample label collision and checked recovery after renaming.",
+  "limitations": "Shell evaluation can change paths. Automatic command generation and destination prediction are withheld for the flow. Use trusted simple names, verify actual paths and inspect links. The preview prints source only. Failed runs can leave partial output and append to history. Bad index pairs, empty interval results and missing MultiQC entries can escape built-in checks. In tests, -A wrote a histogram to a .tsv file and MultiQC omitted the coverage table. Two IDs differing only by a leading underscore or dot appeared as one label. Prefer distinct alphanumeric IDs and compare sample counts and metric files with the report data. MultiQC warned about a mosdepth plot setting. No automatic collection, child process resolution or scientific assessment is implied.",
+  "attribution": "Original English description based on the TAFFISH bam-qc-flow 0.2.0-r1 package, its launcher, source, help and observed behavior. The flow is licensed under Apache-2.0. Samtools, mosdepth and MultiQC retain their respective authorship and licenses."
+}
