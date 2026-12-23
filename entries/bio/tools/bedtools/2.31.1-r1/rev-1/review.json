@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bedtools",
+  "app": "bedtools",
+  "version_id": "2.31.1-r1",
+  "command": "taf-bedtools",
+  "source": {
+    "commit": "f24ea4d406cb00de1ad5fd812f67008c1fc158c0"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a4fc9e3a1c25ab0d3993e0cb160d432fdad5ad0cc66bfec088fb0347aa072f4f"
+  },
+  "verification": "Checked 87 entry points and 377 examples against the versioned TAFFISH launcher, the upstream 2.31.1 source and the installed Linux arm64 programs. The examples cover 264 main tasks, eight auxiliary tasks, 103 information requests and two host compiler previews. Private synthetic checks compared exact argument words, exit status, output streams and file changes. Additional controls checked cross-file distances and decoded the binary output and its compression blocks. Compiler previews were inspected as text. The description passed isolated taf check and offline CWL v1.2 validation.",
+  "limitations": "Twelve examples withhold success predictions. These findings apply to both bedtools subcommands and the corresponding older commands. Four subtract examples using -wb or -wo can present reconstructed fragments as source records. Source inspection shows that subtract and subtractBed parse -u, -c and -C but skip the corresponding presence and count summaries. These combinations were not run. Use a separate intersection on the original inputs to check matches or counts. Two bamtofastq examples using a single destination repeated records. Existing files can be truncated even on failure. Two closest examples with -mdb all returned extra rows beyond the global minimum. Compare per-file distances and preserve ties. Four bedtobam and bedpetobam conversions produced compressed records with -ubam. Use a reader that accepts compressed data. For map and mapBed, select columns with -c. Both rejected a column argument after -opCols. Without merging, fisher -S + counted same-strand hits in both orientations. In genomecov interval output, the last interval can exceed -max. Check stream routing, paths, index files and selected options before use. Collect files manually. Checks cover command-line behavior on one platform and make no claim about scientific results.",
+  "attribution": "Original English descriptions based on the TAFFISH bedtools 2.31.1-r1 wrapper at https://github.com/taffish/bedtools and BEDTools v2.31.1 by Aaron Quinlan and contributors at https://github.com/arq5x/bedtools2. The wrapper declares Apache-2.0. The upstream root license is MIT, copyright 2009–2019 Aaron Quinlan. Individual source files carry additional notices, including GPL-2.0. Command names, option spellings and literal values follow the release. Argument encoding uses the TAFFISH help-v1 library."
+}

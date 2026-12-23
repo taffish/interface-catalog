@@ -351,6 +351,31 @@
         "bytes": 83369,
         "sha256": "95683cc4f8fae463dae61cb874d738df010ee2b3afa040fd94f3df8705a3e07b"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bedtools",
+      "app": "bedtools",
+      "version_id": "2.31.1-r1",
+      "command": "taf-bedtools",
+      "source": {
+        "commit": "f24ea4d406cb00de1ad5fd812f67008c1fc158c0"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bedtools/2.31.1-r1/rev-1/interface.cwl",
+        "bytes": 1918428,
+        "sha256": "a4fc9e3a1c25ab0d3993e0cb160d432fdad5ad0cc66bfec088fb0347aa072f4f"
+      },
+      "review": {
+        "path": "entries/bio/tools/bedtools/2.31.1-r1/rev-1/review.json",
+        "bytes": 2769,
+        "sha256": "9151ff3d52a518d474e0a6c8a7cbc124b248b382a02a4195ace64323e09ab07e"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bedtools/2.31.1-r1/rev-1/interface.zip",
+        "bytes": 181990,
+        "sha256": "81e8328737f137938a45ecc1d3a13f3a2cff762ec52233a85a6133589e0bce2e"
+      }
     }
   ]
 }
