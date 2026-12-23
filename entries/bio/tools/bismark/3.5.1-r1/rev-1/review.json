@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bismark",
+ "app": "bismark",
+ "version_id": "3.5.1-r1",
+ "command": "taf-bismark",
+ "source": {
+  "commit": "1d11a5c76982b426b12bc6b5862bfe1eb0718584"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "73d5cb5871af4b641107e6c2f70153440b7ff9c86f1608ff5a1b4fc875a140d3"
+ },
+ "verification": "Checked the 3.5.1-r1 release launcher, packaged image, help and source. Tested representative launches, plus independent launcher compilation and native ARM64 calls with synthetic files. Rechecked standalone dispatch, insert limits, site counts, split files, early termination and frequency-table failures.",
+ "limitations": "Software checks cover selected examples on Linux ARM64. Verify installed routing, resources, output names and permissions separately. Multiple standalone BAMs need repeated option prefixes. Keep HISAT2 splice paths free of whitespace. Check for empty or missing split tables, incomplete per-file counts on missing XM and frequency-table write warnings even after exit zero. Extended NOMe reports can leave coverage empty. No automatic file collection or scientific validation is implied.",
+ "attribution": "Bismark Rust 3.5.1 by Felix Krueger and contributors, GPL-3.0-only. Cite Krueger and Andrews, Bioinformatics (2011), DOI 10.1093/bioinformatics/btr167. TAFFISH 3.5.1-r1 packaging is Apache-2.0 and includes a report text escaping patch."
+}

@@ -501,6 +501,31 @@
         "bytes": 135911,
         "sha256": "f26c6359d942577df08453b5627bb0c6c6cb44c5640bb8d846aa8ec317761812"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bismark",
+      "app": "bismark",
+      "version_id": "3.5.1-r1",
+      "command": "taf-bismark",
+      "source": {
+        "commit": "1d11a5c76982b426b12bc6b5862bfe1eb0718584"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bismark/3.5.1-r1/rev-1/interface.cwl",
+        "bytes": 1014676,
+        "sha256": "73d5cb5871af4b641107e6c2f70153440b7ff9c86f1608ff5a1b4fc875a140d3"
+      },
+      "review": {
+        "path": "entries/bio/tools/bismark/3.5.1-r1/rev-1/review.json",
+        "bytes": 1417,
+        "sha256": "80ae560f4cf237113c089f33337b5bca7d3e003ce570e4132b62bb0191d5888c"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bismark/3.5.1-r1/rev-1/interface.zip",
+        "bytes": 119775,
+        "sha256": "0097783c36ce16591d1a44db195b47bfa32eac215a120f9e554ba068b4d46170"
+      }
     }
   ]
 }
