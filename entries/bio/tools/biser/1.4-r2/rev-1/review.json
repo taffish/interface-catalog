@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/biser",
+  "app": "biser",
+  "version_id": "1.4-r2",
+  "command": "taf-biser",
+  "source": {
+    "commit": "68beed347d1e1e3eb5e4dcc058d8d9f0f5ad35aa"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "bd1825bfcd930d89ebefe386e983bd23b5acc4cfdaf377dad693372073d344c8"
+  },
+  "verification": "Compared the 1.4-r2 release launcher, its snapshot, the image's BISER parser and the matching Samtools 1.23.1 option handling. Checked the selected command lines and local help with TAFFISH Core 0.13.0 and the linux/amd64 image under Docker on Apple silicon, using offline placeholder files. Validation covers software behavior and CWL structure. Checked the native interpretation of positional words, index streams, staged filenames and readback after a skipped name.",
+  "limitations": "A no-cluster --hard run with decomposition enabled wrote an empty report and then failed to copy the missing element list. Use --no-decomposition when only the main report is required. Never direct a new faidx index to the input file itself. Indexing can destroy it and still return 0. Check every output, saved workspace and adjacent index before reuse. A resumed run updates its input directory in place and may require a separate conflict check. Conditional files require manual inspection. The tests do not establish positive-hit behavior, scientific accuracy, native arm64 support or compatibility with other engines. Only faidx and the stated companion information queries are modeled. The eleven file-based examples require manual commands. An option-like word can redirect output or overwrite an input even when quoting preserves every argument. The form withholds automatic commands and success predictions for those operations. Give each input an explicit directory path. In faidx, use a list for ambiguous names or put a native -- after the options and before the file. Check actual files and streams after running. Give each index and request list its own source. Check both streams before using index data. With --continue and --write-index, a missing name can shift later FAI offsets and cause silent truncation on readback. Check the original text and verify a fresh index separately.",
+  "attribution": "TAFFISH biser 1.4-r2 wrapper and documentation, Apache-2.0. BISER 1.4 by Hamza Išerić and Ibrahim Numanagić, MIT, Lab 0xTCG at the University of Victoria. Samtools and HTSlib 1.23.1 and Python 3.11.2 retain their upstream licenses. The English descriptions summarize the release behavior."
+}
