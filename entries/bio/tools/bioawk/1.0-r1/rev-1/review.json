@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioawk",
+  "app": "bioawk",
+  "version_id": "1.0-r1",
+  "command": "taf-bioawk",
+  "source": {
+    "commit": "cfd78f88447c7dc31c4d9c62d7d8e9207f2f915f"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "02cfdde8d822c3b92de31fd91a7e4cfc3b6c4c90a24b7b83f24a441dba970b9d"
+  },
+  "verification": "Checked the 1.0-r1 release tag, its packaged launcher, the pinned upstream v1.0 source archive and the Linux arm64 release image. Reviewed help, aliases, option parsing, resource paths, stream routing and early exits with TAFFISH 0.13.0 and isolated text placeholders. All 22 complete examples were exercised, including the field list on stdout and native synopsis on stderr. Both return 1. Checked the ordinary reader with 99-byte and 100-byte separators, escaped values, reassignment and recovery.",
+  "limitations": "Review code and both shell boundaries before execution. Separated -f, -F and -v values can be parsed again when byte two is t or H and there is another byte. Verify the actual path, separator or variable name. A wrong program can run and its file can also become data even on exit 0. Keep the active FS within 99 bytes at each ordinary read. A later failure can leave partial output. Repeated options require manual assembly. Program-created files and arbitrary side effects need separate review. No other platform or scientific interpretation was validated.",
+  "attribution": "TAFFISH packaging and launcher help are from taffish/bioawk 1.0-r1 under Apache-2.0. Native behavior was checked against lh3/bioawk v1.0 and the included BWK awk source with its Lucent Technologies notice in main.c. This independent English guide describes the packaged command."
+}

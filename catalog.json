@@ -376,6 +376,31 @@
         "bytes": 181990,
         "sha256": "81e8328737f137938a45ecc1d3a13f3a2cff762ec52233a85a6133589e0bce2e"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bioawk",
+      "app": "bioawk",
+      "version_id": "1.0-r1",
+      "command": "taf-bioawk",
+      "source": {
+        "commit": "cfd78f88447c7dc31c4d9c62d7d8e9207f2f915f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioawk/1.0-r1/rev-1/interface.cwl",
+        "bytes": 91626,
+        "sha256": "02cfdde8d822c3b92de31fd91a7e4cfc3b6c4c90a24b7b83f24a441dba970b9d"
+      },
+      "review": {
+        "path": "entries/bio/tools/bioawk/1.0-r1/rev-1/review.json",
+        "bytes": 1735,
+        "sha256": "3d51a02d7c485a3188df083c3bd187ee899d0217422f94d782ed8ea5adc87858"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bioawk/1.0-r1/rev-1/interface.zip",
+        "bytes": 17218,
+        "sha256": "39d563f95ac791df1d421820a78f9280dadc42caaf4e541d04c52eba524edda4"
+      }
     }
   ]
 }
