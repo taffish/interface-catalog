@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bismark",
+  "app": "bismark",
+  "version_id": "3.6.0-r1",
+  "command": "taf-bismark",
+  "source": {
+    "commit": "ebfaad29597592b3e1ff07ef01a9bb41881c7fa8"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "6e4dd2806f105df6ae8bc669ce2cd7ddf15315c68e0965eb975d2796b2a5a58d"
+  },
+  "verification": "Reviewed the Bismark 3.6.0-r1 launcher, image dispatcher, help, parser and output handling. Checked all 171 example calls across 28 entry contexts with synthetic placeholders on the released Linux arm64 image or the host. Additional checks covered dispatch, argument boundaries, conditional output, coordinates, file replacement and deletion on failure. Checked conflicting options against the selected mode, valid alternatives, early BAM dispatch and report failures after BAM conversion. Rechecked enabled and silent backend switches, splice controls, Illumina-only settings and both consensus paths against their shared prerequisites. Checked missing and disabled task switches against incompatible choices, alternative uses and recovery.",
+  "limitations": "These checks concern command behavior only. They provide no scientific validation or assurance for other platforms. Check mapped names manually for mate and explicit single-end lists. Repeat standalone BAM options for multiple files. Use new output folders and preserve old reports, BAMs, statistics and reference or fallback tables. A successful exit may leave missing or empty outputs. Verify file contents, chromosome grouping and coordinate conventions before use. After a report write error, check both targets and keep a new BAM separate from any stale report.",
+  "attribution": "Bismark Rust Suite 3.6.0 by Felix Krueger and contributors, GPL-3.0-only. TAFFISH packaging 3.6.0-r1, Apache-2.0. See the release notices for bundled tools. Cite Krueger and Andrews, Bioinformatics (2011), https://doi.org/10.1093/bioinformatics/btr167."
+}
