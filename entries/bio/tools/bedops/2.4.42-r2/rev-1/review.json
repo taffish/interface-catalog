@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bedops",
+  "app": "bedops",
+  "version_id": "2.4.42-r2",
+  "command": "taf-bedops",
+  "source": {
+    "commit": "df92e54fb722b8ce56615cb99eaac327585677f8"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "24782eeef5b277809a082dc29ef3848164a61f843390ff7a883ed539f3b42595"
+  },
+  "verification": "The packaged launcher and Linux arm64 image were checked with synthetic intervals and minimal format samples across 46 entries and 204 examples. Checks covered received arguments, output channels, decoded archives and directory changes. A literal convert2bed -? needs protection from filename expansion. Scheduler controls recorded requests without submitting jobs. Synthetic x and y inputs confirmed that lowercase all can include both names. For a single stream in unstarch use its name. In bedextract chromosome mode all is a literal name.",
+  "limitations": "No live scheduler, other platform or scientific workload was tested. Nine scheduler tasks lack verified completion. An explicit starch tag and one omitted BAM-to-Starch parallel target ended abnormally. Use ordinary explicit output names and check for rewrites and collisions. Special rewritten names were assessed from source only. unstarch --archive-type printed a backend and exited 22. Prefer --list-json. starchstrip --exclude returned zero with wrong or unreadable data. Use explicit inclusion and verify decoded rows. Compare block names and signatures before trusting starch-diff. Keep sorting enabled for Starch. Check stderr and counts after sorting and verify the BAM index. Protect originals before migration or cleanup.",
+  "attribution": "TAFFISH bedops 2.4.42-r2 wrapper, Apache-2.0. BEDOPS 2.4.42 by Shane Neph and contributors, GPL-2.0-or-later as identified by the package. See Neph et al., Bioinformatics 28 (2012), 1919–1920, doi:10.1093/bioinformatics/bts277. Bundled dependencies retain their own licenses."
+}
