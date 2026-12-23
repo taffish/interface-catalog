@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioconductor-rnaseq",
+  "app": "bioconductor-rnaseq",
+  "version_id": "3.24-r1",
+  "command": "taf-bioconductor-rnaseq",
+  "source": {
+    "commit": "c1e924a5ad7292e2ac8ed1ec484fc4aa9b309c2e"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "e62fb027bf24eced15b699a11fa05e4b08299e49d535babdd2d4cad5c474b0f3"
+  },
+  "verification": "Checked the 3.24-r1 release launcher on macOS with TAFFISH 0.13.0 and the linux/arm64 Docker image, using isolated directories and offline placeholder inputs. Compared help, argument order, streams, directory contents, local resource checks, startup and error behavior. Read back serialized examples and checked the generated tables and plots. Rechecked path decoding and source selection, empty options, integer conversion, parent cache writes and a sparse table failure on the same release.",
+  "limitations": "These software checks cover private offline fixtures only. No scientific validation, external transfer, live terminal, arbitrary user code, other backend or platform was tested. Check startup files, discovery, the resolved working directory and its parent. Inspect raw shell words, attached options and repeated recipe paths manually. Check all opened R script paths and inline code for ~+~, ~n~ and ~t~. Verify warnings, recorded types and actual files even on exit zero.",
+  "attribution": "Based on the TAFFISH bioconductor-rnaseq 3.24-r1 release, its documentation, launcher, shipped scripts and synthetic software fixture, and the help and argument handling of R 4.6.2 and the installed Bioconductor 3.24 packages. The original authors retain their respective rights."
+}
