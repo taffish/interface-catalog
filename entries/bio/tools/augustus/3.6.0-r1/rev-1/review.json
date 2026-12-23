@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/augustus",
+  "app": "augustus",
+  "version_id": "3.6.0-r1",
+  "command": "taf-augustus",
+  "source": {
+    "commit": "9c70a8ab60de90cab62bee54b37f5e8433806c88"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a45be466e71f5e5c7114428504ca908cac46999e303520f5f6917f3fe7d2ef1f"
+  },
+  "verification": "Offline software checks used the 3.6.0-r1 launcher, TAFFISH 0.12.0, Apptainer 1.5.3 and the matching pre-release SIF on Linux x86-64. All 376 complete examples have launcher observations. Three are host operations. The remaining 373 also have direct program observations. The revised interface was checked against all 375 tasks. Two batches of 116 and 35 paired probes covered output routing, file changes, alternative inputs and boundary cases. Tests used small fixtures.",
+  "limitations": "The published GHCR images, other architectures and other backends were outside this test. In this environment 53 requests lacked an intended result, including 8 with status zero. See the affected operations for prerequisites, withdrawn predictions and partial writes. No external services, schedulers or real credentials were used. Review attached arguments and comma-separated lists manually. Use a private directory and writable copies of any model files that may change. Inspect configuration for output paths before running. Verify file contents and freshness, including the last qualifying tie group in filterBam. Check chunk sizes and overlap by hand before splitting. In summarizeACGTcontent.pl the GC summary appends a percent sign to a fraction. The test printed 0.496124031007752% for 128 G and C bases among 258 A, C, G and T bases. Recompute as 100 times (G + C) divided by (A + C + G + T), approximately 49.6124031007752% in this example.",
+  "attribution": "TAFFISH packaging from https://github.com/taffish/augustus at 9c70a8ab60de90cab62bee54b37f5e8433806c88 (Apache-2.0). Program behavior and option names are based on AUGUSTUS 3.6.0 by the AUGUSTUS authors and contributors, https://github.com/Gaius-Augustus/Augustus/releases/tag/v3.6.0 (Artistic License). Cite Stanke et al. (2008), https://doi.org/10.1093/bioinformatics/btn013. Individual dependencies retain their own licenses."
+}
