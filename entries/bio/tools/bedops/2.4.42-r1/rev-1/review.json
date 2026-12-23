@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bedops",
+  "app": "bedops",
+  "version_id": "2.4.42-r1",
+  "command": "taf-bedops",
+  "source": {
+    "commit": "f532649b4a36e9e383c16f9cb4d5609ce3c67de8"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "43c2040457058274dc769cb94da31c5427435926a340c365aa6ee537ac135b22"
+  },
+  "verification": "Checked the 2.4.42-r1 release launcher on macOS and the packaged Linux arm64 image with isolated synthetic interval and byte fixtures. Compared host dispatch, compiled arguments, received program words, exit status, streams, decoded archives, integrity reports and private migration files. For the nine parallel and scheduler shell helpers, checked help and missing-input termination only. No jobs were submitted. Rechecked scratch writes on streamed input, ordered MAD arguments, option handling and decoded rows across the nine serial archive converters.",
+  "limitations": "For ordered bedmap operations containing --mad, verify the multiplier and both operands by hand. A numeric path can be consumed as the multiplier. Use sorted inputs where required and review scratch space, destination aliases and script-generated paths. Leave the optional starch tag unset. Keep archives with headers away from starchcat. Excluding the first stream with starchstrip produced incorrect data at exit zero. Prefer explicit inclusion and verify decoded rows. The unstarch --archive-type report exited 22. Use --list-json instead. The GFF ccdsid selector searches for ccdsis=. The parallel BAM helpers can pass full index-statistics lines as arguments. Prefer the serial converters. No completed worker output was established. Slurm migration requests failed in this environment without sbatch. No automatic collection of derived files is provided. Other platforms, live schedulers and production data were not tested.",
+  "attribution": "Based on the TAFFISH bedops 2.4.42-r1 wrapper and BEDOPS v2.4.42 help, source and packaging records. TAFFISH wrapper license Apache-2.0. See the upstream BEDOPS GPL license distributed with the image. Neph S, Kuehn MS, Reynolds AP and colleagues, BEDOPS, Bioinformatics 28 (2012), 1919–1920, doi 10.1093/bioinformatics/bts277."
+}

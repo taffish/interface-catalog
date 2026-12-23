@@ -301,6 +301,31 @@
         "bytes": 70630,
         "sha256": "a4dab49a5ba8a5c6cf41cd8163531e5e75dfc46558e48eec931f6d0d071b2824"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bedops",
+      "app": "bedops",
+      "version_id": "2.4.42-r1",
+      "command": "taf-bedops",
+      "source": {
+        "commit": "f532649b4a36e9e383c16f9cb4d5609ce3c67de8"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bedops/2.4.42-r1/rev-1/interface.cwl",
+        "bytes": 1017637,
+        "sha256": "43c2040457058274dc769cb94da31c5427435926a340c365aa6ee537ac135b22"
+      },
+      "review": {
+        "path": "entries/bio/tools/bedops/2.4.42-r1/rev-1/review.json",
+        "bytes": 2217,
+        "sha256": "391944a7aa38b5547f8edd62fdbab5730eb0897ec9d88b003f246b2f84f00516"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bedops/2.4.42-r1/rev-1/interface.zip",
+        "bytes": 93655,
+        "sha256": "06aa288c41d294179d73dac0e0a7f9969df8d300d6dff5a9f06d64aa259d6f5b"
+      }
     }
   ]
 }
