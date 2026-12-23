@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/blast-flow",
+  "app": "blast-flow",
+  "version_id": "0.3.0-r1",
+  "command": "taf-blast-flow",
+  "source": {
+    "commit": "d947d850f05f0127f75be0b7f4693a4462e97a64"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2bda9264fd82698e0f4610c8cd63b8a6afb8b3872fedf6c5ea2e920d8359c5b1"
+  },
+  "verification": "Checked the launchers, help, package version and shell preview for blast-flow 0.3.0-r1 with taffish 0.13.0 on macOS. Ran all five program branches on tiny synthetic files with the pinned taf-blast 2.17.0-r1 Linux arm64 image in offline Docker containers. Checked child words, optional blocks, duplicate arguments, file contents, failure timing and output reuse. Validated the packed CWL and its four fragments with cwltool 3.3.20261106131234.",
+  "limitations": "These checks cover command and file behavior only. Use plain paths, separate the inputs from the destination and review the generated shell text. The force switch deletes standard output paths before the runtime check. Omitting it protects existing directories. Raw compatibility text and optional blocks need manual review. Nested files have no separate collection ports. The local child description check does not establish availability in a client or scientific validity.",
+  "attribution": "Based on the Apache-2.0 TAFFISH blast-flow 0.3.0-r1 release, including src/main.taf, docs/help.md and README.md. The exact dependency is TAFFISH blast 2.17.0-r1. Its manifest identifies NCBI BLAST+ 2.17.0 and cites Camacho et al. (2009), doi:10.1186/1471-2105-10-421. Upstream terms apply separately."
+}
