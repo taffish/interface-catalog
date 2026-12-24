@@ -1276,6 +1276,31 @@
         "bytes": 22919,
         "sha256": "bf95a67901e1df45db33027606a83ac457215b7cee588c2a7b21280ba589846d"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/squidpy",
+      "app": "squidpy",
+      "version_id": "1.8.5-r1",
+      "command": "taf-squidpy",
+      "source": {
+        "commit": "bb089a51f504d8b6806233323a718374e6894337"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/squidpy/1.8.5-r1/rev-1/interface.cwl",
+        "bytes": 124975,
+        "sha256": "bbcea510c0836e3acff9b5eeaa4ff34da89a4546ff54b831ee4d69206d15a478"
+      },
+      "review": {
+        "path": "entries/bio/tools/squidpy/1.8.5-r1/rev-1/review.json",
+        "bytes": 813,
+        "sha256": "f11cbae9b873bc254b6abd123b585fa0bd309863b9403b75f5fe50e699b97c68"
+      },
+      "archive": {
+        "path": "entries/bio/tools/squidpy/1.8.5-r1/rev-1/interface.zip",
+        "bytes": 17718,
+        "sha256": "53bd9449d1c817b23db03ef607753b2ebfc7f4cdb1a4e08f2c52628212547f08"
+      }
     }
   ]
 }

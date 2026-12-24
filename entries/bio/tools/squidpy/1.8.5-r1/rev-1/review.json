@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/squidpy",
+  "app": "squidpy",
+  "version_id": "1.8.5-r1",
+  "command": "taf-squidpy",
+  "source": {
+    "commit": "bb089a51f504d8b6806233323a718374e6894337"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "bbcea510c0836e3acff9b5eeaa4ff34da89a4546ff54b831ee4d69206d15a478"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The wrapper matched native behavior in 35 examples; 34 met their functional criteria.",
+  "limitations": "The graph demo produced data and a PNG, but default colorbar labels overlapped. Increasing DPI alone did not fix the overlap.",
+  "attribution": "TAFFISH maintainers, squidpy 1.8.5-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
