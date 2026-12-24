@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/megahit",
+  "app": "megahit",
+  "version_id": "1.2.10-r1",
+  "command": "taf-megahit",
+  "source": {
+    "commit": "49ce399c4cb1faa1fd786bd2ee26f79b22c93588"
+  },
+  "description_revision": 2,
+  "interface": {
+    "sha256": "5893e29f7606fefcbbb3fa2ef607035652172f199d0c8ffa9e745f4495e30c11"
+  },
+  "verification": "Checked the v1.2.10-r1 package, its generated launcher, the installed driver and the native command table. Captured the launch arguments and separately pinned the published linux/arm64 image for isolated file and stream checks. Verified both recovery routes on interrupted test fixtures, including missing settings and stale checkpoints. Checked all 39 examples against the observed arguments. Rechecked empty and malformed merge lists, step handling, output naming, file-only input assumptions and early writes on isolated fixtures.",
+  "limitations": "The driver may return success without regenerating a missing final file. Check saved paths, every required part and the latest log. Read lists require manual verification because shell parsing and comma splitting can alter paths. Use simple names and persistent scratch. Some toolkit writers returned zero on read-only destinations without creating the requested files. Verify actual outputs and sidecars. The assembler can write an incorrect total length in round .info files even after a successful exit. Recount the FASTA records and their lengths directly. File collection, other platforms and scientific validity were outside these checks. An empty prefix can select out.* for count, read2sdbg and assemble. Missing binary input can leave empty or partial files. Check layout lines and mapped contig paths for a bare dash. It can select standard input without warning. The guided file examples do not attach it. Verify steps above 28 against the actual range.",
+  "attribution": "TAFFISH packaging is distributed under Apache-2.0. MEGAHIT and the driver changes are distributed under GPL-3.0-or-later. This description draws on the package instructions, the installed programs and the MEGAHIT 1.2.10 sources by the MEGAHIT authors."
+}
