@@ -1201,6 +1201,31 @@
         "bytes": 21075,
         "sha256": "a5bb2321ae2ad274cc7388d1613a0b39908545530fc83721cb622f9310d396bf"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/scanpy",
+      "app": "scanpy",
+      "version_id": "1.13.1-r1",
+      "command": "taf-scanpy",
+      "source": {
+        "commit": "71513e99bb176fdee8c322b0eb995f76e3afc5e7"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/scanpy/1.13.1-r1/rev-1/interface.cwl",
+        "bytes": 96941,
+        "sha256": "42e0c299d73faa5dcad8bcee31832203b2c80abb5251c5e8507c54a6654afb7f"
+      },
+      "review": {
+        "path": "entries/bio/tools/scanpy/1.13.1-r1/rev-1/review.json",
+        "bytes": 816,
+        "sha256": "d176fec6640cf09583edaeef499d9e5cef35e840805071865e28bad07534652f"
+      },
+      "archive": {
+        "path": "entries/bio/tools/scanpy/1.13.1-r1/rev-1/interface.zip",
+        "bytes": 18114,
+        "sha256": "6f0d6676d0a06c9fc440af3f97fcee755cbc80253825c5efc8456d779d8f18f0"
+      }
     }
   ]
 }

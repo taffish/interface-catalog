@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/scanpy",
+  "app": "scanpy",
+  "version_id": "1.13.1-r1",
+  "command": "taf-scanpy",
+  "source": {
+    "commit": "71513e99bb176fdee8c322b0eb995f76e3afc5e7"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "42e0c299d73faa5dcad8bcee31832203b2c80abb5251c5e8507c54a6654afb7f"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review replayed 29 examples, verified help forwarding and confirmed script output and a standalone plot.",
+  "limitations": "Custom scripts control file writes and may need external resources. The forwarded CLI has no version query.",
+  "attribution": "TAFFISH maintainers, scanpy 1.13.1-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
