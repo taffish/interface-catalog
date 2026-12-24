@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ncbi-datasets",
+  "app": "ncbi-datasets",
+  "version_id": "18.44.0-r1",
+  "command": "taf-ncbi-datasets",
+  "source": {
+    "commit": "f7907bedb6e70ff74b009e3b34174c26e9e73952"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "644fe8ca85b8edf709641c48b45ee9707e1016be391309ab9cb5e2bbc6c031c9"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review covered 97 program examples and three host examples across 66 entries; 91 of 100 met their stated criteria.",
+  "limitations": "Nine cases exited successfully despite empty or misaligned tables or workbooks. In-place rehydration requires manual review.",
+  "attribution": "TAFFISH maintainers, ncbi-datasets 18.44.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
