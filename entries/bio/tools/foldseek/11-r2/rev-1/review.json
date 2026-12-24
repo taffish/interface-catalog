@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/foldseek",
+  "app": "foldseek",
+  "version_id": "11-r2",
+  "command": "taf-foldseek",
+  "source": {
+    "commit": "fc1bb5c06ca08d2dd23d9d288282c079b33cccb6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "5e8734aab17338b935932259d63cde4923ac1bdf84ab32ba862db05e3dbf9816"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked 33 examples across 30 entries, including a separate interactive terminal test.",
+  "limitations": "Some public options are missing. The review did not test live database downloads or model weights.",
+  "attribution": "TAFFISH maintainers, foldseek 11-r2, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

@@ -926,6 +926,31 @@
         "bytes": 5389,
         "sha256": "e23ff33f6f7dfe3bc42cc847028e600f61b78d5423686c9f3b16b01ef604c266"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/foldseek",
+      "app": "foldseek",
+      "version_id": "11-r2",
+      "command": "taf-foldseek",
+      "source": {
+        "commit": "fc1bb5c06ca08d2dd23d9d288282c079b33cccb6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/foldseek/11-r2/rev-1/interface.cwl",
+        "bytes": 202751,
+        "sha256": "5e8734aab17338b935932259d63cde4923ac1bdf84ab32ba862db05e3dbf9816"
+      },
+      "review": {
+        "path": "entries/bio/tools/foldseek/11-r2/rev-1/review.json",
+        "bytes": 796,
+        "sha256": "bcd972c8750f62f68625fa011f0a612abea33a7d3b11719ec797d0f8671e09f4"
+      },
+      "archive": {
+        "path": "entries/bio/tools/foldseek/11-r2/rev-1/interface.zip",
+        "bytes": 16472,
+        "sha256": "9f3eb8d2ed23af35e40fe770da4288b039891f766b19549167a7287f82ae83c6"
+      }
     }
   ]
 }
