@@ -876,6 +876,31 @@
         "bytes": 71809,
         "sha256": "f5edad236ea74a94324eb8539ba60409e252fe46101057f7e803d6ddceab663e"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/drep",
+      "app": "drep",
+      "version_id": "4.0.7-r1",
+      "command": "taf-drep",
+      "source": {
+        "commit": "43fcf802a62e01987658fdf19155474f3d7e03e2"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/drep/4.0.7-r1/rev-1/interface.cwl",
+        "bytes": 90333,
+        "sha256": "28bea069fdb9d413153da0b8b0a106d45fb1b6d736dde092e8704b58d940b6c1"
+      },
+      "review": {
+        "path": "entries/bio/tools/drep/4.0.7-r1/rev-1/review.json",
+        "bytes": 751,
+        "sha256": "4e76b5f8b1394729c5091646afc1163cd897cd763f534fa4c5ef553f66d1b034"
+      },
+      "archive": {
+        "path": "entries/bio/tools/drep/4.0.7-r1/rev-1/interface.zip",
+        "bytes": 13495,
+        "sha256": "35b705233b240f3aa8560962d6579e334cd2aaa68347ea201ebe76eedac4f185"
+      }
     }
   ]
 }

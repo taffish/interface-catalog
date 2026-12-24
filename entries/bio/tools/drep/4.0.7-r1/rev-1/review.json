@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/drep",
+  "app": "drep",
+  "version_id": "4.0.7-r1",
+  "command": "taf-drep",
+  "source": {
+    "commit": "43fcf802a62e01987658fdf19155474f3d7e03e2"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "28bea069fdb9d413153da0b8b0a106d45fb1b6d736dde092e8704b58d940b6c1"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked 17 uses across 15 entries and matched 18 examples in virtual jobs.",
+  "limitations": "Coverage is partial. The scaffold helper has help and version entries only.",
+  "attribution": "TAFFISH maintainers, drep 4.0.7-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
