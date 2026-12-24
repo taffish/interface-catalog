@@ -1076,6 +1076,31 @@
         "bytes": 62803,
         "sha256": "cc78130b2f7925aaa6b33de89f314d15fce455ae3d5aae0e2cb9e727ca1ff327"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/ngenomesyn",
+      "app": "ngenomesyn",
+      "version_id": "1.50B-r1",
+      "command": "taf-ngenomesyn",
+      "source": {
+        "commit": "b54e3a20c3ea7d39e30a70878a79e68d759d3acf"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/ngenomesyn/1.50B-r1/rev-1/interface.cwl",
+        "bytes": 77366,
+        "sha256": "9a4b9d6511a7e583bd687afa547d10b0c837a01ed3c54f07939214f97614c70a"
+      },
+      "review": {
+        "path": "entries/bio/tools/ngenomesyn/1.50B-r1/rev-1/review.json",
+        "bytes": 827,
+        "sha256": "9afc8e0b9eafe0b1940487da533d611f1e4f7c1bc240b923abb512e8141e7677"
+      },
+      "archive": {
+        "path": "entries/bio/tools/ngenomesyn/1.50B-r1/rev-1/interface.zip",
+        "bytes": 11665,
+        "sha256": "1cc747068c0eccb263bef8ba0cc3413eb39888abc575ac6f85e66d22f1cfd449"
+      }
     }
   ]
 }

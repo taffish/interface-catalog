@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ngenomesyn",
+  "app": "ngenomesyn",
+  "version_id": "1.50B-r1",
+  "command": "taf-ngenomesyn",
+  "source": {
+    "commit": "b54e3a20c3ea7d39e30a70878a79e68d759d3acf"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9a4b9d6511a7e583bd687afa547d10b0c837a01ed3c54f07939214f97614c70a"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. Nine plotting runs checked SVG and PNG outputs, including a conversion failure and recovery.",
+  "limitations": "The review covered plotting on one platform. Configuration can suppress PNG output even when the SVG-only option is off.",
+  "attribution": "TAFFISH maintainers, ngenomesyn 1.50B-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
