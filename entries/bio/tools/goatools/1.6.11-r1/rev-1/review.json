@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/goatools",
+  "app": "goatools",
+  "version_id": "1.6.11-r1",
+  "command": "taf-goatools",
+  "source": {
+    "commit": "f9a58154396e525f9fb5a05e19b11d667f9ddf85"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "02c22b8ec22cb302c808937500fb8f89257bee32a34f3fc5796951f93f0d5593"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review covered all 106 examples across 25 entries; 94 met their stated criteria.",
+  "limitations": "12 cases fell short, including 10 with zero exit status. Comparison workbooks can contain misaligned columns; 15 output predictions were withdrawn.",
+  "attribution": "TAFFISH maintainers, goatools 1.6.11-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
