@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/megahit",
+  "app": "megahit",
+  "version_id": "1.2.10-r2",
+  "command": "taf-megahit",
+  "source": {
+    "commit": "4116f6b58b8634cbc0ff6a12dfa37664498bca42"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a785de0e22640192af12faeb2b3fe291031edc0f9e4dd65e8792f326e4923795"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked 21 uses across 17 entries and compared resumed outputs with uninterrupted runs.",
+  "limitations": "Some public options are missing. Two resume modes modify the original directory in place.",
+  "attribution": "TAFFISH maintainers, megahit 1.2.10-r2, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

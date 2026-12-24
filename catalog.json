@@ -1026,6 +1026,31 @@
         "bytes": 19926,
         "sha256": "bffca19f7114785034408c1fade841758f1cf4e7264ce2b10e825e89ef2e96e7"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/megahit",
+      "app": "megahit",
+      "version_id": "1.2.10-r2",
+      "command": "taf-megahit",
+      "source": {
+        "commit": "4116f6b58b8634cbc0ff6a12dfa37664498bca42"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/megahit/1.2.10-r2/rev-1/interface.cwl",
+        "bytes": 81310,
+        "sha256": "a785de0e22640192af12faeb2b3fe291031edc0f9e4dd65e8792f326e4923795"
+      },
+      "review": {
+        "path": "entries/bio/tools/megahit/1.2.10-r2/rev-1/review.json",
+        "bytes": 792,
+        "sha256": "ec5982b23a76e430a348bfd382fd2964a3a7a4b2b46108d12ca3afd809f3d0cf"
+      },
+      "archive": {
+        "path": "entries/bio/tools/megahit/1.2.10-r2/rev-1/interface.zip",
+        "bytes": 9294,
+        "sha256": "38e748721a7b55596e18dd310ef63828d17492302eca9cfd4ffa3f37d5b1f194"
+      }
     }
   ]
 }
