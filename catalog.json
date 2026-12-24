@@ -1226,6 +1226,31 @@
         "bytes": 18114,
         "sha256": "6f0d6676d0a06c9fc440af3f97fcee755cbc80253825c5efc8456d779d8f18f0"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/spatialdata",
+      "app": "spatialdata",
+      "version_id": "0.9.0-r1",
+      "command": "taf-spatialdata",
+      "source": {
+        "commit": "e842685fa158ede94a9b2967f3dd8a5f0906293c"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/spatialdata/0.9.0-r1/rev-1/interface.cwl",
+        "bytes": 73297,
+        "sha256": "a60ed40525c1acec272fc0cbdf847e20a435fd62f129cf90fd665ee16605c962"
+      },
+      "review": {
+        "path": "entries/bio/tools/spatialdata/0.9.0-r1/rev-1/review.json",
+        "bytes": 898,
+        "sha256": "a9c86eaaec9ccde77d5cb1ac644d07940b37e6b09627fb56d2c7067f875efe48"
+      },
+      "archive": {
+        "path": "entries/bio/tools/spatialdata/0.9.0-r1/rev-1/interface.zip",
+        "bytes": 10787,
+        "sha256": "6968b2344c0655e0eb1d884a76c9e942f5cc5a4d2777484f904dbbac3e54a93a"
+      }
     }
   ]
 }

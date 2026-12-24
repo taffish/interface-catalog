@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/spatialdata",
+  "app": "spatialdata",
+  "version_id": "0.9.0-r1",
+  "command": "taf-spatialdata",
+  "source": {
+    "commit": "e842685fa158ede94a9b2967f3dd8a5f0906293c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a60ed40525c1acec272fc0cbdf847e20a435fd62f129cf90fd665ee16605c962"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked argument binding for 21 examples and tested store inspection, scripts and viewer exports on synthetic fixtures.",
+  "limitations": "Viewer authentication options are not fully documented. The table filter can omit v3 tables. An empty store can produce an error with exit code zero.",
+  "attribution": "TAFFISH maintainers, spatialdata 0.9.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
