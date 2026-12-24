@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/salmon",
+  "app": "salmon",
+  "version_id": "2.13.0-r1",
+  "command": "taf-salmon",
+  "source": {
+    "commit": "1feac16dce28238dea6bd555043689f104f538d9"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "1718507ceff9c78186ed144090dd2db8fa70a2478989eb4e2b859b729858ee56"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked argument binding for 26 examples and verified representative outputs on small fixtures.",
+  "limitations": "Not every combination ran in a container. Quantification can remove existing results before validation finishes. Use a fresh output directory.",
+  "attribution": "TAFFISH maintainers, salmon 2.13.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
