@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bismark",
+  "app": "bismark",
+  "version_id": "3.1.0-r1",
+  "command": "taf-bismark",
+  "source": {
+    "commit": "a9055792deb43d655a09748fa3b7674775020fe9"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "95c2954a8da5c1fbb8d14420365637ffcf32c16a6d755b27ca8e0d97b52996c2"
+  },
+  "verification": "Checked the 3.1.0-r1 launcher on macOS for package help, version information, compilation previews and command forwarding. Checked forwarded queries, option handling and output behavior in the Linux arm64 image. Tests used isolated artificial inputs, both command routes, actual file formats, existing destinations, failure cases and diagnostic streams.",
+  "limitations": "These checks cover the command interface only. Use fresh output and temporary directories. A decoder can remove pre-existing directories. Multi-FASTA 5-Base mapping can replace and remove a fixed file. For SAM text use a single deduplication worker and check the bytes. Verify auxiliary files and layouts manually. Repeat the consensus input flag per BAM and keep splice-site paths free of whitespace. Scientific accuracy, other platforms and full CRAM or BINSEQ decoding were outside these checks.",
+  "attribution": "TAFFISH bismark packaging is licensed under Apache-2.0. This interface draws on its release material and the native command definitions. Upstream software and command names refer to Felix Krueger and contributors, Bismark Rust Suite v3.1.0 (GPL-3.0-only). Consult the upstream project and the package for their respective license terms."
+}
