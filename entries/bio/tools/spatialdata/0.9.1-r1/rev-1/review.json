@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/spatialdata",
+  "app": "spatialdata",
+  "version_id": "0.9.1-r1",
+  "command": "taf-spatialdata",
+  "source": {
+    "commit": "1cc7e5e7ecc606b524bb23fb65f267331a2a9319"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2ed45c5616d3af7a1c258533a5d09b959358f0928055da0ea34ca3e2a8f642cb"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. Of 52 examples, 47 ran and five were preview-only. The wrapper matched all 17 primary tasks, but only 11 fully passed native checks.",
+  "limitations": "Annotation Save can delete existing data without persisting replacements. Keep originals read-only and test on disposable copies. Table filters can omit v3 tables.",
+  "attribution": "TAFFISH maintainers, spatialdata 0.9.1-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
