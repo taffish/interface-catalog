@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/simpleaf",
+  "app": "simpleaf",
+  "version_id": "0.33.0-r1",
+  "command": "taf-simpleaf",
+  "source": {
+    "commit": "4f59b224736d70a43c515fb4c0e8812777463417"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "917599c84ca4eeb6ab341035892304079c5a3cdf3fb76eb7e7d21f17f3a829f0"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review mapped all 105 uses across 33 entries and confirmed strict offline CWL validation.",
+  "limitations": "Single-end ATAC can exit successfully with an empty BED. Three offline refresh attempts failed and received static review only during independent verification.",
+  "attribution": "TAFFISH maintainers, simpleaf 0.33.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

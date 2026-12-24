@@ -1476,6 +1476,31 @@
         "bytes": 49483,
         "sha256": "186954d69ac88d0f0d79bfa4242adbdabbf9cf38bea9b237cb9b1b8d5dff812d"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/simpleaf",
+      "app": "simpleaf",
+      "version_id": "0.33.0-r1",
+      "command": "taf-simpleaf",
+      "source": {
+        "commit": "4f59b224736d70a43c515fb4c0e8812777463417"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/simpleaf/0.33.0-r1/rev-1/interface.cwl",
+        "bytes": 516955,
+        "sha256": "917599c84ca4eeb6ab341035892304079c5a3cdf3fb76eb7e7d21f17f3a829f0"
+      },
+      "review": {
+        "path": "entries/bio/tools/simpleaf/0.33.0-r1/rev-1/review.json",
+        "bytes": 861,
+        "sha256": "7b556d66480c9448de46a329df497c827aae5b7323ce87a7f8c76072197b9b50"
+      },
+      "archive": {
+        "path": "entries/bio/tools/simpleaf/0.33.0-r1/rev-1/interface.zip",
+        "bytes": 71495,
+        "sha256": "f277ffad8005b3e94fad205d4ea112461d93e3801112cdc0788293e2df760b02"
+      }
     }
   ]
 }
