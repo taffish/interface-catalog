@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/delly",
+  "app": "delly",
+  "version_id": "2.8.5-r1",
+  "command": "taf-delly",
+  "source": {
+    "commit": "896bb36fea1712043c826cbae3e53ff09395e6ec"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "60b9d0e103ca47a1ca08e78c25963225fbc160fa809253fded9ad7fc99c5646b"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review covered 80 examples across 24 entries; 51 of 53 primary cases met expectations.",
+  "limitations": "Two merge -e cases failed to stream the expected output and may write a file named '-' instead. Five results require manual inspection.",
+  "attribution": "TAFFISH maintainers, delly 2.8.5-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

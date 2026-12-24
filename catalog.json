@@ -851,6 +851,31 @@
         "bytes": 112104,
         "sha256": "10cc4fbb653506f75a8825952e5d314e77315b36d10fe7624861a75b092782e2"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/delly",
+      "app": "delly",
+      "version_id": "2.8.5-r1",
+      "command": "taf-delly",
+      "source": {
+        "commit": "896bb36fea1712043c826cbae3e53ff09395e6ec"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/delly/2.8.5-r1/rev-1/interface.cwl",
+        "bytes": 387021,
+        "sha256": "60b9d0e103ca47a1ca08e78c25963225fbc160fa809253fded9ad7fc99c5646b"
+      },
+      "review": {
+        "path": "entries/bio/tools/delly/2.8.5-r1/rev-1/review.json",
+        "bytes": 820,
+        "sha256": "11262171abcbc70fe6cd2bd92b18f5396fe261c8e792f13d94ad266a20325eed"
+      },
+      "archive": {
+        "path": "entries/bio/tools/delly/2.8.5-r1/rev-1/interface.zip",
+        "bytes": 71809,
+        "sha256": "f5edad236ea74a94324eb8539ba60409e252fe46101057f7e803d6ddceab663e"
+      }
     }
   ]
 }
