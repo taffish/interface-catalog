@@ -676,6 +676,31 @@
         "bytes": 15036,
         "sha256": "8a3fc98db3bf17208acaa729c82e1f09379f073c5da7dd0cf8693db46b44bcbd"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/blobtoolkit",
+      "app": "blobtoolkit",
+      "version_id": "4.5.3-r1",
+      "command": "taf-blobtoolkit",
+      "source": {
+        "commit": "48e7d25cbc9660f018f709cd452c498b8a36b901"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.3-r1/rev-1/interface.cwl",
+        "bytes": 747582,
+        "sha256": "2b8f04ddfc4778dcd4b7f186f48a75be3f3936f8158418d7475f13390087b29e"
+      },
+      "review": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.3-r1/rev-1/review.json",
+        "bytes": 1640,
+        "sha256": "d5a17a4a261df037d04d3a017701231ba4f41e5805cb7dd558a6977eda95ffba"
+      },
+      "archive": {
+        "path": "entries/bio/tools/blobtoolkit/4.5.3-r1/rev-1/interface.zip",
+        "bytes": 111322,
+        "sha256": "8b72b52b8a53a9a4a80fdf1f0a6674f1db02ef3d5dd82bee9bf1953822cfb3cc"
+      }
     }
   ]
 }

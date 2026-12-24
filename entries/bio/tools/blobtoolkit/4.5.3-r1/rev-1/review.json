@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/blobtoolkit",
+  "app": "blobtoolkit",
+  "version_id": "4.5.3-r1",
+  "command": "taf-blobtoolkit",
+  "source": {
+    "commit": "48e7d25cbc9660f018f709cd452c498b8a36b901"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2b8f04ddfc4778dcd4b7f186f48a75be3f3936f8158418d7475f13390087b29e"
+  },
+  "verification": "Checked the v4.5.3-r1 launcher and the packaged linux/amd64 image with synthetic local files in an isolated network. Compared command dispatch, output streams, status, files, in-place changes and loopback endpoint responses. The toolkit reports 4.5.3 and the standalone host reports 4.5.0. Rechecked written values, sidecars, assignment types and both validation modes on disposable copies.",
+  "limitations": "Check the actual files even after exit 0. A headerless BED lost its first row, --list did not restrict exports and some write failures were silent. A fresh legacy import needed identifiers. The bundled validation example was missing. Browser startup failed. The direct SVG was readable but its length and composition labels disagreed with the input. Service checks covered HTTP responses only. Back up targets before replacement or removal. JSON coverage can leave a readable field that fails validation. Appending to an existing assembly alias can produce an invalid list. Check the saved values and validate the copy before reuse.",
+  "attribution": "TAFFISH packaging under Apache-2.0. Upstream BlobToolKit under MIT. See Challis et al. (2020), DOI 10.1534/g3.119.400908, and Challis and Blaxter (2025), DOI 10.1101/2025.11.20.689594, for snail plots."
+}
