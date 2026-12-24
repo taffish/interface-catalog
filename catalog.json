@@ -1426,6 +1426,31 @@
         "bytes": 90375,
         "sha256": "adb429e3116e95b243fff9876c181f63aa7bf2a745404133ae5186ac39dc03d0"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/ncbi-datasets",
+      "app": "ncbi-datasets",
+      "version_id": "18.44.1-r1",
+      "command": "taf-ncbi-datasets",
+      "source": {
+        "commit": "98808e8a611e5807178956da9cb6263f594088f6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/ncbi-datasets/18.44.1-r1/rev-1/interface.cwl",
+        "bytes": 1657664,
+        "sha256": "f15f2fcf54b94317fc76d823271f22031987c78c1dd5b344d4d22ce535324292"
+      },
+      "review": {
+        "path": "entries/bio/tools/ncbi-datasets/18.44.1-r1/rev-1/review.json",
+        "bytes": 881,
+        "sha256": "99c94f0deb09f8979726a3f7964880acb09c77c9ef69a5ac778dc3bc2806510a"
+      },
+      "archive": {
+        "path": "entries/bio/tools/ncbi-datasets/18.44.1-r1/rev-1/interface.zip",
+        "bytes": 143273,
+        "sha256": "58bfaa02f85d467b2678a3278c5d5d06f082832296842b54d56636e64103a1df"
+      }
     }
   ]
 }

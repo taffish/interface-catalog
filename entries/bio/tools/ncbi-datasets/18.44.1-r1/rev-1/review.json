@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ncbi-datasets",
+  "app": "ncbi-datasets",
+  "version_id": "18.44.1-r1",
+  "command": "taf-ncbi-datasets",
+  "source": {
+    "commit": "98808e8a611e5807178956da9cb6263f594088f6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "f15f2fcf54b94317fc76d823271f22031987c78c1dd5b344d4d22ce535324292"
+  },
+  "verification": "Independent packaging and interface reviews were recorded. The release check verified the build, published image and Index. The packaged CWL was checked against the release commit.",
+  "limitations": "This record verifies the packaged descriptor, not every runtime combination. See the coverage, limitations and result conditions in the descriptor and release documentation.",
+  "attribution": "TAFFISH maintainers, ncbi-datasets 18.44.1-r1. See the pinned release for software credits and notices."
+}
