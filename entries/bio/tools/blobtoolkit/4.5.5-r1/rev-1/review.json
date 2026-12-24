@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/blobtoolkit",
+  "app": "blobtoolkit",
+  "version_id": "4.5.5-r1",
+  "command": "taf-blobtoolkit",
+  "source": {
+    "commit": "1e902b44f6fdec0356bd88059bbbd2c7960994da"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "bae438172f855b14398a329389eb8d7ebaae958d29745dacd3d024e0916a94ca"
+  },
+  "verification": "Checked the 4.5.5-r1 release launcher and its linux/amd64 Docker image on an Apple silicon host under emulation. Compared all 104 examples in 28 entries with the launcher arguments, program dispatch, output streams, exit status and private file snapshots. Used tiny fictional offline inputs. Parsed JSON, tables and SVG, checked API field values on isolated loopback, and fetched the viewer page and script. Strict CWL validation and readback covered the graph and all entries. Rechecked both command routes with duplicate IDs, short rows, local taxonomy lookups and table exports. Compared the selected rows with the summary fields and checked which files survived errors.",
+  "limitations": "Eight examples have no promised result. Both command routes failed at legacy conversion without identifiers, example fallback without the packaged file, built-in interaction and browser download. Firefox lacked GTK and Chromium was unavailable. Page controls and external access remain unverified. A direct snail SVG was readable but labeled both N50 and N90 as 12 for lengths 12, 6 and 8. Independent calculation gives 8 and 6. Recalculate chart statistics, inspect files even on exit 0 and back up working copies. Repeat a flag manually for multiple values. Automatic collection, production workloads and scientific validity are outside these checks.",
+  "attribution": "Based on the TAFFISH BlobToolKit 4.5.5-r1 release launcher, packaging manifest and help, and the installed GenomeHubs BlobToolKit implementation and help. The manifest lists Apache-2.0 for the wrapper and MIT for the upstream project. It credits Challis et al. (2020), DOI 10.1534/g3.119.400908, and Challis and Blaxter (2025), DOI 10.1101/2025.11.20.689594. The bundled toolkit reports v4.5.4 and the standalone host reports v4.5.1."
+}
