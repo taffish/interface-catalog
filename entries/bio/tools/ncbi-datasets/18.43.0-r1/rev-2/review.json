@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/ncbi-datasets",
+ "app": "ncbi-datasets",
+ "version_id": "18.43.0-r1",
+ "command": "taf-ncbi-datasets",
+ "source": {
+  "commit": "549ff6852a49848105f23272936ea1b329333469"
+ },
+ "description_revision": 2,
+ "interface": {
+  "sha256": "559f71530d66836853c6ef3208af9c70af92e1523a6561f553730ceb226f0815"
+ },
+ "verification": "Release 18.43.0-r1 was checked with Core 0.13.0 on macOS arm64 and pinned Linux arm64 clients. We verified 305 examples, including fixed information screens. Offline retests used fictional inputs and a loopback responder. They checked selector parsing, output layouts, ZIP structure, workbook cells, file replacement and failure streams.",
+ "limitations": "No live service or biological records were tested. Five specialized remote commands have only fixed information views. Keep keys out of help and redact both streams. A malformed simulated preview produced a diagnostic before JSON despite exit status 0. Check selectors, file paths, TSV alignment and workbook contents. Back up the package before in-place updates. Compression can change the final name and replace an existing file. For saved text values, select the matching enum symbol for templates, report types, assembly_source, assembly_version and mag. Normalize case, map latest to current and clear an empty assembly_version. Explicit current can remove suffixes that omission would preserve. Preserve the original input if its mapping is unclear.",
+ "attribution": "NCBI Datasets and dataformat v18.43.0 by the National Center for Biotechnology Information. CLI source commit baf3d95adfed556bd866898cf5ad4e4ba34b01a8. See the NCBI notice in docker/upstream-LICENSE.md. TAFFISH packaging and its Apache-2.0 license are separate. Revision 1 bundled with this release is the sole description baseline."
+}
