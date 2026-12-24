@@ -626,6 +626,31 @@
         "bytes": 103315,
         "sha256": "c70a20e479817c9b15ddbee0030c695b5c332a4fd795ea6b7618868d0da8c36a"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/blast-flow",
+      "app": "blast-flow",
+      "version_id": "0.1.0-r2",
+      "command": "taf-blast-flow",
+      "source": {
+        "commit": "f0f296461274a139e066de4948f8d7a3d2e76d8f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/blast-flow/0.1.0-r2/rev-1/interface.cwl",
+        "bytes": 127666,
+        "sha256": "24cdfd9b179221473613ec54016298410734fc7b7d186e445832ac40f340585a"
+      },
+      "review": {
+        "path": "entries/bio/flows/blast-flow/0.1.0-r2/rev-1/review.json",
+        "bytes": 1291,
+        "sha256": "58e9337707f41362057ef8cdf66e7936ba4f71e7f1b8488099564f2479bab90c"
+      },
+      "archive": {
+        "path": "entries/bio/flows/blast-flow/0.1.0-r2/rev-1/interface.zip",
+        "bytes": 23624,
+        "sha256": "9e8754137feba3000d603fe4daa79928f8b7aa2be907f7902e4162af2b6a10cd"
+      }
     }
   ]
 }

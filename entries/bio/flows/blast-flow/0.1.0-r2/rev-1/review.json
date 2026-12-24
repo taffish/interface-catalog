@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/blast-flow",
+  "app": "blast-flow",
+  "version_id": "0.1.0-r2",
+  "command": "taf-blast-flow",
+  "source": {
+    "commit": "f0f296461274a139e066de4948f8d7a3d2e76d8f"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "24cdfd9b179221473613ec54016298410734fc7b7d186e445832ac40f340585a"
+  },
+  "verification": "Checked the packaged 0.1.0-r2 flow and blast 2.17.0-r1 launchers under TAFFISH 0.13.0 on macOS with offline Linux arm64 Docker containers. Synthetic controls covered all five program branches, file and stream inputs, step blocks, reports, early failures and repeated runs.",
+  "limitations": "Use separate local paths and a fresh database prefix. A failed rebuild may remove an existing database. A dash for the query lost input, and format 13 with a .json destination produced inconsistent links. Review child words and file collisions manually. No automatic block assembly or file collection is promised. This is a software interface check with synthetic data only.",
+  "attribution": "Based on the Apache-2.0 TAFFISH blast-flow 0.1.0-r2 source and documentation and the pinned TAFFISH blast 2.17.0-r1 wrapper. NCBI BLAST+ is credited in the package README, citing Camacho et al. (2009), doi:10.1186/1471-2105-10-421."
+}
