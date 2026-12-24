@@ -1326,6 +1326,31 @@
         "bytes": 14649,
         "sha256": "2dccc46e1f35f650ce2c4a55b2f9237b3653431e9e97f04bf71fe05a3079ce1e"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/verifybamid",
+      "app": "verifybamid",
+      "version_id": "2.1.0-r1",
+      "command": "taf-verifybamid",
+      "source": {
+        "commit": "c28de27de8347c3a55408eed799d5cb3f8a74424"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/verifybamid/2.1.0-r1/rev-1/interface.cwl",
+        "bytes": 73102,
+        "sha256": "0cf5e53a7d1a50710ba11b250b6d1ebdaf96a2f423b3babc04a010975e1b4c26"
+      },
+      "review": {
+        "path": "entries/bio/tools/verifybamid/2.1.0-r1/rev-1/review.json",
+        "bytes": 816,
+        "sha256": "609f0d48b079cb3c33590cb7952a6da4be06ec1e10d94fd5e30c7b651a77cc6c"
+      },
+      "archive": {
+        "path": "entries/bio/tools/verifybamid/2.1.0-r1/rev-1/interface.zip",
+        "bytes": 13657,
+        "sha256": "1b3ac6aa484e43bbac7d2d90a8fbd01f22dfd0f0cce6479f0113f493753247f0"
+      }
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/verifybamid",
+  "app": "verifybamid",
+  "version_id": "2.1.0-r1",
+  "command": "taf-verifybamid",
+  "source": {
+    "commit": "c28de27de8347c3a55408eed799d5cb3f8a74424"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "0cf5e53a7d1a50710ba11b250b6d1ebdaf96a2f423b3babc04a010975e1b4c26"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review checked 12 uses across eight entries and matched 18 of 19 examples in virtual jobs.",
+  "limitations": "The plotting helper splits paths containing spaces. Its example does not generate an automatic command.",
+  "attribution": "TAFFISH maintainers, verifybamid 2.1.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
