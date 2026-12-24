@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bismark",
+  "app": "bismark",
+  "version_id": "3.2.0-r1",
+  "command": "taf-bismark",
+  "source": {
+    "commit": "4b1b8f3feef2f968e45b400a570b16d5b68ed71b"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "5cb3dc76a25d5e71d2b2a362c45da1c489a14185bd98d4862c54b72566457eba"
+  },
+  "verification": "Checked the 3.2.0-r1 macOS launcher and its host queries, previews and dispatch to the pinned Linux arm64 image. All examples were run with synthetic inputs or information requests. Repeated checks covered the four layout selectors through both command routes, header fallback, individual versus paired filtering, fixed task values and the launcher escape. Compared argument boundaries, status, streams, file contents and workspace changes. Rejected inputs and partial writes were recorded separately.",
+  "limitations": "Checks concern the command interface. They establish neither scientific accuracy nor behavior on other platforms or arbitrary data. Inspect the actual file format, status and logs. Avoid existing paths, especially numbered decode directories, concatenated reference files and re-encoding targets. Repeat a standalone BAM option for every file and check input counts. Confirm references, read layout, external programs, available resources and output collection manually.",
+  "attribution": "The TAFFISH bismark package provides the launcher and release material under Apache-2.0. Bismark Rust Suite v3.2.0, its command names and upstream documentation are from Felix Krueger and contributors. Refer to the release license and upstream license.txt for their respective terms."
+}
