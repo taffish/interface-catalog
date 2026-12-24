@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/vsearch",
+  "app": "vsearch",
+  "version_id": "2.33.0-r1",
+  "command": "taf-vsearch",
+  "source": {
+    "commit": "4008482ac239a4b98a0177ae15afb8476be22489"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "6c58567e43584b2d133c8063cf7471315ace0bb2b9758a4ea2860c4007609e17"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. All 72 examples matched the arguments received by the wrapper and passed functional checks on small synthetic fixtures.",
+  "limitations": "Building a UDB can truncate an existing file, including the input if paths coincide. Use distinct paths and inspect outputs manually.",
+  "attribution": "TAFFISH maintainers, vsearch 2.33.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

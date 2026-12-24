@@ -1351,6 +1351,31 @@
         "bytes": 13657,
         "sha256": "1b3ac6aa484e43bbac7d2d90a8fbd01f22dfd0f0cce6479f0113f493753247f0"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/vsearch",
+      "app": "vsearch",
+      "version_id": "2.33.0-r1",
+      "command": "taf-vsearch",
+      "source": {
+        "commit": "4008482ac239a4b98a0177ae15afb8476be22489"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/vsearch/2.33.0-r1/rev-1/interface.cwl",
+        "bytes": 441900,
+        "sha256": "6c58567e43584b2d133c8063cf7471315ace0bb2b9758a4ea2860c4007609e17"
+      },
+      "review": {
+        "path": "entries/bio/tools/vsearch/2.33.0-r1/rev-1/review.json",
+        "bytes": 857,
+        "sha256": "f483856d1b976bb5e78206507beac2b3407fcb97491745faffb2372b0e7b34f5"
+      },
+      "archive": {
+        "path": "entries/bio/tools/vsearch/2.33.0-r1/rev-1/interface.zip",
+        "bytes": 44742,
+        "sha256": "1784c830d6f8014806457b7624b3226469f15b6f4e53ab1e8a7734fb57c2b4be"
+      }
     }
   ]
 }
