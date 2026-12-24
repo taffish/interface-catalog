@@ -1151,6 +1151,31 @@
         "bytes": 23828,
         "sha256": "dd70959489c565349342119c3560097bc63557c3277b6454f32c254e177ca2f6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/ppanggolin",
+      "app": "ppanggolin",
+      "version_id": "2.3.3-r1",
+      "command": "taf-ppanggolin",
+      "source": {
+        "commit": "deb177a91c8cb1bfb8503c5d6fc78fad1d7e4863"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/ppanggolin/2.3.3-r1/rev-1/interface.cwl",
+        "bytes": 105730,
+        "sha256": "b8ae71eef518fa97b650629449533d1ec7637ac8654ae70b86e36f94f8494bcf"
+      },
+      "review": {
+        "path": "entries/bio/tools/ppanggolin/2.3.3-r1/rev-1/review.json",
+        "bytes": 839,
+        "sha256": "d8a457dc00498ff23333506b6b01e2de4ecaa86106dbd4dde32e4ce8f4eeb004"
+      },
+      "archive": {
+        "path": "entries/bio/tools/ppanggolin/2.3.3-r1/rev-1/interface.zip",
+        "bytes": 10550,
+        "sha256": "592a556e82e50cb0ace5be7392c6ed2884b37e1c9b82d9e6a476f244c25e21a9"
+      }
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ppanggolin",
+  "app": "ppanggolin",
+  "version_id": "2.3.3-r1",
+  "command": "taf-ppanggolin",
+  "source": {
+    "commit": "deb177a91c8cb1bfb8503c5d6fc78fad1d7e4863"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "b8ae71eef518fa97b650629449533d1ec7637ac8654ae70b86e36f94f8494bcf"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The final static review checked 23 entries and 28 examples; 27 produced previews after resource mapping.",
+  "limitations": "Some public options are missing. Only 11 of 26 public subcommands have task forms. The final review did not run the app.",
+  "attribution": "TAFFISH maintainers, ppanggolin 2.3.3-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
