@@ -801,6 +801,31 @@
         "bytes": 50710,
         "sha256": "4a0cfb7a6ee2eb8d124195a2b4fb36d4d62185a8153d62fe98aa5e00a9158293"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/amrfinderplus",
+      "app": "amrfinderplus",
+      "version_id": "4.2.22-r1",
+      "command": "taf-amrfinderplus",
+      "source": {
+        "commit": "d5200a1b49b8a43797c870ad7fc3c71ab1cb6060"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/amrfinderplus/4.2.22-r1/rev-1/interface.cwl",
+        "bytes": 113581,
+        "sha256": "40f63fda85b40e46215610771d7b0f142e7fb10f926b3f1fa2c846081b3de342"
+      },
+      "review": {
+        "path": "entries/bio/tools/amrfinderplus/4.2.22-r1/rev-1/review.json",
+        "bytes": 874,
+        "sha256": "47ad0d598d5ed310794f2527ff95f01b6658fc84f4445f294bdccf7a6fdda766"
+      },
+      "archive": {
+        "path": "entries/bio/tools/amrfinderplus/4.2.22-r1/rev-1/interface.zip",
+        "bytes": 17610,
+        "sha256": "03ecde8dfa6e8843fb741fee3ac53e8d3e843a66e19211d11aba005050ac593f"
+      }
     }
   ]
 }

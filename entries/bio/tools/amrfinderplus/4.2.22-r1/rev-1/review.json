@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/amrfinderplus",
+  "app": "amrfinderplus",
+  "version_id": "4.2.22-r1",
+  "command": "taf-amrfinderplus",
+  "source": {
+    "commit": "d5200a1b49b8a43797c870ad7fc3c71ab1cb6060"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "40f63fda85b40e46215610771d7b0f142e7fb10f926b3f1fa2c846081b3de342"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. Receipt-only review: the returned descriptor digest matches the packaged file at the release commit.",
+  "limitations": "This is a provenance record. Receipt and file checks do not establish independent functional validation, runtime coverage or scientific accuracy.",
+  "attribution": "TAFFISH maintainers, amrfinderplus 4.2.22-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
