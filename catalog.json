@@ -951,6 +951,31 @@
         "bytes": 16472,
         "sha256": "9f3eb8d2ed23af35e40fe770da4288b039891f766b19549167a7287f82ae83c6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/gget",
+      "app": "gget",
+      "version_id": "0.30.9-r1",
+      "command": "taf-gget",
+      "source": {
+        "commit": "94726ea828f3904e2d988b3de062140437fc1e32"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gget/0.30.9-r1/rev-1/interface.cwl",
+        "bytes": 427975,
+        "sha256": "0a930771fcaee693abef9b36d4330f26308c49b55fa3c198b133127e6d647110"
+      },
+      "review": {
+        "path": "entries/bio/tools/gget/0.30.9-r1/rev-1/review.json",
+        "bytes": 802,
+        "sha256": "bb83879afad4e992c13919d0c0fc184325a736038c4e6134529795b0c3a28d4a"
+      },
+      "archive": {
+        "path": "entries/bio/tools/gget/0.30.9-r1/rev-1/interface.zip",
+        "bytes": 37424,
+        "sha256": "df74e749aa5802f5ac3e1da41bad1c29853a96e66162e4590fc1d713db371027"
+      }
     }
   ]
 }
