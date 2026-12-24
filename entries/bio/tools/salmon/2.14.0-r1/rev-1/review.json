@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/salmon",
+  "app": "salmon",
+  "version_id": "2.14.0-r1",
+  "command": "taf-salmon",
+  "source": {
+    "commit": "95c7ee37bdacc03ef9c168e558c48e8bdd5a004c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "7b97949e632f913d30117370481784b30ec5b3a740f7d41662ea1d18cae6e17e"
+  },
+  "verification": "Independent packaging and interface reviews were recorded. The release check verified the build, published image and Index. The packaged CWL was checked against the release commit.",
+  "limitations": "This record verifies the packaged descriptor, not every runtime combination. See the coverage, limitations and result conditions in the descriptor and release documentation.",
+  "attribution": "TAFFISH maintainers, salmon 2.14.0-r1. See the pinned release for software credits and notices."
+}
