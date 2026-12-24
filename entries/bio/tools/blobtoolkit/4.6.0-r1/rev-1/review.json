@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/blobtoolkit",
+  "app": "blobtoolkit",
+  "version_id": "4.6.0-r1",
+  "command": "taf-blobtoolkit",
+  "source": {
+    "commit": "04ef0c2e673a132eb46d9376b187f7cb6a8eccee"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "c4e698ef35953acefc0396fe515c26eb7f4780751af4f2a8cdba391d76a6ecd0"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review covered 185 examples across 27 entries, including service checks, host queries and a preview.",
+  "limitations": "26 cases missed expected results and 30 output predictions were withdrawn. Some operations can delete existing files before failing.",
+  "attribution": "TAFFISH maintainers, blobtoolkit 4.6.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
