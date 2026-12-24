@@ -1101,6 +1101,31 @@
         "bytes": 11665,
         "sha256": "1cc747068c0eccb263bef8ba0cc3413eb39888abc575ac6f85e66d22f1cfd449"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/openms",
+      "app": "openms",
+      "version_id": "3.6.0-r1",
+      "command": "taf-openms",
+      "source": {
+        "commit": "2cf7d6dc08c3e1f38110b63894e1584887da83a6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/openms/3.6.0-r1/rev-1/interface.cwl",
+        "bytes": 1344757,
+        "sha256": "7d1043366ae43aeeeb89fdef7d4cad3f9ae603dc4370fb72c1063522e8749bad"
+      },
+      "review": {
+        "path": "entries/bio/tools/openms/3.6.0-r1/rev-1/review.json",
+        "bytes": 809,
+        "sha256": "eba3e5e10d3ec4f0b335d04788ad71e7b69c6f926403631428cbc93b45eb5f12"
+      },
+      "archive": {
+        "path": "entries/bio/tools/openms/3.6.0-r1/rev-1/interface.zip",
+        "bytes": 78469,
+        "sha256": "46355c9a41c72dc40733d58c988e58963a49c4d33ea4b3fcc50f75a7162e5477"
+      }
     }
   ]
 }

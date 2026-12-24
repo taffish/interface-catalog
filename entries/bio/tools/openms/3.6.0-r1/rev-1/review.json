@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/openms",
+  "app": "openms",
+  "version_id": "3.6.0-r1",
+  "command": "taf-openms",
+  "source": {
+    "commit": "2cf7d6dc08c3e1f38110b63894e1584887da83a6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "7d1043366ae43aeeeb89fdef7d4cad3f9ae603dc4370fb72c1063522e8749bad"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The corrected revision passed 197 CWL checks and matched 203 uses across 196 entries to the inventory.",
+  "limitations": "Some public options are missing. The review reused earlier runtime results and did not execute all 203 uses.",
+  "attribution": "TAFFISH maintainers, openms 3.6.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}
