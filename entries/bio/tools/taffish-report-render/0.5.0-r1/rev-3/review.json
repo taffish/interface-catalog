@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/taffish-report-render",
+  "app": "taffish-report-render",
+  "version_id": "0.5.0-r1",
+  "command": "taf-taffish-report-render",
+  "source": {
+    "commit": "728e98b2c810922b65ed192b286fcedbff8a8cbc"
+  },
+  "description_revision": 3,
+  "interface": {
+    "sha256": "da0e09a53be9bb9caad0e3e8cb287381d7d9624e31216161e1ffd04d66861f37"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. Tests covered 19 entry points and 35 uses on two clients; all 516 compared files matched. The tested 0.13.0 client selected bundled help-v1 revision 3.",
+  "limitations": "TAFFISH 0.12.0 preserved the descriptor but did not interpret it. Installation tests used an isolated index and local package fixtures.",
+  "attribution": "TAFFISH maintainers, taffish-report-render 0.5.0-r1, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

@@ -1301,6 +1301,31 @@
         "bytes": 17718,
         "sha256": "53bd9449d1c817b23db03ef607753b2ebfc7f4cdb1a4e08f2c52628212547f08"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/taffish-report-render",
+      "app": "taffish-report-render",
+      "version_id": "0.5.0-r1",
+      "command": "taf-taffish-report-render",
+      "source": {
+        "commit": "728e98b2c810922b65ed192b286fcedbff8a8cbc"
+      },
+      "description_revision": 3,
+      "interface": {
+        "path": "entries/bio/tools/taffish-report-render/0.5.0-r1/rev-3/interface.cwl",
+        "bytes": 140511,
+        "sha256": "da0e09a53be9bb9caad0e3e8cb287381d7d9624e31216161e1ffd04d66861f37"
+      },
+      "review": {
+        "path": "entries/bio/tools/taffish-report-render/0.5.0-r1/rev-3/review.json",
+        "bytes": 945,
+        "sha256": "74e318b93720cf98dd6900a016efdd69af34f25e9444931fa47502aa5f9013a5"
+      },
+      "archive": {
+        "path": "entries/bio/tools/taffish-report-render/0.5.0-r1/rev-3/interface.zip",
+        "bytes": 14649,
+        "sha256": "2dccc46e1f35f650ce2c4a55b2f9237b3653431e9e97f04bf71fe05a3079ce1e"
+      }
     }
   ]
 }
