@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/kraken2",
+  "app": "kraken2",
+  "version_id": "2.17.2-r2",
+  "command": "taf-kraken2",
+  "source": {
+    "commit": "71e2fef9e8b3885bd0e748c4caf0c3bb9827310a"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "d63180916f944160cf1a65666a1a6d33c963bcba76c1c43a898351be2994f931"
+  },
+  "verification": "The packaged CWL was matched byte for byte to the release. The review matched 42 uses across 34 entries to examples and recorded outputs on two architectures.",
+  "limitations": "Some public options are missing. Two default uses still require manual path review.",
+  "attribution": "TAFFISH maintainers, kraken2 2.17.2-r2, docs/interface.cwl. See the pinned release repository for the original software credits and notices."
+}

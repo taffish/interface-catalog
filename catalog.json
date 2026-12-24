@@ -1001,6 +1001,31 @@
         "bytes": 10722,
         "sha256": "a984af03841a95e5807a18269941c3184c90a9eeca049dd5710283e431fe664b"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/kraken2",
+      "app": "kraken2",
+      "version_id": "2.17.2-r2",
+      "command": "taf-kraken2",
+      "source": {
+        "commit": "71e2fef9e8b3885bd0e748c4caf0c3bb9827310a"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/kraken2/2.17.2-r2/rev-1/interface.cwl",
+        "bytes": 291826,
+        "sha256": "d63180916f944160cf1a65666a1a6d33c963bcba76c1c43a898351be2994f931"
+      },
+      "review": {
+        "path": "entries/bio/tools/kraken2/2.17.2-r2/rev-1/review.json",
+        "bytes": 787,
+        "sha256": "0b3bbdee7f49e8a8603de6b5cf2a0d65a14b8de786720e17aebc23023ba9f912"
+      },
+      "archive": {
+        "path": "entries/bio/tools/kraken2/2.17.2-r2/rev-1/interface.zip",
+        "bytes": 19926,
+        "sha256": "bffca19f7114785034408c1fade841758f1cf4e7264ce2b10e825e89ef2e96e7"
+      }
     }
   ]
 }
