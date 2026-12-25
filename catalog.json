@@ -1576,6 +1576,31 @@
         "bytes": 203474,
         "sha256": "e27a1024a9e29ae536ddcc9cf1fccdde111ee181f37a57bd2de8dc0e53be3fae"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/alevin-fry",
+      "app": "alevin-fry",
+      "version_id": "0.21.0-r1",
+      "command": "taf-alevin-fry",
+      "source": {
+        "commit": "e22ebff93212c5ee876c6716f77d02af7fa474a6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/alevin-fry/0.21.0-r1/rev-1/interface.cwl",
+        "bytes": 409755,
+        "sha256": "2c54529298adbc087fd0b5ba77c9fb7b4cf296d9a78d5ef470a3318bd8616e54"
+      },
+      "review": {
+        "path": "entries/bio/tools/alevin-fry/0.21.0-r1/rev-1/review.json",
+        "bytes": 967,
+        "sha256": "b253136ee9698873d52aeb701e3139c8e47f7190db906c7c37d668c9c4c466eb"
+      },
+      "archive": {
+        "path": "entries/bio/tools/alevin-fry/0.21.0-r1/rev-1/interface.zip",
+        "bytes": 56121,
+        "sha256": "e212bfc01ae0e7bcc37c21ea39117e4539ea2c0de6e4daf526035904623b0088"
+      }
     }
   ]
 }

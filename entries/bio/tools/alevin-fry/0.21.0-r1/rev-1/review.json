@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.21.0-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "e22ebff93212c5ee876c6716f77d02af7fa474a6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2c54529298adbc087fd0b5ba77c9fb7b4cf296d9a78d5ef470a3318bd8616e54"
+  },
+  "verification": "Verified the release launcher, synthetic outputs, 94 help-v1 examples and their argument bindings. Tested Docker and Podman on Linux amd64 and arm64, plus Apptainer on Linux amd64.",
+  "limitations": "Engineering checks only. Use fresh, physically separate outputs and protect originals. Check sample labels, sparse exports and actual reports even after a zero exit. Four output predictions were withdrawn across three examples.",
+  "attribution": "The TAFFISH packaging and interface review covers alevin-fry 0.21.0 and QCatch 0.2.14. See the package notices for upstream authors and licenses."
+}
