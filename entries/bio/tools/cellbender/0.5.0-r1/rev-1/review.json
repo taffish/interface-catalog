@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cellbender",
+  "app": "cellbender",
+  "version_id": "0.5.0-r1",
+  "command": "taf-cellbender",
+  "source": {
+    "commit": "4dd5e9979bcb72c026fb860441e1893ad943c72c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "d2e942e4540a93779393a1230c0706054819508790aa8eb46775e092e53f42ca"
+  },
+  "verification": "Checked 20 help-v1 examples across eight entries. Compared native and packaged behavior on synthetic inputs. Ran CPU checks with Docker and Podman on arm64 and amd64, and Apptainer on amd64.",
+  "limitations": "Four examples failed upstream. Output predictions were withdrawn. Protect originals, use fresh paths, check exit codes and validate both matrices. MCKP metrics may use only called cells. GPU execution and scientific validity were outside this review.",
+  "attribution": "CellBender 0.5.0 is distributed under BSD-3-Clause. See Fleming et al. in the README. TAFFISH packaging and interface were reviewed separately."
+}

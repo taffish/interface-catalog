@@ -1601,6 +1601,31 @@
         "bytes": 56121,
         "sha256": "e212bfc01ae0e7bcc37c21ea39117e4539ea2c0de6e4daf526035904623b0088"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cellbender",
+      "app": "cellbender",
+      "version_id": "0.5.0-r1",
+      "command": "taf-cellbender",
+      "source": {
+        "commit": "4dd5e9979bcb72c026fb860441e1893ad943c72c"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellbender/0.5.0-r1/rev-1/interface.cwl",
+        "bytes": 121135,
+        "sha256": "d2e942e4540a93779393a1230c0706054819508790aa8eb46775e092e53f42ca"
+      },
+      "review": {
+        "path": "entries/bio/tools/cellbender/0.5.0-r1/rev-1/review.json",
+        "bytes": 997,
+        "sha256": "7320d6c785522e8391f5e43b101f743719f730dce7669b757bfbc3ae7321fa48"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cellbender/0.5.0-r1/rev-1/interface.zip",
+        "bytes": 22199,
+        "sha256": "b172937f8d244bb6c0570530c51037bd168aa1f8ad7388debed52647d2426805"
+      }
     }
   ]
 }
