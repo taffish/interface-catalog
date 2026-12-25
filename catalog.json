@@ -1551,6 +1551,31 @@
         "bytes": 437416,
         "sha256": "d228a09f2bf01059153e3c8282c8e69d5f9ab69a1352859553773176e0879c2c"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/samtools",
+      "app": "samtools",
+      "version_id": "1.23.1-r1",
+      "command": "taf-samtools",
+      "source": {
+        "commit": "50b32be48d0ab6f5da5114b935c659e35596a103"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/samtools/1.23.1-r1/rev-1/interface.cwl",
+        "bytes": 1591312,
+        "sha256": "855b3b2b0b70daa03525848115c86b0bd6fcba1786969fb686e149b7aa0f3fdc"
+      },
+      "review": {
+        "path": "entries/bio/tools/samtools/1.23.1-r1/rev-1/review.json",
+        "bytes": 2656,
+        "sha256": "5d5892a883d5502a48f4d19b8308f637885cd412f7c2e4def8d19c2e8abce36e"
+      },
+      "archive": {
+        "path": "entries/bio/tools/samtools/1.23.1-r1/rev-1/interface.zip",
+        "bytes": 203474,
+        "sha256": "e27a1024a9e29ae536ddcc9cf1fccdde111ee181f37a57bd2de8dc0e53be3fae"
+      }
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/samtools",
+  "app": "samtools",
+  "version_id": "1.23.1-r1",
+  "command": "taf-samtools",
+  "source": {
+    "commit": "50b32be48d0ab6f5da5114b935c659e35596a103"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "855b3b2b0b70daa03525848115c86b0bd6fcba1786969fb686e149b7aa0f3fdc"
+  },
+  "verification": "Checked the TAFFISH samtools 1.23.1-r1 release, its launcher and the installed SAMtools and HTSlib 1.23.1 programs on Linux arm64. Synthetic examples covered command dispatch, received arguments, standard streams, output files, terminal display and an isolated local cache. Checked the CWL and help-v1 metadata offline. Rechecked shared streams, effective index destinations, repeated options, threshold boundaries and writes after failures using isolated synthetic inputs. Rechecked index streams, output collisions, early writes during splitting and empty annotation arguments. Compared merged BGZF data, on-the-fly indexes, independent rebuilds and offset reads on multi-block inputs.",
+  "limitations": "This review covers software behavior with small test inputs. Verify reference data, indexes, text layouts, resource limits and output paths separately. Some usage branches exit with a nonzero status. Ordinary named bgzip conversions can delete the input. A terminal or an isolated local service requires additional setup. Check the version-specific cautions for tabix reheadering and streamed amplicon statistics. Avoid indexing a view count and check ampliconclip report destinations before use. These combinations can fail after files change. A malformed sampling fraction can crash a named count or replace a report with zeroes. Check stderr even on exit zero. Keep text indexes, block offsets, alignments and JSON separate. Plot prefixes in the same directory can share a gallery page. Separate the BGZF data and index channels. A shared stream or path can lose information even on exit zero. Use distinct filenames for all indexed split outputs. Discard partial files and check old indexes on failure. When combining several inputs into a named BGZF file, omit -i. The resulting data can be correct while a simultaneous index silently returns wrong bytes. Reindex the completed file and check reads on both sides of each join.",
+  "attribution": "TAFFISH samtools wrapper, Apache-2.0. Based on SAMtools and HTSlib release documentation and observed program behavior. Genome Research Ltd. and contributors distribute SAMtools and HTSlib under the MIT/Expat license with separate modified BSD terms for the HTSlib CRAM code. See the upstream distributions for component notices."
+}
