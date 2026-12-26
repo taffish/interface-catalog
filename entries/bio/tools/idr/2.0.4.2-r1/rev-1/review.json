@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/idr",
+  "app": "idr",
+  "version_id": "2.0.4.2-r1",
+  "command": "taf-idr",
+  "source": {
+    "commit": "76e25938bde6419ddf7c411f77bca8854564f00d"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "e6c1fbbc4b08cc99c29a63ffb9bcb67b238d6b66a31417f42f7b2a965a456f64"
+  },
+  "verification": "Checked seven entries, 57 inputs and 24 examples on the packaged command using the upstream small files and synthetic numbers. Compared wrapper and direct runs. Tested Docker and Podman on arm64 and amd64, and Apptainer on amd64.",
+  "limitations": "23 of 24 examples met their goals. Unmatched intervals can leave a partial table and fail. That result prediction was withdrawn. Require finite scores and thresholds. Use separate new paths for logs, tables and both plots. Verify rows and fully decode images even on exit zero. The upstream command reports 2.0.3.",
+  "attribution": "IDR by the upstream authors, kundajelab/idr tag 2.0.4.2. Method by Li, Brown, Huang and Bickel (2011). TAFFISH packaging and interface review."
+}

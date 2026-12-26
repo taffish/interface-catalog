@@ -1726,6 +1726,31 @@
         "bytes": 37338,
         "sha256": "b7921add628971fb245803c4b24c99168929d9ffe29896d9275bf4999cc009c7"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/idr",
+      "app": "idr",
+      "version_id": "2.0.4.2-r1",
+      "command": "taf-idr",
+      "source": {
+        "commit": "76e25938bde6419ddf7c411f77bca8854564f00d"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/idr/2.0.4.2-r1/rev-1/interface.cwl",
+        "bytes": 111465,
+        "sha256": "e6c1fbbc4b08cc99c29a63ffb9bcb67b238d6b66a31417f42f7b2a965a456f64"
+      },
+      "review": {
+        "path": "entries/bio/tools/idr/2.0.4.2-r1/rev-1/review.json",
+        "bytes": 1079,
+        "sha256": "e44f3d6710b2cef057b020d4cd42c830788f850d64820a113111f8049b6c9369"
+      },
+      "archive": {
+        "path": "entries/bio/tools/idr/2.0.4.2-r1/rev-1/interface.zip",
+        "bytes": 25347,
+        "sha256": "d778752daaad0da75f5045fe3188f5d4feda779c40ab8f42bd8e685a1a7a4e98"
+      }
     }
   ]
 }
