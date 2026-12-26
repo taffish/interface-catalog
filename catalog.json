@@ -1626,6 +1626,31 @@
         "bytes": 22199,
         "sha256": "b172937f8d244bb6c0570530c51037bd168aa1f8ad7388debed52647d2426805"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/biser",
+      "app": "biser",
+      "version_id": "1.4-r1",
+      "command": "taf-biser",
+      "source": {
+        "commit": "9f6e5ad1490747127ad6f898f5d4e1fb664ca11d"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/biser/1.4-r1/rev-1/interface.cwl",
+        "bytes": 238007,
+        "sha256": "112531851eff62a0e77319d431031e75c61c51069bb5a9b77b2da8dc3c520da7"
+      },
+      "review": {
+        "path": "entries/bio/tools/biser/1.4-r1/rev-1/review.json",
+        "bytes": 1749,
+        "sha256": "c425397c7f35149e4123f99ca921e146b1ba2af19335b14cdaf8d13ca241c7b1"
+      },
+      "archive": {
+        "path": "entries/bio/tools/biser/1.4-r1/rev-1/interface.zip",
+        "bytes": 44395,
+        "sha256": "61c29602e4a415389f81e0883c39965347ed588fdd23a97b4dee99003f6d029d"
+      }
     }
   ]
 }

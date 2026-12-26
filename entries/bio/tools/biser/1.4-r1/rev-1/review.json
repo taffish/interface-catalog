@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/biser",
+  "app": "biser",
+  "version_id": "1.4-r1",
+  "command": "taf-biser",
+  "source": {
+    "commit": "9f6e5ad1490747127ad6f898f5d4e1fb664ca11d"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "112531851eff62a0e77319d431031e75c61c51069bb5a9b77b2da8dc3c520da7"
+  },
+  "verification": "Checked the tagged launcher, packaged program help and parser behavior. All 38 examples were exercised on the host or the linux/amd64 release image using disposable artificial inputs. Checks included received arguments, streams, files, errors and recovery. These tests cover the command line and file handling. They do not establish scientific accuracy.",
+  "limitations": "Check mapped names, indexes, writable destinations and retained files manually. The launcher leaves platform selection to the runtime. With --hard and no clusters, the main report can change before a missing element list causes failure. Old work markers can hide missing files. A blank output name can succeed without writing a report. With faidx, continuing past a missing name can corrupt an output index even on success. For named output with --write-index, a leading space in a custom strand suffix can make the FAI unreadable even for one valid request. Use a suffix without spaces and test an indexed lookup. The guide covers packaged BISER tasks, faidx and selected companion diagnostics. General Samtools operations, arbitrary Python scripts and other image commands are outside its scope.",
+  "attribution": "Based on the TAFFISH biser v1.4-r1 wrapper and guide (Apache-2.0), the 0xTCG BISER 1.4 distribution (MIT), Samtools and HTSlib 1.23.1, and Python 3.11.2. Each upstream component retains its own license."
+}
