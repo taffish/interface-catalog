@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/augustus",
+  "app": "augustus",
+  "version_id": "3.5.0-r1",
+  "command": "taf-augustus",
+  "source": {
+    "commit": "72bb1e3ba02bbc284b61552e11e0b96a9a941dac"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "8701e13674938df43308519855902da526ae24d77e3858e690e54734904cfc76"
+  },
+  "verification": "Checked the release launcher, the arm64 Docker image and matching Debian augustus 3.5.0+dfsg-2 sources. Tested twenty entry forms and ninety requests using isolated artificial fixtures. Additional tests checked argument handling, errors, output contents and changes to files. This review concerns command-line compatibility.",
+  "limitations": "Fourteen requests did not deliver the intended result. Fifteen expected outputs were withdrawn. The aln2wig span switch can give wrong coverage or omit it for PSL and SHRiMP even with status zero. Omit -s and verify positions and depths. MySQL tests used placeholders, halLiftover was unavailable, four trainer queries raised exceptions and the annotated input test with prediction disabled stopped early. Direct comparative fitting produced non-finite values. The alignment trial yielded no qualifying rows. Check active settings, quoting and output paths manually. Other platforms and scientific accuracy were not assessed.",
+  "attribution": "AUGUSTUS by Lizzy Gerischer, Oliver Keller, Stefanie König, Lars Romoth, Mario Stanke, Emmanouil Stafilarakis and contributors. TAFFISH packaging carries Apache-2.0 terms. The installed Debian package credits AUGUSTUS under the Artistic License. Interface descriptions are based on the TAFFISH release, corresponding Debian source and manual material, native diagnostics and observations. See the packaged copyright file and individual source notices for licensing."
+}
