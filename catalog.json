@@ -1701,6 +1701,31 @@
         "bytes": 247507,
         "sha256": "a3a73f79216cfef3367b0c7b5dd2059fe6a8048cb69e224c8e0d4164a9af07bd"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cellpose",
+      "app": "cellpose",
+      "version_id": "4.3-r1",
+      "command": "taf-cellpose",
+      "source": {
+        "commit": "1e8cfa94a7f909055fa8d8a16f389aee7a1e8cd6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellpose/4.3-r1/rev-1/interface.cwl",
+        "bytes": 234578,
+        "sha256": "53690fec073993ac7f141bf3cafa6b3d4dc6457b12870c707d04ef45dde50f8b"
+      },
+      "review": {
+        "path": "entries/bio/tools/cellpose/4.3-r1/rev-1/review.json",
+        "bytes": 1051,
+        "sha256": "178bb0ba545086509097a27c1f4ba9a35eeea9a524d2245a3afdd34ade327a91"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cellpose/4.3-r1/rev-1/interface.zip",
+        "bytes": 37338,
+        "sha256": "b7921add628971fb245803c4b24c99168929d9ffe29896d9275bf4999cc009c7"
+      }
     }
   ]
 }

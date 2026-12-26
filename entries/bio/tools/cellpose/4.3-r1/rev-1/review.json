@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cellpose",
+  "app": "cellpose",
+  "version_id": "4.3-r1",
+  "command": "taf-cellpose",
+  "source": {
+    "commit": "1e8cfa94a7f909055fa8d8a16f389aee7a1e8cd6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "53690fec073993ac7f141bf3cafa6b3d4dc6457b12870c707d04ef45dde50f8b"
+  },
+  "verification": "Checked 35 examples across 13 entries and 118 inputs. Compared native and packaged calls on synthetic images. Verified CPU use with Docker and Podman on arm64 and amd64, Apptainer on amd64, and real Qt and noVNC interactions.",
+  "limitations": "File-list training and BioImage.IO export failed in Cellpose 4.3. Predictions for their checkpoint and archive were withdrawn. Use input copies and fresh mounted output directories. Check actual paths, axes, masks and saved sessions even after exit 0.",
+  "attribution": "Based on MouseLand Cellpose 4.3 and its BSD-3-Clause software. See the README for the Cellpose-SAM citation, DINOv3 terms and credits, and separate model and data terms."
+}
