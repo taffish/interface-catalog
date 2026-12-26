@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/samtools",
+  "app": "samtools",
+  "version_id": "1.25-r1",
+  "command": "taf-samtools",
+  "source": {
+    "commit": "9962fe9d707128c9920fd3841f0263a8aa0302cc"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "1577a821a88925c74e98664f979a3609482a38ad9dc1c9e09fbd4721ee8a81fd"
+  },
+  "verification": "Checked the TAFFISH samtools 1.25-r1 release, its launcher, SAMtools 1.25 and HTSlib 1.25 on Linux arm64. Used synthetic inputs for command dispatch, options, file and pipe handling, terminal interaction, readback, negative tests and recovery. Compared all described examples with the received native arguments or host output and checked launcher previews. Tested repeated options, shell expansion, custom indexes, empty inputs, path conflicts, quality thresholds, block boundaries and index replacement. Checked static help-v1 behavior and CWL binding separately. Rechecked named files, stdin, index reads and writes, competing stdout writers, reporting levels and deletion of plotting data on the same release. Rechecked faidx and fqidx on plain and BGZF inputs with shared and separate paths, missing companions and native lookups.",
+  "limitations": "An ampliconstats pipe gave a partial report. Supply a named alignment instead. The tview custom-index syntax failed. Use a standard adjacent index. For tabix -r a worker avoided a crash on one small block, but multi-block input lost data despite exit zero. Compare decoded rows or edit the text and rebuild. Re-index merged BGZF files after compression. See each command for additional risks, manual collection and unsupported combinations. A shell can expand -? against filenames. HTTP proxy operation, remote resources and scientific validation were outside these tests. Use separate clipping outputs. Two writers on stdout can produce unreadable data even on exit zero. Use a fresh plotting prefix because -k still allows deletion of temporary read-length data. Verify actual staged filenames before using a preview. A shared text and block index can leave only text despite exit zero. Keep the input, indexes and extracted output separate. Check compression, derived names and physical file identity before running.",
+  "attribution": "The TAFFISH wrapper is distributed under Apache-2.0. Descriptions use the SAMtools 1.25 and HTSlib 1.25 release sources, usage text and observed behavior. Genome Research Ltd. and contributors distribute the tools under MIT/Expat terms, with the modified three-clause BSD license for HTSlib CRAM code. See the original distributions for individual notices."
+}
