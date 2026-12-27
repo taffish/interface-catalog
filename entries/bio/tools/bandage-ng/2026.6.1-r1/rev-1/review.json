@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.6.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "48c9615310957395f2edb4ac2c1794b2449ca619"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "2e4046ce9e2fe9ed915797be9c66a847bd1b290be9c0382813d5dc0a777b07ef"
+ },
+ "verification": "The 2026.6.1-r1 launcher was checked on macOS with TAFFISH 0.13.0 and an offline argument recorder. Host package queries and the compiler preview were read directly. The main example checks ran separately in the released Linux amd64 image with no external network or host mounts. The 84 examples cover 25 entries. Tests used abstract graphs with no sequences and checked statistics, vector and raster files, coordinates, graph exports, virtual window state, file selection and the internal noVNC page. Two examples document deliberate early exits. Closing the two observed viewer sessions with TERM produced status 143. A separate display failure check used a private mounted test directory. One direct Qt startup failure left a core dump there. With core limits set to zero, display failures returned 134 without a new dump. Corrected calls opened the graph on a working display. A separate check compared one file with two path spellings after the helper separator. With --names the desktop stayed open until TERM. With ./--names the helper reported an unexpected argument and exited with status 1. Neither spelling changed the file.",
+ "limitations": "Use a disposable private home and isolate both viewer listeners. The default session is unauthenticated. The startup link can precede failure. The internal page and virtual window were checked separately. No public ports, external tunnel or end-to-end browser control were tested. With --draw the graph loaded but the canvas could remain blank until Draw graph was clicked. The packaged .csv layout example failed. Use .tsv or .layout. Verify files directly. An SVG write can fail with status zero. A GFA export can append .gfa, overwrite a source and change an absent sequence’s recorded length to 1. Search and companion data operations were outside the checks. Their help or version responses do not validate data processing. No scientific validation, native arm64, Podman, Apptainer or end-to-end host-mounted launcher run is claimed. A Qt abort can leave process memory on disk under host policy. Check display access, isolate the working directory and restrict dumps before launching the desktop. No dump replacement or viewer crash was tested. The helper consumes its own --. Inspect the final path before assuming the child will exit. Use load and an explicit path to open a graph. If a session stays open, stop the foreground helper and check both listeners.",
+ "attribution": "Packaging by the TAFFISH maintainers under Apache-2.0. BandageNG v2026.6.1 by the BandageNG project (asl/BandageNG) is distributed under GPL-3.0-or-later. This reference draws on the packaged scripts, installed help, release source and observed behavior. The package cites Wick et al. (2015), Bioinformatics, DOI 10.1093/bioinformatics/btv383, for the original Bandage. A separate BandageNG citation is pending in the release metadata. Bundled components retain their respective notices."
+}

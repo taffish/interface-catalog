@@ -2151,6 +2151,31 @@
         "bytes": 191865,
         "sha256": "be4c4549ee3160b83500a53a8af1096f2b34019d8f25368a7a3e93944c9df99c"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bandage-ng",
+      "app": "bandage-ng",
+      "version_id": "2026.6.1-r1",
+      "command": "taf-bandage-ng",
+      "source": {
+        "commit": "48c9615310957395f2edb4ac2c1794b2449ca619"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bandage-ng/2026.6.1-r1/rev-1/interface.cwl",
+        "bytes": 1283997,
+        "sha256": "2e4046ce9e2fe9ed915797be9c66a847bd1b290be9c0382813d5dc0a777b07ef"
+      },
+      "review": {
+        "path": "entries/bio/tools/bandage-ng/2026.6.1-r1/rev-1/review.json",
+        "bytes": 3292,
+        "sha256": "a6a611768e613788a9577d8d5eb718f2d21c401c2e1ad5fb5d8732fa6ce8b4d2"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bandage-ng/2026.6.1-r1/rev-1/interface.zip",
+        "bytes": 196625,
+        "sha256": "f3ea11582d0449cf39057e8e49255eb3028c4f09cc18a29ccc81d52448f35c55"
+      }
     }
   ]
 }
