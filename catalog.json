@@ -2301,6 +2301,31 @@
         "bytes": 53365,
         "sha256": "1c6415db282a643a3fc3ff86d50d891014e9673e936de626da87e08605078e3d"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/pytransdecoder",
+      "app": "pytransdecoder",
+      "version_id": "0.4.1-r1",
+      "command": "taf-pytransdecoder",
+      "source": {
+        "commit": "7b137194a1e98f10173f4c78c4f4669c07aa3abb"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/pytransdecoder/0.4.1-r1/rev-1/interface.cwl",
+        "bytes": 276056,
+        "sha256": "c1f8066bc7bdeb3a817756a385e37aadc43c8463c443af2d9f727c35560bb1b2"
+      },
+      "review": {
+        "path": "entries/bio/tools/pytransdecoder/0.4.1-r1/rev-1/review.json",
+        "bytes": 881,
+        "sha256": "4770390c9cd4ae7f37332c31a225d19a84bf1e3fdedc5b3fe2e627d60db85165"
+      },
+      "archive": {
+        "path": "entries/bio/tools/pytransdecoder/0.4.1-r1/rev-1/interface.zip",
+        "bytes": 52272,
+        "sha256": "ecffb4960885fc2fc9662d8f85a3e994200ca651173ad57a3a520a65812da4d2"
+      }
     }
   ]
 }
