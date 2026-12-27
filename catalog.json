@@ -2001,6 +2001,31 @@
         "bytes": 47151,
         "sha256": "0ae1151187199d51951f0c318bfca0045e7abe1da3dd00566664826ad1cdc723"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/chromap",
+      "app": "chromap",
+      "version_id": "0.3.3-r1",
+      "command": "taf-chromap",
+      "source": {
+        "commit": "c7189d960ec72e60d6df20a6da2910346737e83f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/chromap/0.3.3-r1/rev-1/interface.cwl",
+        "bytes": 258391,
+        "sha256": "318ce9959f25875d7862cbb201891f7135cea3cac1ea464b53e87e58aa7befd7"
+      },
+      "review": {
+        "path": "entries/bio/tools/chromap/0.3.3-r1/rev-1/review.json",
+        "bytes": 853,
+        "sha256": "f9d2f02d44bbc28f668322e9cbf91e4ff4fd63e4e33b1a7b1c2c7b4ae4ffe709"
+      },
+      "archive": {
+        "path": "entries/bio/tools/chromap/0.3.3-r1/rev-1/interface.zip",
+        "bytes": 48485,
+        "sha256": "5da269fdf32e424c924f557d034fd34e762c210d823075252b89d4c1099d855c"
+      }
     }
   ]
 }
