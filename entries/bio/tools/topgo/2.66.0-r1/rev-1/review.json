@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/topgo",
+  "app": "topgo",
+  "version_id": "2.66.0-r1",
+  "command": "taf-topgo",
+  "source": {
+    "commit": "65613054cb66c253a2c0ea60084dacf8c298e662"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "22270ad75fdeaeb31203856b9504a858a9b3296f801abb6b5e65f2e26d2ddb08"
+  },
+  "verification": "Independent packaging and interface reviews were recorded. The release check verified the build, published image and Index. The packaged CWL was checked against the release commit.",
+  "limitations": "This record verifies the packaged descriptor, not every runtime combination. See the coverage, limitations and result conditions in the descriptor and release documentation.",
+  "attribution": "TAFFISH maintainers, topgo 2.66.0-r1. See the pinned release for software credits and notices."
+}
