@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.10.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "4ea4c79f03ffdf3a406784e503f69f14578c65c2"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "3f2af7c1dc25899aac63272425d2977a9f2d0c3e443957b4fff0303ee97f5f12"
+ },
+ "verification": "Checked 54 entries and 75 examples against the 2026.10.1-r1 release. The macOS launcher answered host requests and generated previews with TAFFISH 0.13.0. A separate offline recorder checked argument forwarding. Linux amd64 tests used the release image without external network access, including 20 host or container requests through the packaged launcher with TAFFISH 0.13.2. Abstract graphs contained no sequences. Checks covered the two report formats, image dimensions and colors, point lists, graph references, filename handling and write failures. Isolated X interactions opened files and drew graphs. Both viewer sessions returned internal HTTP 200 and stopped with status 143 after deliberate TERM. The strict CWL reader checked the whole document and all 54 entries.",
+ "limitations": "The default viewer accepts unauthenticated connections on every container interface. Tests used isolated loopback only. The internal viewer page and X window were checked separately, without publishing ports or testing browser control, credentials or tunnels. The URL can appear before readiness. Private session records can remain after exit. An empty desktop rejects a table without a graph. The tested canvas needed a click on Draw graph despite --draw. The lower-case launcher needs nonempty DISPLAY for load information requests, even though those requests require no desktop. Real desktop use needs a working display. The launcher guide illustrates a .csv layout name rejected by this build. SVG writes can fail with status zero. Graph export may append .gfa, rewrite length tags, omit path overlap fields and retain paths through missing nodes. Keep the original and verify the resolved destination, both streams and the file contents before reuse. Search settings and querypaths data operations are indexed only. No search or scientific analysis was run.",
+ "attribution": "The TAFFISH packaging is licensed under Apache-2.0. BandageNG v2026.10.1 by the BandageNG project (asl/BandageNG) is distributed under GPL-3.0-or-later. This guide draws on the released scripts, installed help, public interface declarations and observed behavior. The package cites Wick et al. (2015), Bioinformatics, DOI 10.1093/bioinformatics/btv383, for the original Bandage. A separate BandageNG citation is pending in the release metadata. Bundled components retain their respective notices."
+}
