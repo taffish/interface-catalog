@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioconductor-rnaseq",
+  "app": "bioconductor-rnaseq",
+  "version_id": "3.24-r3",
+  "command": "taf-bioconductor-rnaseq",
+  "source": {
+    "commit": "e9b79c5d0db93a390d763da3cdb1f078a3460588"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "84f8d1cfd29c4f2a789cdd0a90a46647ada6578205e614346ca600fbdeed4efb"
+  },
+  "verification": "Independent review covered all 60 examples across 16 entries, including result checks on synthetic inputs. The final build also reproduced the reference tables and a saved-result plot.",
+  "limitations": "Only 40 examples support logical preview. Check the remaining 20 manually. Use trusted script files for shell-sensitive expressions and read numerical results from tables. No production data or scientific claims were evaluated.",
+  "attribution": "TAFFISH packaging and interface. The R, Bioconductor and CRAN components retain their respective authorship and terms. See docker/SOURCES.txt."
+}

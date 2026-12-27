@@ -2276,6 +2276,31 @@
         "bytes": 182327,
         "sha256": "35b88dd87d24260918f173e5bb7a74bfb09b0850f1b699482207457b900345bc"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bioconductor-rnaseq",
+      "app": "bioconductor-rnaseq",
+      "version_id": "3.24-r3",
+      "command": "taf-bioconductor-rnaseq",
+      "source": {
+        "commit": "e9b79c5d0db93a390d763da3cdb1f078a3460588"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioconductor-rnaseq/3.24-r3/rev-1/interface.cwl",
+        "bytes": 364743,
+        "sha256": "84f8d1cfd29c4f2a789cdd0a90a46647ada6578205e614346ca600fbdeed4efb"
+      },
+      "review": {
+        "path": "entries/bio/tools/bioconductor-rnaseq/3.24-r3/rev-1/review.json",
+        "bytes": 993,
+        "sha256": "e1e9e557da38b6495b7926cdf50af53854df67de5e7a2a4dc0acbacc2dc2c1a1"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bioconductor-rnaseq/3.24-r3/rev-1/interface.zip",
+        "bytes": 53365,
+        "sha256": "1c6415db282a643a3fc3ff86d50d891014e9673e936de626da87e08605078e3d"
+      }
     }
   ]
 }
