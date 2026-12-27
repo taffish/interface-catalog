@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.4.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "fd0279de138eae4c3cadf94bb38c275c5ee61ee8"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "9b57aaa930c96b11dad5e4ddec80c62283da3dd7bf63ab7c5b8fa7563ac39c83"
+ },
+ "verification": "The 2026.4.1-r1 launcher was checked on macOS with TAFFISH 0.13.0 and an offline argument recorder. Its package queries and compiler previews ran on the host. Program checks used the released Linux amd64 image in isolated Docker containers, with amd64 emulation for the initial command guides and native amd64 for graph files and virtual displays. Checks covered help and version routing, labels and tabular output, images, coordinates, graph exports, window titles, file selection and the internal noVNC page. Fixtures contained only abstract nodes and links without sequence data. All 75 examples were checked for binding and all 26 entries passed strict CWL validation.",
+ "limitations": "Use a private display and an isolated home. The viewer defaults to unauthenticated HTTP. A VNC greeting timed out. The HTTP page and virtual window were verified separately, without an end-to-end browser session or public port. A printed URL can precede failure. If load --draw leaves the canvas blank, choose Draw graph. Use .tsv or .layout for coordinates. An SVG write can fail with exit status zero. A GFA export can overwrite an input and rewrite the length of a missing sequence to 1. Check new files directly. Search, sequence processing and auxiliary component data operations were not run. Those entries cover interface inspection only. No native arm64, Podman, Apptainer, scientific validation or live host-mounted run is claimed.",
+ "attribution": "TAFFISH maintainers provide the Apache-2.0 packaging. BandageNG v2026.4.1 is distributed under GPL-3.0-or-later by the BandageNG project (asl/BandageNG). This guide uses the packaged launcher, installed help, tagged source and observed interface behavior. The package cites Wick et al. (2015), Bioinformatics, DOI 10.1093/bioinformatics/btv383, for the original Bandage. The release identifies the BandageNG citation as pending. Other bundled programs retain their own notices."
+}
