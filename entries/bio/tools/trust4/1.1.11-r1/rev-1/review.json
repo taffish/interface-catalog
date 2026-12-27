@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/trust4",
+  "app": "trust4",
+  "version_id": "1.1.11-r1",
+  "command": "taf-trust4",
+  "source": {
+    "commit": "4730fc2872f8010376e5690e8351a42588dd5d12"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2193bf50d0a5221a11ce8fbfdb3aadaa69dd07cdc17c46a531e052c05568fb31"
+  },
+  "verification": "Independent packaging and interface reviews were recorded. The release check verified the build, published image and Index. The packaged CWL was checked against the release commit.",
+  "limitations": "This record verifies the packaged descriptor, not every runtime combination. See the coverage, limitations and result conditions in the descriptor and release documentation.",
+  "attribution": "TAFFISH maintainers, trust4 1.1.11-r1. See the pinned release for software credits and notices."
+}

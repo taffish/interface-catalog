@@ -2076,6 +2076,31 @@
         "bytes": 32348,
         "sha256": "30e4947ef2b0cccc29e9ea73446c31485e2882cf73a3be0f9b660e0a3c47afa3"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/trust4",
+      "app": "trust4",
+      "version_id": "1.1.11-r1",
+      "command": "taf-trust4",
+      "source": {
+        "commit": "4730fc2872f8010376e5690e8351a42588dd5d12"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/trust4/1.1.11-r1/rev-1/interface.cwl",
+        "bytes": 384849,
+        "sha256": "2193bf50d0a5221a11ce8fbfdb3aadaa69dd07cdc17c46a531e052c05568fb31"
+      },
+      "review": {
+        "path": "entries/bio/tools/trust4/1.1.11-r1/rev-1/review.json",
+        "bytes": 851,
+        "sha256": "f74eb0a527b273d3adb6f3973d86059bf0bc603388e4ea2743e2a9c5b44242a9"
+      },
+      "archive": {
+        "path": "entries/bio/tools/trust4/1.1.11-r1/rev-1/interface.zip",
+        "bytes": 56733,
+        "sha256": "a7a127e1712604cbbb6f8d2ae5a81ea7c1fa3a490a8b5468b81b35bafcecb22d"
+      }
     }
   ]
 }
