@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bcftools",
+ "app": "bcftools",
+ "version_id": "1.23.1-r1",
+ "command": "taf-bcftools",
+ "source": {
+  "commit": "fe93f98eb5d664fe64458fd5964d81c49785955e"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "e9109d7709a5c573cc78d1119ce10a45bdfe5eeea4260c62868b49607dbd8d60"
+ },
+ "verification": "Checked the 1.23.1-r1 package, release launcher and Linux arm64 image. Reviewed the 370 examples across 96 entries against parsers, observed arguments, streams, status and file changes. Empty headers, placeholder columns and isolated local services exercised software behavior only. Rechecked topic dispatch, indexed reads, early writes, parser conflicts, recovery and text row widths. The csq checks reached the missing-annotation diagnostic only. No biological conclusions were evaluated. Checked annot-tsv on synthetic text tables for overlap thresholds, column transfer, input streams, file replacement and recovery.",
+ "limitations": "Avoid tabix header replacement in this image. It stopped with signal 11 before returning data. Protect named index targets even with pipe input. A csq dump can be truncated or replaced before a diagnostic exit. A successful bgzip run can leave an empty archive if it overwrites the source. Header-only input caused abnormal termination in check-sparsity and color-chrs. Even a placeholder row may lack usable fields. A numeric verbosity level can create a numbered file before a plugin stops. A failed add-variantkey run left an empty file. Check every destination and inspect partial files separately. Empty input gave nonfinite vrfs means, vcf2fq punctuation and incomplete SVG content. The roh-viz script lacks a pager. The plot-vcfstats PDF stage lacks a compiler but leaves other files. Use --no-PDF and inspect them. Prefer saved plots on this headless image. Omit --list-sites for the vrfs-variances summary. Check the plugin separator, callbacks that bypass shared writers and unfinished conversions to local tags. Other help topics can read input or change files. Protect literal -? against shell expansion. Review stream connections, file pairing and expanded paths. Collect generated files manually and supervise services. In annot-tsv, a single --overlap fraction without --reciprocal adds no filter. Check other spellings manually when the form cannot predict the result. Confirm which output columns change on a match.",
+ "attribution": "Based on BCFtools 1.23.1 and HTSlib 1.23.1 from Genome Research Ltd and contributors, the accompanying utilities and the TAFFISH bcftools 1.23.1-r1 package. The programs, scripts and packaging retain their respective license and attribution notices."
+}
