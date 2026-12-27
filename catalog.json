@@ -2101,6 +2101,31 @@
         "bytes": 56733,
         "sha256": "a7a127e1712604cbbb6f8d2ae5a81ea7c1fa3a490a8b5468b81b35bafcecb22d"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/truvari",
+      "app": "truvari",
+      "version_id": "5.6.0-r1",
+      "command": "taf-truvari",
+      "source": {
+        "commit": "ce485716f3e1371b95c1188147143b9df55ca63e"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/truvari/5.6.0-r1/rev-1/interface.cwl",
+        "bytes": 443521,
+        "sha256": "cce3969e7f2ebfc3396b1e7cc204c0f9b861e74b580673086f166041626111fb"
+      },
+      "review": {
+        "path": "entries/bio/tools/truvari/5.6.0-r1/rev-1/review.json",
+        "bytes": 853,
+        "sha256": "0100a736c22ff2669f8ebaca78d17e49a597f3ccf8b57e6ee2bc11c67f38c431"
+      },
+      "archive": {
+        "path": "entries/bio/tools/truvari/5.6.0-r1/rev-1/interface.zip",
+        "bytes": 51479,
+        "sha256": "9a5cfb5a5db8e05cff89b45333616e9b9c826b28be0ef0d36da8b83af846401b"
+      }
     }
   ]
 }
