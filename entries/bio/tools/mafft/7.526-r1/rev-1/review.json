@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/mafft",
+  "app": "mafft",
+  "version_id": "7.526-r1",
+  "command": "taf-mafft",
+  "source": {
+    "commit": "f6fd05415d4986516628f2b87822110bbf919ec5"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "1446eaebff6aa3536ed42ae614b7e816a92cd05a72b94a3ae1d73a7c208f1829"
+  },
+  "verification": "Reviewed 20 entries, 2118 inputs and 126 examples. Tested the packaged commands with small offline fixtures. Compared native and packaged file behavior. Docker and Podman ran on arm64 and amd64. Apptainer ran on amd64.",
+  "limitations": "73 of 75 primary checks met their goal. A native arm64 preset failed on two runs. Zero exit can accompany missing, empty or stale outputs. Back up originals, use fresh paths and read back every result. Verify matrix row order independently. Service examples were checked offline only.",
+  "attribution": "MAFFT by Kazutaka Katoh and contributors, sysimm/mafft tag v7.526. See the package README for citations, extension credits and separate license terms."
+}

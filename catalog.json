@@ -1951,6 +1951,31 @@
         "bytes": 46696,
         "sha256": "aa68a253935e1b73af7558f19a528491f6605d98120e001481a8bc2cb51f29c4"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/mafft",
+      "app": "mafft",
+      "version_id": "7.526-r1",
+      "command": "taf-mafft",
+      "source": {
+        "commit": "f6fd05415d4986516628f2b87822110bbf919ec5"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/mafft/7.526-r1/rev-1/interface.cwl",
+        "bytes": 3072620,
+        "sha256": "1446eaebff6aa3536ed42ae614b7e816a92cd05a72b94a3ae1d73a7c208f1829"
+      },
+      "review": {
+        "path": "entries/bio/tools/mafft/7.526-r1/rev-1/review.json",
+        "bytes": 1051,
+        "sha256": "7012ae472e48a66bffbc25e4f76c603f883fc06adecf42294295c633beac0cc1"
+      },
+      "archive": {
+        "path": "entries/bio/tools/mafft/7.526-r1/rev-1/interface.zip",
+        "bytes": 423197,
+        "sha256": "c19fdab553b1515a938d481825cd210fb4d125881a5216d310a848abf1506b3d"
+      }
     }
   ]
 }
