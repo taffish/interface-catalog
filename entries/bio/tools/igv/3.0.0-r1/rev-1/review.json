@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/igv",
+  "app": "igv",
+  "version_id": "3.0.0-r1",
+  "command": "taf-igv",
+  "source": {
+    "commit": "40892366fb9f649ed0caa4cce4896dda16130be6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "1796c8ec1e92cf17967da7163762abe25daeeff0ec544c39120ec6873fc089fd"
+  },
+  "verification": "Reviewed 25 entries, 96 inputs and 43 examples with small offline display fixtures. Compared the packaged launchers with the distribution. Tested Docker and Podman on arm64 and amd64 and Apptainer on amd64.",
+  "limitations": "12 of 14 core tasks and 23 of 24 main examples met their respective goals. Check exported images and reopened sessions. The zoom limit may be ignored. Separate file output from stdout. Use positive windows, new paths without aliases, backups and private state. Exit zero can accompany lost data.",
+  "attribution": "IGV Desktop by the upstream IGV team, igvteam/igv tag v3.0.0. See doi:10.1093/bib/bbs017. TAFFISH packaging and interface review."
+}

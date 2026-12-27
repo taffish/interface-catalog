@@ -1926,6 +1926,31 @@
         "bytes": 12860,
         "sha256": "6f42dbadaa82ddeb406b105a64215fdd717e19f4703d8c70f4548ea2fb8c8f32"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/igv",
+      "app": "igv",
+      "version_id": "3.0.0-r1",
+      "command": "taf-igv",
+      "source": {
+        "commit": "40892366fb9f649ed0caa4cce4896dda16130be6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/igv/3.0.0-r1/rev-1/interface.cwl",
+        "bytes": 263303,
+        "sha256": "1796c8ec1e92cf17967da7163762abe25daeeff0ec544c39120ec6873fc089fd"
+      },
+      "review": {
+        "path": "entries/bio/tools/igv/3.0.0-r1/rev-1/review.json",
+        "bytes": 1023,
+        "sha256": "43c31e357c623e6b481cfb988df49cf64f1453b682cc076aca2c5234132e82b4"
+      },
+      "archive": {
+        "path": "entries/bio/tools/igv/3.0.0-r1/rev-1/interface.zip",
+        "bytes": 46696,
+        "sha256": "aa68a253935e1b73af7558f19a528491f6605d98120e001481a8bc2cb51f29c4"
+      }
     }
   ]
 }
