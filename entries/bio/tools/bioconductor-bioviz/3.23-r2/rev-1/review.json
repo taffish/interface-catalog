@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioconductor-bioviz",
+  "app": "bioconductor-bioviz",
+  "version_id": "3.23-r2",
+  "command": "taf-bioconductor-bioviz",
+  "source": {
+    "commit": "a9aa03ac50b490b1af4aa743b2dbc27d686c7e85"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "ee42ab7ac2824e8f41218b9f64b624eae8e69cbad20d4cd095c11fb1531341c7"
+  },
+  "verification": "Checked the release launcher, host controls and command dispatch against the 3.23-r2 sources. Exercised all 46 examples with Docker on Linux arm64 for container calls. Reviewed synthetic plots, tables and manifests, interpreter input and argument order, terminal and pipe behavior, settings, command targets and workspace changes. Compared CWL jobs with the actual launcher words.",
+  "limitations": "The examples use a small synthetic tree and inert R code. Review all code, startup files, command targets, writable paths and output content before use. Arbitrary program results and effects vary. Collect plot files manually. Check device dimensions, label clipping and any partial writes. The tests did not establish graphical desktop access, live debugger behavior or other platforms.",
+  "attribution": "TAFFISH maintains this help and the bioviz-tree and bioviz-runtime-info helpers. R, Bioconductor and the installed packages retain their respective authorship and licenses. Consult the pinned package and the upstream notices for credits and citations."
+}

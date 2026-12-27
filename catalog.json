@@ -1851,6 +1851,31 @@
         "bytes": 346698,
         "sha256": "8c5428c5eb47ac17db49dce294adcf3e0cd826a3d1151a2d334268106d18b307"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bioconductor-bioviz",
+      "app": "bioconductor-bioviz",
+      "version_id": "3.23-r2",
+      "command": "taf-bioconductor-bioviz",
+      "source": {
+        "commit": "a9aa03ac50b490b1af4aa743b2dbc27d686c7e85"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r2/rev-1/interface.cwl",
+        "bytes": 449677,
+        "sha256": "ee42ab7ac2824e8f41218b9f64b624eae8e69cbad20d4cd095c11fb1531341c7"
+      },
+      "review": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r2/rev-1/review.json",
+        "bytes": 1457,
+        "sha256": "7d80e9154c518a04d4bc6716f6260b112009f7c77199c6d25c91c27597858303"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bioconductor-bioviz/3.23-r2/rev-1/interface.zip",
+        "bytes": 57237,
+        "sha256": "f9e6c30f7ebab06e60147d8e91f2c4b23faf76b05a5ccdacd0575eaa578056ea"
+      }
     }
   ]
 }
