@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/asprofile",
+  "app": "asprofile",
+  "version_id": "b-1.0.4-r1",
+  "command": "taf-asprofile",
+  "source": {
+    "commit": "d84d5250b76522f7fdad3e6bea1acd9faf2a0bcc"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "10bf611509d5c8d2932979e2e33527101ebf5f67364c2e58147f333cb0b8bd46"
+  },
+  "verification": "Independent checks covered the four ASprofile programs and three launcher entries. All 30 primary wrapper runs matched direct runs on five native platform and backend combinations. The expected content and exit status were both met in 21 runs.",
+  "limitations": "Use only trusted copies in an empty disposable directory with separate backups. Scripts can delete or overwrite files even on success. Avoid lone dash paths. Check reference fields and all output rows. Treat nonzero ARM64 quantification exits as failures and retry on native amd64.",
+  "attribution": "ASprofile by Liliana Florea. TAFFISH packaging and English interface reviewed against ASprofile b-1.0.4."
+}

@@ -1901,6 +1901,31 @@
         "bytes": 53651,
         "sha256": "6918edea2d7d40e13d3eae18ffab9c4f257aa2102b38fa6a38909e031a54ac2f"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/asprofile",
+      "app": "asprofile",
+      "version_id": "b-1.0.4-r1",
+      "command": "taf-asprofile",
+      "source": {
+        "commit": "d84d5250b76522f7fdad3e6bea1acd9faf2a0bcc"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/asprofile/b-1.0.4-r1/rev-1/interface.cwl",
+        "bytes": 54029,
+        "sha256": "10bf611509d5c8d2932979e2e33527101ebf5f67364c2e58147f333cb0b8bd46"
+      },
+      "review": {
+        "path": "entries/bio/tools/asprofile/b-1.0.4-r1/rev-1/review.json",
+        "bytes": 1041,
+        "sha256": "fd2afeed7965a2df949b87d737d6efd65fac6e3ba618fb36159ab571700210ff"
+      },
+      "archive": {
+        "path": "entries/bio/tools/asprofile/b-1.0.4-r1/rev-1/interface.zip",
+        "bytes": 12860,
+        "sha256": "6f42dbadaa82ddeb406b105a64215fdd717e19f4703d8c70f4548ea2fb8c8f32"
+      }
     }
   ]
 }
