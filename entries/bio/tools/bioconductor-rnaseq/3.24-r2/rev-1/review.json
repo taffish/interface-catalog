@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioconductor-rnaseq",
+  "app": "bioconductor-rnaseq",
+  "version_id": "3.24-r2",
+  "command": "taf-bioconductor-rnaseq",
+  "source": {
+    "commit": "635219f3d362eb920eb2a793c8403085b0040984"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9a2979fe97a263f73833f00ca9a15369785a94985d99ad7a30f95688bcd50f00"
+  },
+  "verification": "Independent packaging and interface reviews were recorded. The release check verified the build, published image and Index. The packaged CWL was checked against the release commit.",
+  "limitations": "This record verifies the packaged descriptor, not every runtime combination. See the coverage, limitations and result conditions in the descriptor and release documentation.",
+  "attribution": "TAFFISH maintainers, bioconductor-rnaseq 3.24-r2. See the pinned release for software credits and notices."
+}
