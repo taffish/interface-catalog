@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bioconductor-rnaseq",
+  "app": "bioconductor-rnaseq",
+  "version_id": "3.23-r1",
+  "command": "taf-bioconductor-rnaseq",
+  "source": {
+    "commit": "cb26b858867006d8646b15b5452e45ad75763b59"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "8eb8eb45d9e189706d4978f9695f05dfc807f6c65b8ddf93c5ec144777ce05c7"
+  },
+  "verification": "Checked the packaged commands and launcher on linux/arm64 using offline numeric fixtures and bounded R programs. Compared received arguments, streams, tables, saved objects, diagnostics and failure recovery.",
+  "limitations": "Inspect mounted paths, writable directories, optional packages, reader formats and any custom code before use. Other platforms and arbitrary downstream tools were not tested. Image behavior with unavailable dependencies and display services can differ.",
+  "attribution": "Based on the TAFFISH bioconductor-rnaseq release scripts and bundled R, optparse, DESeq2 and tximport help and implementation. Upstream software retains its own licenses."
+}
