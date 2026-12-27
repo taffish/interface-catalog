@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.9.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "6653251be4ad2488ee4c37b81e932907a4e15b4b"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "3f31f6c4f8ae624df49487be81ebc500e0371228420974ff8392852a2d958162"
+ },
+ "verification": "Checked 23 entries and 69 examples against the 2026.9.1-r1 release. On macOS the released launcher answered package queries and printed the compiler preview using TAFFISH 0.13.0. An offline argument recorder captured the container calls. Separate Linux amd64 checks used the release image with external networking disabled. Selected calls also ran through the released launcher and TAFFISH 0.13.2 on Linux. Abstract graphs contained no sequences. Checks covered summary fields, images, colors, point lists, file naming, write failures, virtual desktop interactions and internal noVNC pages. Additional checks verified the empty-window table rejection, recovery with a graph and path references in exported subsets. Both ready viewer sessions returned 143 when stopped with TERM. The strict CWL reader validated the document and all 23 fragments.",
+ "limitations": "Use a private home and check the user identity inside the image. A test with an unmapped numeric UID stopped before readiness with a D-Bus account lookup error. Both sessions became ready with an in-image account and a smaller read-only test mount. The URL can appear before readiness. The default listener accepts unauthenticated access on every container interface. Only isolated loopback pages and X windows were checked, without publishing ports, browser control or tunnels. Desktop startup can write font caches before rejecting a table without a graph. An empty canvas after --draw required the Draw graph control. A nonempty DISPLAY variable was enough for lower-case --helpall and load information requests. Interactive use needs a working display. A .csv layout name failed. SVG writing could fail with exit status zero. Graph export can append .gfa and can change length tags for missing sequences. An export with status 0 can retain paths through missing segments. Test exports also omitted a path overlap field and a walk record. Compare path members with saved segment names before reuse. Keep the original and check the destination, both streams and the actual file. Search settings and querypaths data operations are for reference only. No search, scientific analysis or derived output prediction was tested.",
+ "attribution": "The TAFFISH packaging is licensed under Apache-2.0. BandageNG v2026.9.1 by the BandageNG project (asl/BandageNG) is distributed under GPL-3.0-or-later. This guide draws on the released scripts, installed help, public interface declarations and observed behavior. The package cites Wick et al. (2015), Bioinformatics, DOI 10.1093/bioinformatics/btv383, for the original Bandage. A separate BandageNG citation is pending in this release metadata. Bundled components retain their respective notices."
+}
