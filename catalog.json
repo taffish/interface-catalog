@@ -2201,6 +2201,31 @@
         "bytes": 379902,
         "sha256": "5d40f8cdb1b3dee5b58706ec55498ebaba9343b05c7535f26d61539688d8df94"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/eggnog-mapper",
+      "app": "eggnog-mapper",
+      "version_id": "3.0.1-r1",
+      "command": "taf-eggnog-mapper",
+      "source": {
+        "commit": "ee499f0e8c78d716606491f5cb187a78727630d8"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/eggnog-mapper/3.0.1-r1/rev-1/interface.cwl",
+        "bytes": 405346,
+        "sha256": "6b3ebb501459b48144045af9d0309c54a10d9a1bd7d340623b81c10827025e79"
+      },
+      "review": {
+        "path": "entries/bio/tools/eggnog-mapper/3.0.1-r1/rev-1/review.json",
+        "bytes": 877,
+        "sha256": "4a1c1722c974c152dd7029a2c6488aad0296c15d8ccdc25250d8aba13b4b9011"
+      },
+      "archive": {
+        "path": "entries/bio/tools/eggnog-mapper/3.0.1-r1/rev-1/interface.zip",
+        "bytes": 61851,
+        "sha256": "478db9303bb14aef51369f48e70d7154171408deb95382cb50aa3af777fc9e5c"
+      }
     }
   ]
 }
