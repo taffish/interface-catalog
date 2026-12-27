@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bcftools",
+ "app": "bcftools",
+ "version_id": "1.23.1-r2",
+ "command": "taf-bcftools",
+ "source": {
+  "commit": "2ce77c0748719e77fe1c2aec0f87815d5b900779"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "21382b655f0953c345d0c117add509db8c054f6fb1fd3732453c386448268419"
+ },
+ "verification": "Checked the TAFFISH 1.23.1-r2 release, host launcher, source parsers and supplied Linux arm64 image. Compared the 353 examples across 96 entries with host responses or isolated native runs, including status, streams, file changes and early exits. Captured launcher arguments offline and inspected compilation separately. Checked request log creation at startup without sending requests, option order, text-table thresholds, file naming and overlap warnings. Empty headers, fictitious labels and placeholder paths test software behavior only. For stats, compared existing reports with and without bare -v. Checked combined numeric and bare options against the parser and offline argument previews only.",
+ "limitations": "The live launcher-to-engine path was not exercised. Protect existing files, including paths derived from numeric verbosity. A literal -? may expand to a local filename. GUI display, client requests, remote access and data-dependent results remain unverified. See individual entries for prerequisite diagnostics and header-only checks. The image lacks both supported PDF compilers and the pager needed by roh-viz. Partial plots and usage text can remain after failure. The presence of a header or output path does not establish usable content. A failed header-only gff2gff.py import can leave a database. Empty tables or tables with no usable GT rows can prevent plot-roh.py from saving an image. With ref-cache, -l overrides -L in either order. Request contents and log rotation were not tested.",
+ "attribution": "Based on the TAFFISH bcftools 1.23.1-r2 package and BCFtools 1.23.1 and HTSlib 1.23.1 from Genome Research Ltd and contributors. The supplied BCFtools binary reports GPLv3+ with GSL enabled. The utilities, libraries and packaging retain their respective notices and licenses."
+}
