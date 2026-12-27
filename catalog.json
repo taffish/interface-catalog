@@ -2026,6 +2026,31 @@
         "bytes": 48485,
         "sha256": "5da269fdf32e424c924f557d034fd34e762c210d823075252b89d4c1099d855c"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/gffcompare",
+      "app": "gffcompare",
+      "version_id": "0.12.10-r1",
+      "command": "taf-gffcompare",
+      "source": {
+        "commit": "564ff15a78085fded73486516b4f920952caf443"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/gffcompare/0.12.10-r1/rev-1/interface.cwl",
+        "bytes": 108418,
+        "sha256": "d45b17cf76d164fd4d4c1b9031cead7af046976acf146978ef7310a77d4c25a2"
+      },
+      "review": {
+        "path": "entries/bio/tools/gffcompare/0.12.10-r1/rev-1/review.json",
+        "bytes": 869,
+        "sha256": "9e3688d417bfa747220d5d888cb208e72cc90dc7a12c4bf6984376a0e8018196"
+      },
+      "archive": {
+        "path": "entries/bio/tools/gffcompare/0.12.10-r1/rev-1/interface.zip",
+        "bytes": 22372,
+        "sha256": "7616edcd37e3f998ac96f587e721178706778d912f458b9aac924c69f3f06e5c"
+      }
     }
   ]
 }
