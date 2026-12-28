@@ -1,0 +1,16 @@
+{
+ "repository": "https://github.com/taffish/bandage-ng",
+ "app": "bandage-ng",
+ "version_id": "2026.11.1-r1",
+ "command": "taf-bandage-ng",
+ "source": {
+  "commit": "9e4c65b33cef10e32ee38930002bb6ab4e0d2ae8"
+ },
+ "description_revision": 1,
+ "interface": {
+  "sha256": "322e12aa99309f2363e220e0febd2e64410bff042199ae5d27f1f5387a34e75d"
+ },
+ "verification": "Checked 19 entries and 71 examples against the released launcher and the Linux amd64 image. TAFFISH 0.13.0 on macOS handled host requests and offline argument capture. TAFFISH 0.13.2 on Linux ran 25 launcher checks, including three information requests for bundled third-party tools. Isolated tests used abstract graphs without sequences. They covered labeled and tabular summaries, image sizes and colors, coordinates, graph references, name handling and write errors. Desktop checks included live X interactions. The two private viewer sessions returned internal HTTP 200 and stopped with status 143 after a deliberate termination signal. The strict CWL reader checked the document and each entry. Command binding was compared with observed arguments, including both values of three paired switches.",
+ "limitations": "Opposite settings are encoded as distinct enum values. They cannot be treated as synonymous option names. The direct load launcher requires nonempty DISPLAY even for information requests. Opening a window needs a working display. Check the canvas manually after requesting a drawing. The viewer is unauthenticated by default and usually listens on every container interface. Its URL can appear before readiness. The checks used isolated loopback HTTP and direct X interactions. Browser control, authentication, host mappings, external access and arbitrary forwarded commands were not verified. Protect retained logs. The optional Logan download in the window sends an HTTPS request and can write to the chosen directory. Neither the transfer nor the write was tested. Offline viewing does not trigger the download. The fixed-size raster examples require both dimensions. BandageNG can also infer one dimension when given the other. This build rejects the .csv layout example printed by the direct launcher. SVG writes can fail with exit status zero. Graph export may append .gfa, change length tags, omit path overlap fields and leave references to omitted nodes. Verify both streams and the actual files. Search fields, querypaths data actions and internal processing or failure tests are indexed only. No search or scientific workflow was run.",
+ "attribution": "TAFFISH packages bandage-ng under Apache-2.0. BandageNG v2026.11.1 by the BandageNG project (asl/BandageNG) is distributed under GPL-3.0-or-later. This guide is based on the release documentation, command help, public interface declarations, launcher scripts and observed behavior. The package metadata lists the BandageNG citation as pending and cites Wick et al., Bioinformatics (2015), DOI 10.1093/bioinformatics/btv383, for the original Bandage. Bundled components retain their respective notices."
+}
