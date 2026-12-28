@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.18.0-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "035d60457baed3a94fbd7461b03a6d2aa8ce3c49"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "4dcd3588bce506b198fe92d4044c5711df4b2c51d7cf7c137027532a571cd0b8"
+  },
+  "verification": "Checked the release launcher, bundled guide, command help, parser, documentation, locked grouping dependency and implementation. Replayed isolated Linux arm64 calls on artificial inputs. Compared decoded plain and compressed groups, sample manifests, matrix dimensions, streams, status codes and file changes. Compared isolated file collisions with intact controls for infer and both ATAC sort formats.",
+  "limitations": "The separate sample names file did not apply its names. The default, separate and both layouts wrote only a joint table. Positive bootstrap requests returned summaries only. Fast-path cells can lack class or bootstrap entries. Set --small-thresh 0 and verify coverage. With cell barcodes shared across samples, grouping and full counting preserved both samples for both tested storage widths. Filtering by a shared barcode could abort after partial writes. Omit that subset or process verified samples independently. Validate membership before inference. Without a host switch the launcher starts the program and may change local state. Conversion can erase a colliding input. Even with exit status 0, infer can empty quants_mat_cols.txt, rewrite quants_mat_rows.txt and overwrite the original matrix if the targets coincide with inputs. Check mapped paths, including aliases. If separation is uncertain or a conflict remains, do not offer the command for copying, run it or predict success. Retry with intact inputs and a new, separate directory. ATAC sorting can delete existing files with active names such as bucket_0.tmp and 0.bed or 0.bed.gz even on success. Use a dedicated writable copy of intact permit state with no unrelated files. Use isolated fresh destinations, inspect outputs manually and retry with verified inputs. History and image pulls were disabled during the tests. No scientific validation or automatic output collection is claimed.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
