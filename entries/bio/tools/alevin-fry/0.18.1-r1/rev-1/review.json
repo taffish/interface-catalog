@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.18.1-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "a2b4d85aee2ae812f1959bd19084f5eeb2de1a4c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "25e31daa3b7c759ac3c2ec62cf8bf510652bffbfe485c130de8035626edc08e5"
+  },
+  "verification": "Compared release metadata, launcher dispatch and native help against the parser, packaging sources and implementation. Checked all examples on Linux arm64 with artificial records. Verified the final words, raw streams, decoded records, compression, sample manifests, matrix dimensions, label coverage, statistics and file changes. Host script previews were inspected separately. Compared direct and encoded preview targets. Rechecked leading-hyphen paths across all eight processing commands.",
+  "limitations": "Start any nonempty preview list with alevin-fry. Check path words after mapping. Use ./-name or a verified absolute path if a relative name starts with a hyphen. Separate sample names were ignored. Default, separate and dual layouts returned only a joint matrix. Bootstrap requests yielded summaries only. Fast-path rows could lack class counts or statistics. Use --small-thresh 0 and check coverage. Missing or shared labels can cause a stalled, incomplete or aborted run. Preserve the sample manifest and companion files. Processing rejects --use-eds. Use private writable copies and fresh targets. Inference can destroy input labels, conversion can erase its source and sorting can remove numbered files. Inspect results manually. History and image pulls were disabled for tests. No scientific validation, automatic collection or cross-platform assurance is claimed.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
