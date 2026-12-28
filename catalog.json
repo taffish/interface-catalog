@@ -2626,6 +2626,31 @@
         "bytes": 65744,
         "sha256": "5d10cc6e0724d0fc4e437e3d6433ec3850d3f1d308aeac46fd7ed01cfb48acb6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/boltz",
+      "app": "boltz",
+      "version_id": "2.2.1-r1",
+      "command": "taf-boltz",
+      "source": {
+        "commit": "3d6f10fb6d92812b178c25a84b78ca05a40a1c3b"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/boltz/2.2.1-r1/rev-1/interface.cwl",
+        "bytes": 353765,
+        "sha256": "ef5ed6d661ffc33d876e7e5c7bd071bbfdc9c357d51e0f3c4131aefa8cc5f6f0"
+      },
+      "review": {
+        "path": "entries/bio/tools/boltz/2.2.1-r1/rev-1/review.json",
+        "bytes": 1994,
+        "sha256": "14b64db72f8546d99f7172ee8cc3dd941d3024e50d8213b7139408ef7bd8d19f"
+      },
+      "archive": {
+        "path": "entries/bio/tools/boltz/2.2.1-r1/rev-1/interface.zip",
+        "bytes": 54047,
+        "sha256": "7d56eadb83846a5017d33a93ac5a48aa44cec3e055138031ca10511b16486565"
+      }
     }
   ]
 }

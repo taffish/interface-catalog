@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/boltz",
+  "app": "boltz",
+  "version_id": "2.2.1-r1",
+  "command": "taf-boltz",
+  "source": {
+    "commit": "3d6f10fb6d92812b178c25a84b78ca05a40a1c3b"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "ef5ed6d661ffc33d876e7e5c7bd071bbfdc9c357d51e0f3c4131aefa8cc5f6f0"
+  },
+  "verification": "The 2.2.1-r1 launcher and packaged programs were checked against their help, parsers and file writers on Linux ARM64 and AMD64. Two basic file and directory cases ran on ARM64. Other file-producing prediction cases ran on AMD64. Output file checks used the AMD64 build of the same release. Isolated software tests used inert package fixtures, local marker programs and checksum-verified resources. Checks included argument boundaries, exit status, output files and negative controls. Additional offline ARM64 checks compared literal option-like names with explicit paths, help requests and worker arguments. A deliberately invalid directory stopped each file-boundary test before input processing.",
+  "limitations": "The checks address software behavior only. No scientific accuracy, GPU behavior, remote lookup, distributed cluster or user program was validated. The service example uses a reserved invalid host and local input. The standalone worker required a resolvable local host name. Check mounts, permissions, device support and received files for each run. Inspect the final container words. Dash-leading paths can change which command runs. A help word used as a value can bypass package checks while allowing writes. Use absolute cache paths and verify mapped files before relying on results.",
+  "attribution": "TAFFISH packaging for Boltz 2.2.1-r1 is distributed under Apache-2.0. The Boltz authors provide the upstream source under the MIT license. Python, PyTorch and other components retain their respective licenses. Refer to the package README and installed notices for credits, resource licenses and citation details."
+}
