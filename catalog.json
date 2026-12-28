@@ -2501,6 +2501,31 @@
         "bytes": 39833,
         "sha256": "96c792e8bb52babf148c08a155cd24418844b624107d4ce43d1d5d6cd30c40ee"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bam-qc-flow",
+      "app": "bam-qc-flow",
+      "version_id": "0.1.0-r1",
+      "command": "taf-bam-qc-flow",
+      "source": {
+        "commit": "f6020a8027a26279fde6689af537e7f0a3968d63"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/flows/bam-qc-flow/0.1.0-r1/rev-1/interface.cwl",
+        "bytes": 35939,
+        "sha256": "4a690df8a0ccd8c6b6cd7a1cdbf39c8bfdab6568c5dade33b42af52b8eea2004"
+      },
+      "review": {
+        "path": "entries/bio/flows/bam-qc-flow/0.1.0-r1/rev-1/review.json",
+        "bytes": 1979,
+        "sha256": "0646dad12a05bc1104c7513d4acfb84d2f7fe28d4cd514fc020f3bec75a0e74d"
+      },
+      "archive": {
+        "path": "entries/bio/flows/bam-qc-flow/0.1.0-r1/rev-1/interface.zip",
+        "bytes": 10643,
+        "sha256": "183e8e8db6138a7d29a1edb2b7a54e6cad81a925207050f04b9bd2459abb4e7f"
+      }
     }
   ]
 }

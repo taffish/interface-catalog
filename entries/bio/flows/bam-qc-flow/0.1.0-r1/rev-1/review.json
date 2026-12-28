@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bam-qc-flow",
+  "app": "bam-qc-flow",
+  "version_id": "0.1.0-r1",
+  "command": "taf-bam-qc-flow",
+  "source": {
+    "commit": "f6020a8027a26279fde6689af537e7f0a3968d63"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "4a690df8a0ccd8c6b6cd7a1cdbf39c8bfdab6568c5dade33b42af52b8eea2004"
+  },
+  "verification": "Checked the release launcher, TAF, help and three pinned dependency wrappers. Tested host actions on macOS arm64 and Linux amd64. Ran both input routes and interval coverage on synthetic files using Linux amd64 Docker with networking disabled. Checked child arguments, histories, partial writes, link targets, per-sample counts, interval values, manifest contents and MultiQC output. Reviewed the English help and examples with the offline help-v1 and CWL checks.",
+  "limitations": "Use trusted simple names and a new destination visible to all three tools. Shell expansion changed a destination and child calls mishandled spaces and apostrophes in output paths. Automatic invocation, prediction and collection are withheld for the flow. Compilation alone does not validate a run. An explicit mismatched index gave conflicting statistics before a later failure. A failed run can leave partial files and history. An empty BED produced no interval rows. In a successful table run, MultiQC combined metrics from _Row and .Row under Row. The combined values cannot be attributed to either sample. Use distinct alphanumeric IDs, rerun in a new output directory and compare the report with each sample’s files. MultiQC also warned about a plot setting. Check the original counts, row labels and interval files. Synthetic checks do not establish scientific validity.",
+  "attribution": "Original English help based on the TAFFISH bam-qc-flow 0.1.0-r1 release, its Apache-2.0 source, packaged documentation and launcher behavior. Samtools, mosdepth and MultiQC retain their respective authorship and licenses."
+}
