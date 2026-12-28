@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.17.1-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "94341a1edb584f2b3dcbd1ee34b583c6f3e8eea0"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "26f2f141e7934887e04eb77130e9788537b04fc58a61f169e19a2f88290fc2c0"
+  },
+  "verification": "Compared the packaged launcher, public help, manual, source, locked grouping dependency and release notes. Checked command arguments, streams, error paths and recovery on Linux arm64 with artificial inputs. Decoded plain and compressed groups and compared per-sample records and matrix rows. Checked host switch removal and restoration with information requests.",
+  "limitations": "Every tested multi-sample layout wrote only a joint matrix. The two-round request used fast collation. The separate names file did not override sample list names. In one bucket, a corrected cell barcode shared across samples and stored as U64 can silently merge samples even in a full run. Both row labels and featureDump.txt can agree on the wrong sample. Compressed input with missing chunks yielded no data rows despite exit status 0. Verify decoded chunks, unique sample and barcode pairs, retained totals, matrix dimensions and row identities against the original inputs and permits. Reject doubtful output and repeat from verified inputs for each sample separately in fresh directories. Independently verify each subset barcode, tiny-cell indices, class coverage and worker logs. With no host switch the launcher can execute a command. Effects of arbitrary forwarded words require separate review. History and pulls were disabled in the replay. No scientific validation or automatic output collection is claimed.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
