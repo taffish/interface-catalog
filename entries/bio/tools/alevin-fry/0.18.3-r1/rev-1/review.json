@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.18.3-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "33daf29da5d863428eeca60ac1bf616e720f60a4"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "480c6ffea1e36ff0621c83f1ae1baee8d5035ca149132fd1fdd458f12cf667b6"
+  },
+  "verification": "Checked the release tree, versioned launcher, upstream parser, packaged help and helper. Exercised the command examples in an isolated Linux arm64 image with fictitious software fixtures. Compared received words, streams, exits and file changes. Read grouped files, indexes, manifests, matrices, labels, summaries, permit state and fragment records. Checked access, import conflicts and explicit allowlist selection. Inspected preview text separately.",
+  "limitations": "Only the joint sample matrix appeared. The separate sample-name table did not set names. Put names in the sample list. Fast-path cells lacked usable class and bootstrap coverage. Set --small-thresh 0 and verify rows. Bootstrap output contains summaries only. The packaged build rejects zstd and EDS. Do not mix .rad.sz and indexed .rad data. Readers can produce different matrices with successful exits. A failed run can leave partial data or stale metadata. Use fresh destinations and dedicated writable copies for in-place operations. Verify the files manually. These checks cover software behavior on synthetic input.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3. External resources have their own terms."
+}
