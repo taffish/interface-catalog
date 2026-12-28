@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.17.0-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "e9cc664a15edd870e0ea20dd3ad838d79e796964"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "41f7b7d7b5a840c2b509c3660ada1862f2e6241e563305fc590dc2cc7202933d"
+  },
+  "verification": "Compared the packaged launcher, source, manual and public help for this release. Checked argument boundaries, streams and output files using isolated Linux arm64 calls with artificial inputs. These checks address command behavior only.",
+  "limitations": "The tested multi-sample path wrote a joint matrix even for separate and both. Two-round collation used the fast path. Verify row labels, class coverage and worker logs even on success. Use fresh writable copies and inspect outputs manually. No automatic file collection or scientific validation is claimed.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
