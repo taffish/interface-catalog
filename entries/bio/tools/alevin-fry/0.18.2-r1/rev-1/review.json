@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.18.2-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "f72ed4994712cbff5a9459c099712ab9c8481411"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "e1eea69c63bd2de557270e90188d81a2ef94fe4548f9ec6d4d40085d6706e407"
+  },
+  "verification": "Compared release metadata, launcher dispatch and native help with the parser, packaging sources and implementation. Checked all examples on Linux arm64 with fictitious inputs. Verified received words, streams, decoded records, compression, manifests, numerical results and file changes. Checked local allowlist import, permissions, integrity and explicit selection. Inspected host previews separately. Checked tag readback, fragment lengths and duplicate counts, helper diagnostics and sample labels.",
+  "limitations": "Separate sample names were ignored. Default, separate and dual layouts lacked individual matrices. Bootstrap output was limited to summaries. Fast-path rows lacked usable class counts and statistics. Use --small-thresh 0 and check coverage. Missing or shared labels can cause a stalled, incomplete or aborted run. Preserve the manifest and companion files. Processing rejects --use-eds. Use isolated copies and new targets. Conversion can erase its source. Even at status 0, N or varying tag widths can alter values. Multiple Ns can cause duplicate or missing groups. Sorting excludes fragments of 2000 bp or longer, merges duplicates and can remove numbered files. Failed writes can leave stale metadata. Verify every product manually. Use plain words for previews. History and pulls were disabled during tests. No scientific validation, automatic collection or assurance for other platforms is claimed.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
