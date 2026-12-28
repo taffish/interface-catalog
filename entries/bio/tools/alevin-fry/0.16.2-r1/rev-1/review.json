@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/alevin-fry",
+  "app": "alevin-fry",
+  "version_id": "0.16.2-r1",
+  "command": "taf-alevin-fry",
+  "source": {
+    "commit": "3c4e21fabf0691cf948b9971d79e8669384c1386"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "e1c654c189044b8c615f9438f3d7ab0a9112282c5f818419fc22d9d89c5fbed6"
+  },
+  "verification": "Compared the frozen package and upstream sources, native command help, actual launcher arguments, streams and output files on Linux amd64. Tested with artificial files and bounded failure controls. These observations concern software behavior only.",
+  "limitations": "The layout selector did not deliver separate sample directories. Deduplication exceeded time limits after opening map.bed. In quant, a missing subset label can leave fewer labels than matrix rows despite exit 0 and a matching count in quant.json. In infer, an absent label caused a timeout with partial files. Integer inference rejected the real class matrix header. A zero estimate with multi-barcode records can cause division by zero. Multiple hits for a retained barcode can disrupt ATAC collation with or without compression. Both failures left partial files. Check mounts, companion files, contents, record counts and writable destinations manually. No automatic CWL collection is declared for path-dependent files.",
+  "attribution": "TAFFISH packaging by the TAFFISH project under Apache-2.0. Upstream alevin-fry by COMBINE-lab and contributors under BSD-3-Clause. Cite He et al., Nature Methods (2022), DOI 10.1038/s41592-022-01408-3."
+}
