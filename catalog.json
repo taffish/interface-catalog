@@ -2476,6 +2476,31 @@
         "bytes": 43892,
         "sha256": "a683bd13a81da07feaadec702a2ef3598f1fa492a38fc134ebd0e84fd009543c"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/ataqv",
+      "app": "ataqv",
+      "version_id": "1.3.1-r1",
+      "command": "taf-ataqv",
+      "source": {
+        "commit": "19b31a6ab3a91fd944b2eefc0ff8a387bef2411d"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/ataqv/1.3.1-r1/rev-1/interface.cwl",
+        "bytes": 204013,
+        "sha256": "24c123d8c4823c9882972566247579b3dfd86757248b3d12353c6c832a46946c"
+      },
+      "review": {
+        "path": "entries/bio/tools/ataqv/1.3.1-r1/rev-1/review.json",
+        "bytes": 1727,
+        "sha256": "df1208764cef750da41e76982d18239e40c0e31dfea7ccb210d4cc81dba26234"
+      },
+      "archive": {
+        "path": "entries/bio/tools/ataqv/1.3.1-r1/rev-1/interface.zip",
+        "bytes": 39833,
+        "sha256": "96c792e8bb52babf148c08a155cd24418844b624107d4ce43d1d5d6cd30c40ee"
+      }
     }
   ]
 }

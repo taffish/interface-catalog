@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/ataqv",
+  "app": "ataqv",
+  "version_id": "1.3.1-r1",
+  "command": "taf-ataqv",
+  "source": {
+    "commit": "19b31a6ab3a91fd944b2eefc0ff8a387bef2411d"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "24c123d8c4823c9882972566247579b3dfd86757248b3d12353c6c832a46946c"
+  },
+  "verification": "Checked all seven entry forms on Linux amd64 with Docker, the release launcher and TAFFISH 0.13.2. Compared decoded calls, artificial record totals, group keys, indexes and intervals, JSON output, report assets, private HTTP responses and offline Chrome exports. Native help and version return 1 after printing. The checks address program behavior and packaging.",
+  "limitations": "Use a local BAM with a verified index for indexed coverage. A bare dash can select stdin. Repeat the exclusion option manually for multiple files. Recount totals and medians independently. Touching endpoints can hide later peak hits, multiple hits can give percentages over 100 and mismatched indexes can yield null scores. Report generation can carry these problems forward. Problem logs can be empty or truncated. Calculated peak references and two-column text references fail in this build. Forced replacement deletes the earlier tree before input checks. Verify decoded arguments and derived paths, collect files manually and isolate unauthenticated services. Other platforms, large workloads and scientific validity are unverified.",
+  "attribution": "Original English description based on TAFFISH ataqv 1.3.1-r1 release files, ParkerLab/ataqv 1.3.1 program source and help, and tests of this release. Same-package descriptions for other versions were consulted for continuity only."
+}
