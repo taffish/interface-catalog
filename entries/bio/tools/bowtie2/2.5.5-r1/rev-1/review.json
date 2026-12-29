@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bowtie2",
+  "app": "bowtie2",
+  "version_id": "2.5.5-r1",
+  "command": "taf-bowtie2",
+  "source": {
+    "commit": "aed37dd5e60ff98695167d6c53baf972cbb5c92d"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "3a653b633ead384c85fcca0076b8a495c8dd48b6294f0322655ba7814716a82e"
+  },
+  "verification": "Checked the packaged launcher, image and option parsers for Bowtie 2.5.5-r1. Exercised 174 requests on Linux arm64 with artificial fixtures, inspecting streams, statuses and output files. Checked all 21 CWL entries and example bindings offline. These checks cover command behavior only. Rechecked empty and trailing arguments, file replacement and worker coordination with 24 additional launcher calls. Four more private checks confirmed directory creation and recovery, direct file replacement and script input-list handling. Twelve further isolated calls compared adjacent and separated words, capture, positional input, excess arguments and recovery.",
+  "limitations": "Nineteen requests did not deliver their expected results. Six seed summaries and ten debug builds terminated abnormally and were not repeated. Two BAM output requests lacked samtools. The build script selected a missing sanitized binary for --sa. Avoid these operations. Six examples require manual review of secondary script parsing and six require external standard input. Use separate fresh paths and verify each file, including compressed output. Missing compressors and failed renames can leave incomplete results even on exit zero. The form cannot guarantee collection, shell safety or available memory. Check OMP_NUM_THREADS before startup. A higher ceiling needs a private PID directory. Verify nonempty filenames and distinguish direct output from script capture. An empty directory argument can shift script arguments and redirect worker writes and cleanup. Verify a nonempty private path. After -U the direct program can overwrite a trailing filename that the script would consume as another input. After --tab5, --tab6 or --interleaved, an empty or captured -S can turn a lone trailing word into an output filename even in the source field. Capture can truncate its own target while the diverted file contains mixed text. Remove stray arguments and check both targets.",
+  "attribution": "Based on the TAFFISH bowtie2 2.5.5-r1 wrapper (Apache-2.0) and the Bowtie 2 v2.5.5 help, scripts and source (GPL-3.0-or-later). Bowtie 2 is described by Langmead and Salzberg (2012), doi:10.1038/nmeth.1923."
+}
