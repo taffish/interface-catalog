@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bwa-mem2",
+  "app": "bwa-mem2",
+  "version_id": "2.3-r1",
+  "command": "taf-bwa-mem2",
+  "source": {
+    "commit": "0c9d5956a08802963e78b8f5953482a83c91ebab"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "b0b77f79f56c31496345d81be679564f36951bcf17a1482d2f87b7e2056fa69f"
+  },
+  "verification": "Checked the 2.3-r1 launcher, image and v2.3 command parsers. Compared all 77 examples with host responses, compiled previews or program results using synthetic format fixtures. Linux amd64 containers ran under emulation on an Arm host through AVX2. For the direct AVX-512BW entries, the launcher arguments were captured and replayed separately under Bochs with the original executable and runtime libraries verified by SHA-256. For this revision, all 77 examples matched the recorded launcher arguments on offline replay. The six mem entries were also checked against the v2.3 source and tested offline for numeric limits, diagnostics, output risks and recovery after corrections.",
+  "limitations": "Only Linux x86-64 binaries are packaged. Confirm all required CPU features in the execution environment. Physical AVX-512 hardware, performance, scientific accuracy and external inputs were outside the checks. Supply your own compatible index or reference. Check file identities, storage and permissions before writing. The native usage requests return 1, and the v2.3 program reports 2.2.1. The form checks -c and -y before preview. The program itself may open a file before reporting an error. The effect of zero for -y was checked in source. Out-of-range and extreme counts were tested only in the offline form.",
+  "attribution": "Original interface text based on the TAFFISH bwa-mem2 wrapper v2.3-r1 (Apache-2.0), its bundled guide, and the BWA-MEM2 v2.3 source and release asset. BWA-MEM2 is distributed under the MIT License, copyright 2019 Intel Corporation and Heng Li. See the respective repositories for full notices."
+}
