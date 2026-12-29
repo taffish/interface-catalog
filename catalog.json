@@ -2801,6 +2801,31 @@
         "bytes": 40508,
         "sha256": "81a0900fcdf579a15fcc490babd3646e92481cc5529020dd5437a448a2935a25"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/sourmash",
+      "app": "sourmash",
+      "version_id": "4.10.0-r1",
+      "command": "taf-sourmash",
+      "source": {
+        "commit": "4293b5b27beb1433743a4fdc3e4cefb0dabb5d09"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/sourmash/4.10.0-r1/rev-1/interface.cwl",
+        "bytes": 1592593,
+        "sha256": "98199bd4f35a5e82646c3238644c37db1b9511593e795aa10635613a9b956f9d"
+      },
+      "review": {
+        "path": "entries/bio/tools/sourmash/4.10.0-r1/rev-1/review.json",
+        "bytes": 859,
+        "sha256": "c9366190eb9000f2feca47f6ceea985d655b639cba4419168aa6e6891cb7bd61"
+      },
+      "archive": {
+        "path": "entries/bio/tools/sourmash/4.10.0-r1/rev-1/interface.zip",
+        "bytes": 186798,
+        "sha256": "6c5d373d1d7e72f57418a975f0a4b69fc767141ca91acdd637eaaee9ecbdbb62"
+      }
     }
   ]
 }
