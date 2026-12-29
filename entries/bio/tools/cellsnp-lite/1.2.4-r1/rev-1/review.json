@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cellsnp-lite",
+  "app": "cellsnp-lite",
+  "version_id": "1.2.4-r1",
+  "command": "taf-cellsnp-lite",
+  "source": {
+    "commit": "8d0b738a3c228226d317a7229b9c272f7b32bf67"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a36cc1ba4ee4c04ea580a97bf5ac0a36fb05394953b7bebe8e782128f603cb70"
+  },
+  "verification": "Checked the 1.2.4-r1 launcher, upstream 1.2.4 parser and bundled HTSlib 1.24. All 30 examples ran on the release launcher using synthetic files where needed. Container calls used the verified Linux arm64 image digest with isolated mounts and resource limits. Checked the received arguments, streams, counts, matrix dimensions, VCF encoding and failure residue. The compiler preview was inspected as text.",
+  "limitations": "Use a fresh output directory. One run involving a reserved target value ended abnormally and left incomplete files. The failure has not been reproduced and its cause is unknown. Omit both VCF options to scan contigs or provide a valid VCF path. Check for partial output and leftover shards. Errors can leave incomplete files, and reruns may replace existing files or leave stale ones. Collect results manually and verify paths, indexes, names and contigs. The program writes scalar AD values and a fixed contig header. Readers may warn about AD or undeclared contigs. Extended PL fields require compatible readers. The checks cover software behavior on synthetic inputs only.",
+  "attribution": "Original interface text based on the TAFFISH cellsnp-lite 1.2.4-r1 package and single-cell-genetics/cellsnp-lite v1.2.4, both under Apache-2.0. HTSlib 1.24 uses the MIT/Expat license outside its CRAM directory and the three-clause BSD license for CRAM. See the respective distributions for their notices."
+}
