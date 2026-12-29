@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cdhit",
+  "app": "cdhit",
+  "version_id": "4.8.1-r1",
+  "command": "taf-cdhit",
+  "source": {
+    "commit": "17ee4305a6472a35fcee9eefa00943acbea025af"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "7dc8cad01d35176bc903fd7939408085230f2d932a177f97ab1c16800f80bd10"
+  },
+  "verification": "Checked the cdhit 4.8.1-r1 release launcher, installed command list and version-matched option parsers. Exercised each documented example locally with synthetic format fixtures or help requests on the released linux/arm64 image. Checked host dispatch, argument order, standard streams, return codes and file destinations. The test harness pinned the image digest and restricted network, mounts and compute resources. This is a software interface check. Rechecked the two installed legacy parsers and the three cd-hit-lap output routes against the original observations. The revision used offline checks of rule failures and recovery.",
+  "limitations": "FET.pl and plot_2d.pl stop with status 2 because the image lacks Text::NSP::Measures::2D::Fisher::right and Image::Magick, respectively. Their intended products are withheld. The unsupported parallel scripts were checked only in fresh local mode. Remote workers, queue submission and restart files are unverified. Confirm simple path names, dependencies and existing outputs before use, and collect derived files manually. A success status alone does not guarantee complete data. In the legacy scripts, a forwarded empty word or the exact word 0 ends the scan. File names forwarded to children require manual checks. A later step may wait for data even when the preceding listing is complete. A separate local cd-hit-para.pl check reached its external 200-second limit. The analogous risk in cd-hit-2d-para.pl comes from code inspection.",
+  "attribution": "Based on the TAFFISH cdhit 4.8.1-r1 release, the installed CD-HIT programs, Perl scripts and guide, and the CD-HIT V4.8.1 parser maintained by the upstream project. The Dockerfile identifies the upstream tag without fixing the exact upstream commit used by the original build."
+}

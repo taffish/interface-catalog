@@ -2751,6 +2751,31 @@
         "bytes": 75780,
         "sha256": "c8f5e81054d269772f7f059104b03488fa3c4afde65c41fa74c5ca5251c78ff4"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cdhit",
+      "app": "cdhit",
+      "version_id": "4.8.1-r1",
+      "command": "taf-cdhit",
+      "source": {
+        "commit": "17ee4305a6472a35fcee9eefa00943acbea025af"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cdhit/4.8.1-r1/rev-1/interface.cwl",
+        "bytes": 810891,
+        "sha256": "7dc8cad01d35176bc903fd7939408085230f2d932a177f97ab1c16800f80bd10"
+      },
+      "review": {
+        "path": "entries/bio/tools/cdhit/4.8.1-r1/rev-1/review.json",
+        "bytes": 2145,
+        "sha256": "e41e209d6874da219c2a4bee46e936a69eaac4fbd01eb4a5d39e3c58e308293f"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cdhit/4.8.1-r1/rev-1/interface.zip",
+        "bytes": 110354,
+        "sha256": "2726cb7e369aa863047b9f65e229bc8025d43895745517b8d65ae0d1d6776276"
+      }
     }
   ]
 }
