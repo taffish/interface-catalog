@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bracken",
+  "app": "bracken",
+  "version_id": "3.1-r1",
+  "command": "taf-bracken",
+  "source": {
+    "commit": "8ef035b1ab736a91243f581d0975761b5172cfd2"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "d6c29c639a11a2d4f4582ea5c9147c6bc614a2e1fd4c5c6ce457fb482008aa13"
+  },
+  "verification": "Checked the Bracken 3.1-r1 launcher, bundled scripts, parser declarations and help for 22 entries and 72 scenarios. Rechecked edited conditions, risk notices and predictions offline. Native observations used arm64 help responses, disposable text files and cleanup markers. Hazardous cases were reviewed from existing records only.",
+  "limitations": "Shell expansion can redirect writes or deletions even after successful launcher quoting. The affected script calls require manual path checks. Automatic binding is also limited for two optional enumeration lists and one comma-joined directory list. Verify all effective paths, stdin aliases, thread settings, permissions and file contents independently. No downloads, live data, index construction, classification, service operation or scientific validation were performed.",
+  "attribution": "Original English interface notes for the TAFFISH Bracken wrapper, distributed under Apache-2.0. The release identifies Bracken v3.1 by Lu and colleagues under GPL-3.0-or-later and bundled Kraken 2 v2.17.1 under MIT. The Bracken shell scripts report 3.0.1."
+}

@@ -2676,6 +2676,31 @@
         "bytes": 257334,
         "sha256": "b1c2b6f436605798111171197f13d7a210fe0cc97ebe4763c78d9644ad3eac91"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bracken",
+      "app": "bracken",
+      "version_id": "3.1-r1",
+      "command": "taf-bracken",
+      "source": {
+        "commit": "8ef035b1ab736a91243f581d0975761b5172cfd2"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bracken/3.1-r1/rev-1/interface.cwl",
+        "bytes": 423354,
+        "sha256": "d6c29c639a11a2d4f4582ea5c9147c6bc614a2e1fd4c5c6ce457fb482008aa13"
+      },
+      "review": {
+        "path": "entries/bio/tools/bracken/3.1-r1/rev-1/review.json",
+        "bytes": 1461,
+        "sha256": "a9cddad78328551e3da1472dc3b33958d41e863fd75b65fd82b104e95afb4b42"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bracken/3.1-r1/rev-1/interface.zip",
+        "bytes": 54042,
+        "sha256": "52a78825b2aef961e93ca9c95f63fb0de21a309e5bac6d2f3809ef5de9ecfeb5"
+      }
     }
   ]
 }
