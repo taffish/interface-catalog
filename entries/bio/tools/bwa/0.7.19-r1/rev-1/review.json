@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/bwa",
+  "app": "bwa",
+  "version_id": "0.7.19-r1",
+  "command": "taf-bwa",
+  "source": {
+    "commit": "9346cf403c1aa3a6b4070243eaaf765690835479"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "c9014529888fb5e7c7fbce540c3ef4e372936744c2715c63dc139052a12cb1f7"
+  },
+  "verification": "Checked the 0.7.19-r1 launcher on macOS and the released linux/arm64 Docker image. Reviewed the dispatcher, option handling, manual and helper scripts. Checked 65 examples including expected usage exits, previews, file writes, stream handling and isolated shared memory using artificial format fixtures.",
+  "limitations": "The checks cover the packaged command interface on one platform. Verify index compatibility, path visibility, ownership, file collisions and IPC isolation locally. No automatic result collection is promised. Repeated header lines can be supplied in one file. Dash output paths were not run. Undocumented controls and exact histogram semantics have limited guarantees. No scientific validation was performed.",
+  "attribution": "TAFFISH packaging for BWA 0.7.19-r1, Apache-2.0. Based on the installed BWA 0.7.19-r1273 program, manual and scripts by Heng Li and contributors, GPL-3.0 as recorded by the package. See Li and Durbin (2009), doi 10.1093/bioinformatics/btp324."
+}

@@ -2701,6 +2701,31 @@
         "bytes": 54042,
         "sha256": "52a78825b2aef961e93ca9c95f63fb0de21a309e5bac6d2f3809ef5de9ecfeb5"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/bwa",
+      "app": "bwa",
+      "version_id": "0.7.19-r1",
+      "command": "taf-bwa",
+      "source": {
+        "commit": "9346cf403c1aa3a6b4070243eaaf765690835479"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/bwa/0.7.19-r1/rev-1/interface.cwl",
+        "bytes": 335677,
+        "sha256": "c9014529888fb5e7c7fbce540c3ef4e372936744c2715c63dc139052a12cb1f7"
+      },
+      "review": {
+        "path": "entries/bio/tools/bwa/0.7.19-r1/rev-1/review.json",
+        "bytes": 1346,
+        "sha256": "4f06ffe0cb1a3017c39640ff6b65706fc6b7af2f68443ca5df1434a429cc48c4"
+      },
+      "archive": {
+        "path": "entries/bio/tools/bwa/0.7.19-r1/rev-1/interface.zip",
+        "bytes": 43202,
+        "sha256": "c6a2854076ff10ad113572f48d930825d79ec1d24254f1d540860dde919b42d3"
+      }
     }
   ]
 }
