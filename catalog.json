@@ -3251,6 +3251,31 @@
         "bytes": 58076,
         "sha256": "eb5c650b74789068954764160bb389f249575a52d3d3114adf660edb4b516135"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/multiqc",
+      "app": "multiqc",
+      "version_id": "1.35-r2",
+      "command": "taf-multiqc",
+      "source": {
+        "commit": "ded4a842939b6a9074847820aa231bcc33ed8bc0"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/multiqc/1.35-r2/rev-1/interface.cwl",
+        "bytes": 242670,
+        "sha256": "a2259d8f0dae0d28c323cc8809181609ca7a9ade0759a1e9484b18a7ee811fe6"
+      },
+      "review": {
+        "path": "entries/bio/tools/multiqc/1.35-r2/rev-1/review.json",
+        "bytes": 1374,
+        "sha256": "c926163668a3c2321ec51fef7977af65c13fa2dcbd01db464935752a8a5a3586"
+      },
+      "archive": {
+        "path": "entries/bio/tools/multiqc/1.35-r2/rev-1/interface.zip",
+        "bytes": 42200,
+        "sha256": "cf4388207c7f161d800aeb9933451727ab21812a7555aa9b10bdc236b6e12124"
+      }
     }
   ]
 }

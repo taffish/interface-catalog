@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/multiqc",
+  "app": "multiqc",
+  "version_id": "1.35-r2",
+  "command": "taf-multiqc",
+  "source": {
+    "commit": "ded4a842939b6a9074847820aa231bcc33ed8bc0"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a2259d8f0dae0d28c323cc8809181609ca7a9ade0759a1e9484b18a7ee811fe6"
+  },
+  "verification": "Checked MultiQC 1.35-r2 against the packaged launcher, compiler, installed parser and linux/arm64 release image. Captured launcher arguments at the container boundary and exercised the corresponding program calls offline with synthetic software build logs. Checked report contents, chart formats, data exports, host queries, preview text and failed writes.",
+  "limitations": "This image lacks Pandoc and LuaLaTeX. A report PDF request can exit successfully without producing that PDF. Use ordinary HTML or inspect the remaining files. Individual exported chart PDFs were readable. Check output names, prior files, local configuration, mounted paths, history and outbound settings. External providers, arbitrary container commands and scientific results were outside these checks.",
+  "attribution": "TAFFISH MultiQC wrapper under Apache-2.0. MultiQC 1.35 under GPL-3.0-or-later. Cite Ewels et al. (2016), doi:10.1093/bioinformatics/btw354. Interface text based on the packaged help and installed implementation."
+}
