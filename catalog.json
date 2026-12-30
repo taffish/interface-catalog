@@ -3101,6 +3101,31 @@
         "bytes": 84810,
         "sha256": "a7e2b066b3be282676ca1585419c83edad15f82b2cfb0ede0db728292b7b9b3e"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/snippy",
+      "app": "snippy",
+      "version_id": "5.0.0-r1",
+      "command": "taf-snippy",
+      "source": {
+        "commit": "1197caa74a3e05abd44a21916d8030479b6b0a96"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/snippy/5.0.0-r1/rev-1/interface.cwl",
+        "bytes": 304429,
+        "sha256": "4596de0a8cd4a9d4763d9da578748235779941e8e65cf9f7001d474f5b1670db"
+      },
+      "review": {
+        "path": "entries/bio/tools/snippy/5.0.0-r1/rev-1/review.json",
+        "bytes": 849,
+        "sha256": "520c4a2616a3b12210d82fdbddc061ba7f1c4802cb7958a05a97d4f52c22130d"
+      },
+      "archive": {
+        "path": "entries/bio/tools/snippy/5.0.0-r1/rev-1/interface.zip",
+        "bytes": 42524,
+        "sha256": "4dd2d7290c1a7bd09750ba9ddf530c1f47a8a6c5b926b93846fc4c41a05b04c6"
+      }
     }
   ]
 }
