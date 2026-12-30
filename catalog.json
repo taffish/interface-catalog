@@ -2876,6 +2876,31 @@
         "bytes": 53507,
         "sha256": "b1238e9f8a1f1dd2f39a5d937d13603e9fb3f85757ceceef8be2b0911b70d2b1"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/checkm2",
+      "app": "checkm2",
+      "version_id": "1.1.0-r1",
+      "command": "taf-checkm2",
+      "source": {
+        "commit": "abbf8b898821188f3ecf9226e727e1980953106f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/checkm2/1.1.0-r1/rev-1/interface.cwl",
+        "bytes": 157794,
+        "sha256": "d9f1625adfc2f9e00bebc96e3f4849c96d44bc8f81856db09329744a999802fe"
+      },
+      "review": {
+        "path": "entries/bio/tools/checkm2/1.1.0-r1/rev-1/review.json",
+        "bytes": 1673,
+        "sha256": "f8a5171c25b4fb406a36668ca91c5cf9a34ba8b97cdb092c595461e210bdcab9"
+      },
+      "archive": {
+        "path": "entries/bio/tools/checkm2/1.1.0-r1/rev-1/interface.zip",
+        "bytes": 23395,
+        "sha256": "3f9a73c622d92f85c2275625abdd31e3904df11c218e9b848bf5e44b1d6d50dd"
+      }
     }
   ]
 }
