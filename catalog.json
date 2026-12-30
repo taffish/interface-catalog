@@ -3151,6 +3151,31 @@
         "bytes": 34652,
         "sha256": "5f84ecbd7e1ddec490147a422acb85f0e282090ec4a51f19ac16e54204e56444"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cutadapt",
+      "app": "cutadapt",
+      "version_id": "5.2-r1",
+      "command": "taf-cutadapt",
+      "source": {
+        "commit": "6bd13ec36062bf40c1ff2e438dd166ed9ff102b0"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cutadapt/5.2-r1/rev-1/interface.cwl",
+        "bytes": 534163,
+        "sha256": "da58c2365367a6c625cfe4b8f0a6745d92424ca0dbb984367025eefca708b783"
+      },
+      "review": {
+        "path": "entries/bio/tools/cutadapt/5.2-r1/rev-1/review.json",
+        "bytes": 1603,
+        "sha256": "842da4404a283ebfd01a303f6a065c78d69583aa44ce680fad8025d0431d0a70"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cutadapt/5.2-r1/rev-1/interface.zip",
+        "bytes": 60279,
+        "sha256": "766a98f84e50834dc80d40ce69c836a181916800a99fab781d62909d5e7027b0"
+      }
     }
   ]
 }

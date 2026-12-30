@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cutadapt",
+  "app": "cutadapt",
+  "version_id": "5.2-r1",
+  "command": "taf-cutadapt",
+  "source": {
+    "commit": "6bd13ec36062bf40c1ff2e438dd166ed9ff102b0"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "da58c2365367a6c625cfe4b8f0a6745d92424ca0dbb984367025eefca708b783"
+  },
+  "verification": "Checked the TAFFISH 5.2-r1 release, its launcher and compiler previews, and direct help, version and early diagnostics in the published linux/arm64 image. Compared all seven entries and 49 examples with the option inventory and offline CWL job initialization. Static checks cover result conditions and possible writes. Source review covered interleaved side paths, paired action handling and optional nonmatch destinations.",
+  "limitations": "No input data was processed. The example paths are placeholders. File contents, actual writes, stream transfer, complete wrapped execution and other architectures remain unverified. Review repeated options, inner quoting, template expansion, file identities and resource access before use. No automatic result collection is provided. The paired cutter in 5.2 has no crop branch. The action and writer behavior described here was checked in source only.",
+  "attribution": "Cutadapt 5.2 by Marcel Martin and contributors, distributed under the MIT license. Citation DOI 10.14806/ej.17.1.200. TAFFISH packaging 5.2-r1 is licensed under Apache-2.0. This description uses the release launcher, bundled help, installed parser and program sources. The gzip entry covers the documented diagnostic only."
+}
