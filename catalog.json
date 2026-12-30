@@ -2826,6 +2826,31 @@
         "bytes": 186798,
         "sha256": "6c5d373d1d7e72f57418a975f0a4b69fc767141ca91acdd637eaaee9ecbdbb62"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/celltypist",
+      "app": "celltypist",
+      "version_id": "1.7.1-r1",
+      "command": "taf-celltypist",
+      "source": {
+        "commit": "3ed4498e24eb427d039124b7ae994e464c88006a"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/interface.cwl",
+        "bytes": 133599,
+        "sha256": "ef12da948959c4a950ce0449204b17b541a6d9929bf4c6ec12210cc768b6698f"
+      },
+      "review": {
+        "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/review.json",
+        "bytes": 1524,
+        "sha256": "6e4db783af471b69e328d596e6990708f29860d6aecc6f01291d9ad52da20fbe"
+      },
+      "archive": {
+        "path": "entries/bio/tools/celltypist/1.7.1-r1/rev-1/interface.zip",
+        "bytes": 26351,
+        "sha256": "5d24c31c820273dfdb45a51fff85706e1d05d7f9c1949f7f02bbed40ff8b8e67"
+      }
     }
   ]
 }
