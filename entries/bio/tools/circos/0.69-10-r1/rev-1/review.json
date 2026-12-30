@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/circos",
+  "app": "circos",
+  "version_id": "0.69-10-r1",
+  "command": "taf-circos",
+  "source": {
+    "commit": "493d8cd48436f8e134fbd0ee3ed4e995914b3124"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "6cd061b19879bded065b05d9d530bb231703b91517494bba796094ff1f7ad92e"
+  },
+  "verification": "Checked the versioned launcher, the packaged dispatch scripts and the Linux arm64 image for Circos 0.69-10-r1. The 38 examples cover host output, a script preview, command routing, small static drawings, GD charts and diagnostic queries. Container checks used a fixed image digest with isolated mounts and networking disabled. The native help synopsis returns 2 on standard error. The deliberate error examples return 255. Compared direct and quoted host preview targets and argument boundaries. Additional checks of quiet settings and reporting groups used the Linux amd64 image of the same release. The dispatch and parser files matched the arm64 copies.",
+  "limitations": "The full manual is unavailable through all three documented routes. The image reports missing perl-doc and sensible-pager. Use -help for the synopsis. Verify trusted configuration files, inputs, destinations and rendered files. An early failure may leave an incomplete SVG or map, and a failed PNG write can return status 0. Automatic file collection, persistent cache reuse and a full cross-platform comparison remain unverified. Preview named package programs or the default menu automatically. Check option-first previews directly on the host. Verify the requested configuration block on standard output. For group lists beginning with a minus, use one joined native argument.",
+  "attribution": "Circos was developed by Martin Krzywinski and collaborators. See the program documentation and the 2009 Genome Research paper by Krzywinski et al. This guide describes the TAFFISH wrapper at tag v0.69-10-r1 and the bundled upstream tools. The wrapper identifies Apache-2.0. The bundled distribution supplies its own GPL and component notices."
+}
