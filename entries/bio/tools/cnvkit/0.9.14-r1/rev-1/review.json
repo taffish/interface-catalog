@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cnvkit",
+  "app": "cnvkit",
+  "version_id": "0.9.14-r1",
+  "command": "taf-cnvkit",
+  "source": {
+    "commit": "b62c16d39a022ad9dfe8390b075b4b74204e8b6e"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "ecd1bf083229d042415a464452b3aa52e72eb0ca5bbe6d0ca9c79863d22fb3dd"
+  },
+  "verification": "Checked release routing, native help, parser behavior and selected no-data diagnostics for CNVkit 0.9.14-r1 on Linux arm64. Rechecked form conditions against the packaged source, including index writes and downstream argument checks.",
+  "limitations": "No data processing or scientific results were validated. Review companion files, unresolved numeric bounds and content-dependent checks. Collection is manual. Neither display-only example saved a figure with empty inputs. Index, output and history writes can precede an error.",
+  "attribution": "Based on CNVkit 0.9.14 by its contributors (Apache-2.0), the bundled skgenome interfaces and the TAFFISH 0.9.14-r1 packaging sources."
+}

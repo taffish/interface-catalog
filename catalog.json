@@ -2976,6 +2976,31 @@
         "bytes": 27398,
         "sha256": "354a61c411cab2acf18dbcd002e012b376fec0cf7900d3ffb0132f1189c1993b"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cnvkit",
+      "app": "cnvkit",
+      "version_id": "0.9.14-r1",
+      "command": "taf-cnvkit",
+      "source": {
+        "commit": "b62c16d39a022ad9dfe8390b075b4b74204e8b6e"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cnvkit/0.9.14-r1/rev-1/interface.cwl",
+        "bytes": 758349,
+        "sha256": "ecd1bf083229d042415a464452b3aa52e72eb0ca5bbe6d0ca9c79863d22fb3dd"
+      },
+      "review": {
+        "path": "entries/bio/tools/cnvkit/0.9.14-r1/rev-1/review.json",
+        "bytes": 1045,
+        "sha256": "7d4861ffa59c713a58378c36965b71ef22b6398a49e0032268a5882c3e39acaf"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cnvkit/0.9.14-r1/rev-1/interface.zip",
+        "bytes": 73640,
+        "sha256": "e8074c0e1918b9e4889fd47d2da273a0cf42ba27f626917a8c4f5c69be7bc80b"
+      }
     }
   ]
 }
