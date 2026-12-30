@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/phylo-r",
+  "app": "phylo-r",
+  "version_id": "0.1.0-r1",
+  "command": "taf-phylo-r",
+  "source": {
+    "commit": "147e2786b369e11679c2a01d2b8a6a942731a2d7"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9e184ede1a44de8a82597a0c585eac448e500972d25a5b804c427903ce0036cd"
+  },
+  "verification": "Independent reviews covered 9 entries, 109 inputs and 28 example bindings. Representative calls exercised all 23 requested packages. Offline tests included workbook and tree round trips and headless plots on native arm64 and amd64 with Docker and Podman, plus Apptainer on amd64.",
+  "limitations": "R can run a different script and overwrite .RData if a path contains a tab. Use simple names, separate options, a UTF-8 locale and fresh working directories with backups. On Linux rootless Podman a process group signal during startup could leave R writing after the launcher exited. Quit normally and verify processes and outputs. One of nine optional datasets was downloaded in full. Tests do not validate arbitrary scripts or scientific conclusions.",
+  "attribution": "TAFFISH packaging and interface review. R, the packages and the datasets retain their upstream credits, citations and notices."
+}

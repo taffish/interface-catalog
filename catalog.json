@@ -3076,6 +3076,31 @@
         "bytes": 39308,
         "sha256": "74fa994999cd1621c6b3807ed58d2ba5057dd7785e80953d4272bbdd397bafdb"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/phylo-r",
+      "app": "phylo-r",
+      "version_id": "0.1.0-r1",
+      "command": "taf-phylo-r",
+      "source": {
+        "commit": "147e2786b369e11679c2a01d2b8a6a942731a2d7"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/phylo-r/0.1.0-r1/rev-1/interface.cwl",
+        "bytes": 1040832,
+        "sha256": "9e184ede1a44de8a82597a0c585eac448e500972d25a5b804c427903ce0036cd"
+      },
+      "review": {
+        "path": "entries/bio/tools/phylo-r/0.1.0-r1/rev-1/review.json",
+        "bytes": 1261,
+        "sha256": "9f6bdf7e47b32f07e83a95190b32bdd5cd5642f4d1226dab34f28def890f8939"
+      },
+      "archive": {
+        "path": "entries/bio/tools/phylo-r/0.1.0-r1/rev-1/interface.zip",
+        "bytes": 84810,
+        "sha256": "a7e2b066b3be282676ca1585419c83edad15f82b2cfb0ede0db728292b7b9b3e"
+      }
     }
   ]
 }
