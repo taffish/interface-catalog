@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/clinker",
+  "app": "clinker",
+  "version_id": "0.0.32-r1",
+  "command": "taf-clinker",
+  "source": {
+    "commit": "6d8ebdc652c45072dd02023457a7bfca3624cd2c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "a7b6bd959f766d927d77361b35c2f5f6186d6e6dead7456df58d4b644f60791e"
+  },
+  "verification": "Checked the release launcher, its command dispatch, installed help, parser and output handling on Linux arm64. Compared the wrapper and native version queries, the compiler preview and all 31 example argument lists. Observed blank sessions, HTML pages, a container-local viewer, error cases and isolated Python marker programs. Checked option-like filenames, explicit relative paths and Python import tracing against version queries. Compared the same received words across alternate field assignments for page, session and version requests.",
+  "limitations": "Use ./ or an absolute path for option-like filenames. The program terminator protects positional paths only. Check other dash-leading text manually. The multiple-output example was checked with an existing empty session and an empty input directory. Fresh destinations with populated inputs were not tested. Empty directories and an empty table stream test input handling only. Populated reports, matrices and session updates were not exercised. Status zero can accompany a missing-input diagnostic. Forwarded calls can record arguments in the host history. Check output paths and existing files before use. Pages, matrices and sessions may overwrite files without the summary force switch. The local viewer was checked inside the container without a browser. Interpreter testing used fixed local markers and end of input only. A bare --plot can take the first input path as its output and overwrite it. If the target is unresolved, check that path manually and choose a separate destination. For a temporary viewer, put -- before the input paths. Also use -- to end a range list before paths.",
+  "attribution": "The TAFFISH clinker wrapper and its documentation are licensed under Apache-2.0. Upstream clinker 0.0.32 is MIT-licensed. See Gilchrist CLM and Chooi Y-H, Bioinformatics (2021), doi 10.1093/bioinformatics/btab007. Interpreter options refer to the bundled CPython 3.11.15 help and manual from the Python Software Foundation."
+}
