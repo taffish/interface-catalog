@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cpc2",
+  "app": "cpc2",
+  "version_id": "1.0.1-r1",
+  "command": "taf-cpc2",
+  "source": {
+    "commit": "007aff10f8cc9a28d09046aaf16f34cb372a3f34"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "3c50447e4b7925557f411b89c77e514da2d0fa34892b1762e1cda7334c479b3a"
+  },
+  "verification": "Checked the tagged launcher, help, build files and command dispatch against release 1.0.1-r1. On linux/arm64, direct image diagnostics covered usage, option parsing and version output. The host launcher printed package information and command previews. All 32 examples across nine entries were checked offline for argument order, result conditions and side effects. Strict CWL readback and an isolated TAFFISH project check passed.",
+  "limitations": "No input data, user programs, interactive sessions or generated commands were run. Content-dependent results and scientific validity were not tested. CPC2 can truncate and remove files derived from the output stem. Its internal shell uses that stem without quoting, so explicit stems require manual review and automatic binding is withheld. LIBSVM may open a destination before later checks fail. The two bare LIBSVM commands print usage with status 1. Check file locations, permissions and collisions separately. Other platforms and client behavior remain unverified.",
+  "attribution": "Based on the TAFFISH cpc2 wrapper 1.0.1-r1 (Apache-2.0) and gao-lab/CPC2_standalone v1.0.1 (GPL-3.0-only). Cite Kang et al. (2017), doi:10.1093/nar/gkx428. Helper descriptions use the packaged LIBSVM 3.18 sources and CPython 3.11.15 help. Those projects retain their respective licenses and credits."
+}
