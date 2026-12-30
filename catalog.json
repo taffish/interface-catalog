@@ -2851,6 +2851,31 @@
         "bytes": 26351,
         "sha256": "5d24c31c820273dfdb45a51fff85706e1d05d7f9c1949f7f02bbed40ff8b8e67"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cellxgene",
+      "app": "cellxgene",
+      "version_id": "1.3.0-r1",
+      "command": "taf-cellxgene",
+      "source": {
+        "commit": "027ec7b26aed30ffe54f995e9d40806a29e0414c"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cellxgene/1.3.0-r1/rev-1/interface.cwl",
+        "bytes": 291658,
+        "sha256": "9e7dfc8f369d63ea77b1668b37da456ccb8649b965df715c29efb554b62cf4e6"
+      },
+      "review": {
+        "path": "entries/bio/tools/cellxgene/1.3.0-r1/rev-1/review.json",
+        "bytes": 1443,
+        "sha256": "b1a3d1df20aa57ed7a4e117398c41db76c0c45862ab3d5b438a8c7e62e82f910"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cellxgene/1.3.0-r1/rev-1/interface.zip",
+        "bytes": 53507,
+        "sha256": "b1238e9f8a1f1dd2f39a5d937d13603e9fb3f85757ceceef8be2b0911b70d2b1"
+      }
     }
   ]
 }

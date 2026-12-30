@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cellxgene",
+  "app": "cellxgene",
+  "version_id": "1.3.0-r1",
+  "command": "taf-cellxgene",
+  "source": {
+    "commit": "027ec7b26aed30ffe54f995e9d40806a29e0414c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9e7dfc8f369d63ea77b1668b37da456ccb8649b965df715c29efb554b62cf4e6"
+  },
+  "verification": "Checked 34 examples against the release launcher, helper and packaged linux/arm64 CLI. Isolated tests verified startup conflicts, both save controls, configured overrides, renamed destinations and CSV backups. Three unavailable results remain withdrawn. Strict CWL checks cover the graph and all nine entries.",
+  "limitations": "The Loom reader lacks loompy. Both annotation modes stop at the missing mlflow executable after possible cache writes. In-place output targets its input. The helper may truncate logs before failure. Review the effective configuration, listener, scripts, permissions, edit destinations and backups. Repeat layout and script flags manually for multiple values. No host browser, published port, remote source, real model, scientific result or other platform was tested.",
+  "attribution": "Original interface text based on the TAFFISH cellxgene 1.3.0-r1 wrapper under Apache-2.0 and the packaged CELLxGENE 1.3.0 CLI under MIT. The package cites Megill et al. (2021), doi 10.1101/2021.04.05.438318. Third-party components retain their own licenses."
+}
