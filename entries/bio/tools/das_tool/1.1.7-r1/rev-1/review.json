@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/das-tool",
+  "app": "das_tool",
+  "version_id": "1.1.7-r1",
+  "command": "taf-das_tool",
+  "source": {
+    "commit": "36bdb6fec194289b307e889efdec9254bc6931a6"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "2f87fb5d4154aa3fd9a3bf26df02047814705941832261b9b112f88f656a7464"
+  },
+  "verification": "The 1.1.7-r1 package launcher and installed Linux arm64 programs were checked using isolated, offline help, version and argument queries. The host compiler previews were read as text. The complete CWL graph and each entry were loaded, and the example arguments were checked with symbolic paths. A simulated container endpoint captured wrapper argument boundaries separately.",
+  "limitations": "No analysis, conversion, export or recovery was run on data. File outcomes and cleanup hazards come from the packaged scripts. The wrapper can split words, drop empty values and remove a backslash from an explicit separator. A missing value may let an option consume --help or --version. A directory scan or file changes may follow. Request help or the version alone and protect existing files. Helper usage returns status 1. USEARCH is absent. Check the installed release, available resources, permissions and received arguments independently. No scientific validation or automatic file collection is implied.",
+  "attribution": "The TAFFISH das_tool packaging uses Apache-2.0. DAS Tool 1.1.7 retains the upstream BSD-3-Clause-LBNL terms and notices. The embedded SCG-finder scripts retain their MIT notices. Other components retain their own licenses. Cite Sieber CMK et al., Nature Microbiology 3, 836–843 (2018), doi 10.1038/s41564-018-0171-1."
+}

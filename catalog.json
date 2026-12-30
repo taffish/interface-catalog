@@ -3201,6 +3201,31 @@
         "bytes": 11473,
         "sha256": "1778edb9ef5c4fed11f309879834ad21a3f1e9ca395a830b4d53aac575564fbc"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/das-tool",
+      "app": "das_tool",
+      "version_id": "1.1.7-r1",
+      "command": "taf-das_tool",
+      "source": {
+        "commit": "36bdb6fec194289b307e889efdec9254bc6931a6"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/das_tool/1.1.7-r1/rev-1/interface.cwl",
+        "bytes": 245595,
+        "sha256": "2f87fb5d4154aa3fd9a3bf26df02047814705941832261b9b112f88f656a7464"
+      },
+      "review": {
+        "path": "entries/bio/tools/das_tool/1.1.7-r1/rev-1/review.json",
+        "bytes": 1710,
+        "sha256": "0ccef379c56a71fb8713b9273972c44e17f619af5f5e71ce31f7c7a10ba94b81"
+      },
+      "archive": {
+        "path": "entries/bio/tools/das_tool/1.1.7-r1/rev-1/interface.zip",
+        "bytes": 37939,
+        "sha256": "37ab34a1e59be2840144d9d2a1ddb2de319acd8c46fff250949de5375d0fe64e"
+      }
     }
   ]
 }
