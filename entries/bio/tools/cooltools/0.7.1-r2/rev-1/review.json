@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cooltools",
+  "app": "cooltools",
+  "version_id": "0.7.1-r2",
+  "command": "taf-cooltools",
+  "source": {
+    "commit": "cd1bf704b121f500b27c4e04e04b8794b4198c66"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "36b1eef2f8b8f3df8ee1882cb2e84c54e390487b784bac6d06da8fd9adf831b2"
+  },
+  "verification": "Checked the 0.7.1-r2 launcher and release documentation against the Linux arm64 image. Tested isolated help and version queries, compiler handoff, argument parsing and offline form behavior. Validated the full CWL document and every entry with the pinned reader.",
+  "limitations": "This is a command reference. No content operations, external services, scientific outputs or complete wrapper-to-container runs were tested. The checked image lacks bedGraphToBigWig and Bio. Five optional export requests and the digest operation have no predicted result. Check source updates, overwrite risks, index files, resource mappings and any terminal requirements separately.",
+  "attribution": "TAFFISH cooltools 0.7.1-r2 wrapper under Apache-2.0. Upstream cooltools 0.7.1 by the Cooltools developers, copyright 2017, under the MIT License. Companion checks use the bundled cooler 0.10.4 and Python 3.10.20."
+}

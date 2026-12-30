@@ -3001,6 +3001,31 @@
         "bytes": 73640,
         "sha256": "e8074c0e1918b9e4889fd47d2da273a0cf42ba27f626917a8c4f5c69be7bc80b"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cooltools",
+      "app": "cooltools",
+      "version_id": "0.7.1-r2",
+      "command": "taf-cooltools",
+      "source": {
+        "commit": "cd1bf704b121f500b27c4e04e04b8794b4198c66"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-1/interface.cwl",
+        "bytes": 401494,
+        "sha256": "36b1eef2f8b8f3df8ee1882cb2e84c54e390487b784bac6d06da8fd9adf831b2"
+      },
+      "review": {
+        "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-1/review.json",
+        "bytes": 1268,
+        "sha256": "d1ac12a56a15ac2cfbf998482a04c92a01305bfb572600274a0b2135953c858c"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cooltools/0.7.1-r2/rev-1/interface.zip",
+        "bytes": 35635,
+        "sha256": "7e2f9341e321d9be690c17b0dd3680e1ef7ca179a4326ac3b4c0f36b27e03b6d"
+      }
     }
   ]
 }
