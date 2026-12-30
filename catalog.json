@@ -3051,6 +3051,31 @@
         "bytes": 23047,
         "sha256": "129511c5e86b45370ea10c4fe54bba8bacfbdb4f267e84bc39b5e39db0cbf840"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/minibwa",
+      "app": "minibwa",
+      "version_id": "0.7-r1",
+      "command": "taf-minibwa",
+      "source": {
+        "commit": "8f7ad0277a5f4be0884bf87bd49dbca95eac37af"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/minibwa/0.7-r1/rev-1/interface.cwl",
+        "bytes": 272566,
+        "sha256": "c6ea29df410dc377c32c829bbfda8a0d0e16627a1d3a890bf5511aa649f76c40"
+      },
+      "review": {
+        "path": "entries/bio/tools/minibwa/0.7-r1/rev-1/review.json",
+        "bytes": 849,
+        "sha256": "f2b3063e9eb5ec3b6765a6779c428dbf1f8989361f562e3ba6ac4cf06da2fb6e"
+      },
+      "archive": {
+        "path": "entries/bio/tools/minibwa/0.7-r1/rev-1/interface.zip",
+        "bytes": 39308,
+        "sha256": "74fa994999cd1621c6b3807ed58d2ba5057dd7785e80953d4272bbdd397bafdb"
+      }
     }
   ]
 }
