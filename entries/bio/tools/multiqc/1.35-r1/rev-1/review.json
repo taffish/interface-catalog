@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/multiqc",
+  "app": "multiqc",
+  "version_id": "1.35-r1",
+  "command": "taf-multiqc",
+  "source": {
+    "commit": "84524a9597e9dae0f32b9cb6c9907e24c25ded5e"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "ac8439a8cd3067b13747db0cc422f8fcee628f7ec46dca965f79464676e0a151"
+  },
+  "verification": "Checked the published 1.35-r1 launcher and pinned linux/amd64 release image offline for 34 examples, including all 15 primary tasks. Checked each path example through the launcher and used one program result per distinct set of received words and inputs. Verified HTML, streams, chart files and four software build timings in parsed data and archives. All three report PDF routes reached the same unsupported request. Host previews were inspected as text only.",
+  "limitations": "Enable End native options for every path list in the form. Even a quoted name such as -qf can enable forced replacement without the native separator. This release lacks Pandoc and LuaLaTeX. A PDF report request can return zero and leave HTML and data without a PDF report. Use the ordinary HTML route. Inspect settings, paths, mounts and history before use. A ZIP can be replaced without force. Forced writes can remove existing output, including old charts, before a later error. Automatic file collection and arbitrary commands are outside the tested examples. Repeatable options expose one occurrence. Live providers and uploads were not tested.",
+  "attribution": "Interface notes based on TAFFISH MultiQC 1.35-r1, its Apache-2.0 wrapper and the installed MultiQC 1.35 program, help and source under GPL-3.0-or-later. Cite Ewels et al. (2016), doi:10.1093/bioinformatics/btw354."
+}
