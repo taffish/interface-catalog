@@ -3126,6 +3126,31 @@
         "bytes": 42524,
         "sha256": "4dd2d7290c1a7bd09750ba9ddf530c1f47a8a6c5b926b93846fc4c41a05b04c6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/craq",
+      "app": "craq",
+      "version_id": "1.10-r1",
+      "command": "taf-craq",
+      "source": {
+        "commit": "8dc0a64c9024aeddb9d216ee831ffc1cca6e9168"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/craq/1.10-r1/rev-1/interface.cwl",
+        "bytes": 201904,
+        "sha256": "2e8bd6164ebe4e1f732225d9f34cb2d01e3c81ec099e8db22359be49991aacc4"
+      },
+      "review": {
+        "path": "entries/bio/tools/craq/1.10-r1/rev-1/review.json",
+        "bytes": 1646,
+        "sha256": "b5bf327c314168f4f0220609479a4830ac5e1c311c7c6c1ad402e7f60d7e7ef8"
+      },
+      "archive": {
+        "path": "entries/bio/tools/craq/1.10-r1/rev-1/interface.zip",
+        "bytes": 34652,
+        "sha256": "5f84ecbd7e1ddec490147a422acb85f0e282090ec4a51f19ac16e54204e56444"
+      }
     }
   ]
 }
