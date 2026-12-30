@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/cytoscape",
+  "app": "cytoscape",
+  "version_id": "3.10.5-r1",
+  "command": "taf-cytoscape",
+  "source": {
+    "commit": "e1d817aa767795e9ddb1b5d3e21c7254d59f8552"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "48e75439d32422b910a5212cd618913227a9e961c0582bc31e93e0d683fb6320"
+  },
+  "verification": "Checked the release launcher, image programs and help on Linux arm64 with Docker. Both desktop routes opened an empty workspace and a two-node local GML graph. Checks included the viewer page, framebuffer, a native file dialog, graph contents, explicit PNG retrieval and CYS save through the local API, retained diagnostics, normal Quit and requested termination. Also checked the help routes, package version, installed runtime identity and compiler output. All eleven examples were compared with the release launcher.",
+  "limitations": "Tests used an isolated local network namespace and a synthetic graph. No published port, tunnel, interactive browser client, external service, accelerated rendering, other architecture or other backend was verified here. The log path is selected at runtime. Saving a session or image requires an explicit action. A quoted file name reached the application intact but its apostrophe appeared escaped in a saved label. Offline arm64 sessions logged hostname and update errors, a missing liblwjgl.so library and a status bar service exception. The effect on other features is unknown. Successful startup does not validate optional features or data interpretation.",
+  "attribution": "Based on the released TAFFISH packaging and its help, launcher and session supervisor, licensed under Apache-2.0. Cytoscape retains LGPL-2.1 with its upstream extension clarification. Bundled components retain their own licenses. Cite Shannon et al., Genome Research 13, 2498–2504 (2003), doi 10.1101/gr.1239303. For CyREST automation also cite Otasek et al., Genome Biology 20, 185 (2019)."
+}

@@ -3176,6 +3176,31 @@
         "bytes": 60279,
         "sha256": "766a98f84e50834dc80d40ce69c836a181916800a99fab781d62909d5e7027b0"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/cytoscape",
+      "app": "cytoscape",
+      "version_id": "3.10.5-r1",
+      "command": "taf-cytoscape",
+      "source": {
+        "commit": "e1d817aa767795e9ddb1b5d3e21c7254d59f8552"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/cytoscape/3.10.5-r1/rev-1/interface.cwl",
+        "bytes": 71162,
+        "sha256": "48e75439d32422b910a5212cd618913227a9e961c0582bc31e93e0d683fb6320"
+      },
+      "review": {
+        "path": "entries/bio/tools/cytoscape/3.10.5-r1/rev-1/review.json",
+        "bytes": 1983,
+        "sha256": "c55c220d0a12895ffe8f19d28ee44ffd6810efea0a4433ebcf36ead10c0eca70"
+      },
+      "archive": {
+        "path": "entries/bio/tools/cytoscape/3.10.5-r1/rev-1/interface.zip",
+        "bytes": 11473,
+        "sha256": "1778edb9ef5c4fed11f309879834ad21a3f1e9ca395a830b4d53aac575564fbc"
+      }
     }
   ]
 }
