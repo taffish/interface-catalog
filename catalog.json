@@ -2951,6 +2951,31 @@
         "bytes": 36752,
         "sha256": "b596cf0f618dbfab3bcc7d62f0d17ed7b91266b4d2f13c040041a4ff394db32c"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/clustal-omega",
+      "app": "clustal-omega",
+      "version_id": "1.2.4-r1",
+      "command": "taf-clustal-omega",
+      "source": {
+        "commit": "f2c44943d515d1e284960fa01eec22142a7a2a12"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/clustal-omega/1.2.4-r1/rev-1/interface.cwl",
+        "bytes": 262041,
+        "sha256": "f7c14fad2a59942647c64de469de2bfd18b5b6f6803adb7d250258cbfbe274b9"
+      },
+      "review": {
+        "path": "entries/bio/tools/clustal-omega/1.2.4-r1/rev-1/review.json",
+        "bytes": 1819,
+        "sha256": "349d92986fda2cdeef17097e6e33efb1118182944847c4301bc974ff634b8423"
+      },
+      "archive": {
+        "path": "entries/bio/tools/clustal-omega/1.2.4-r1/rev-1/interface.zip",
+        "bytes": 27398,
+        "sha256": "354a61c411cab2acf18dbcd002e012b376fec0cf7900d3ffb0132f1189c1993b"
+      }
     }
   ]
 }

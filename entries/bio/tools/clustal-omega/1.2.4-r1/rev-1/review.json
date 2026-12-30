@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/clustal-omega",
+  "app": "clustal-omega",
+  "version_id": "1.2.4-r1",
+  "command": "taf-clustal-omega",
+  "source": {
+    "commit": "f2c44943d515d1e284960fa01eec22142a7a2a12"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "f7c14fad2a59942647c64de469de2bfd18b5b6f6803adb7d250258cbfbe274b9"
+  },
+  "verification": "The first English description covers four entry points. The release launcher, native help, parser and file-handling code were checked against the Linux arm64 package. Seven information actions and one host preview returned zero. Twenty deliberately empty input cases returned nonzero. A log was written before an input failure. A final --force replaced an existing log before failure. Without it, or on a help exit, the original marker remained intact.",
+  "limitations": "No alignment or other content result was tested. Global and batch file selection and the sequential return were checked in source only. Data-dependent predictions and automatic collection are withheld. Repeated file switches and attached legacy paths require manual review. A legacy word hidden among verbosity switches can add --force and a destination. If the list cannot be interpreted, protect the log, primary, matrix and guide files even when named separately. Check for possible replacement and probe removal even after a failure. Never run a rejected list. A primary output dash names a file. Check the mounted paths and all diagnostics.",
+  "attribution": "Original interface description based on the TAFFISH clustal-omega wrapper (Apache-2.0), Clustal Omega 1.2.4 (GPL-2.0-or-later) and Debian clustalo 1.2.4-7 source. See Sievers et al., Molecular Systems Biology 7, 539 (2011), doi:10.1038/msb.2011.75. Other components retain their respective licenses."
+}
