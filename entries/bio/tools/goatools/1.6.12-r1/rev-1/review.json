@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/goatools",
+  "app": "goatools",
+  "version_id": "1.6.12-r1",
+  "command": "taf-goatools",
+  "source": {
+    "commit": "2b724c5bd39178b1cea217f5b49825811694e5ee"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "f0b015dd8414929629c4e9ab48377ab382d7836d795a495a8c7c874d91d38656"
+  },
+  "verification": "Independent review covered 25 entries and 106 usage examples with synthetic inputs. The packaged tool was tested on arm64 and amd64 using Docker and Podman and on amd64 with Apptainer.",
+  "limitations": "Ten examples reproduce upstream limitations. Thirteen result predictions were withdrawn. Check fresh files and labels even after exit 0. Use text for compare_gos. GOlr was tested against a local fixture. No scientific validation is implied.",
+  "attribution": "GOATOOLS by its upstream authors. Packaging and interface reviewed for TAFFISH."
+}
