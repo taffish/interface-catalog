@@ -3326,6 +3326,31 @@
         "bytes": 137606,
         "sha256": "2ef25bbbf0459e288a02608fc28ace9e53132d33ca9307a6bc5311b52eed3975"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/seqkit",
+      "app": "seqkit",
+      "version_id": "2.13.0-r2",
+      "command": "taf-seqkit",
+      "source": {
+        "commit": "9a10e56e8e14497bd0deac98376ad5f28285fae3"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/seqkit/2.13.0-r2/rev-1/interface.cwl",
+        "bytes": 1385823,
+        "sha256": "9830f770e5e2b4b3235e83bb4dc88587be31cf6bc594b00622372626bcc23102"
+      },
+      "review": {
+        "path": "entries/bio/tools/seqkit/2.13.0-r2/rev-1/review.json",
+        "bytes": 2104,
+        "sha256": "b445535381ddce228ab7cbf9f65b709b0669ccb7b44591272140049318fcd433"
+      },
+      "archive": {
+        "path": "entries/bio/tools/seqkit/2.13.0-r2/rev-1/interface.zip",
+        "bytes": 161861,
+        "sha256": "dad0b71d162bf5f9370433dbcf31eb7910fdfb440d874e08767791668102890a"
+      }
     }
   ]
 }

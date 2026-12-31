@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/seqkit",
+  "app": "seqkit",
+  "version_id": "2.13.0-r2",
+  "command": "taf-seqkit",
+  "source": {
+    "commit": "9a10e56e8e14497bd0deac98376ad5f28285fae3"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9830f770e5e2b4b3235e83bb4dc88587be31cf6bc594b00622372626bcc23102"
+  },
+  "verification": "Checked the 2.13.0-r2 release launcher, SeqKit v2.13.0 sources and Linux arm64 release image. Exercised 173 task examples and two additional forms and checked received arguments, streams, native files, early returns and write hazards. These checks concern the command interface and example behavior. The same release was used to check ranking limits, early writes and the stopping conditions of head-genome.",
+  "limitations": "Multi-column BAM pass-through returned an incomplete header-only file despite exit zero. Keep the source. The online version check failed. Two-pass prefix sorting needed ignore-case. Use one record per file for circular digests and rotation by substring. Inspect standard error and reconcile counts even after success. An output can empty an input before a later error. Preserve originals, work on copies and resolve every path, link, generated filename, index and YAML setting before writing. Native files require manual inspection and collection. With a nonempty ranking path a negative capacity can abort after truncating the main BAM output. A zero limit can replace the ranked file with an empty but complete BAM. For head-genome, use the default parser and supply descriptions after the IDs. Custom ID expressions and --id-ncbi can leave the descriptions empty. A change in the number of words shared with the first description ends the group.",
+  "attribution": "Original guidance based on the TAFFISH SeqKit 2.13.0-r2 packaging under Apache-2.0 and SeqKit v2.13.0 by Wei Shen and contributors under MIT. Upstream notices credit Wei Shen (2016–2019) and Oxford Nanopore Technologies (2019). See both LICENSE files. The FASTA and FASTQ reader is from github.com/shenwei356/bio v0.13.9 by Wei Shen under MIT."
+}
