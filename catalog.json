@@ -3426,6 +3426,31 @@
         "bytes": 90873,
         "sha256": "6a66dc48b17fe4678fedba5080261db423634676f4521bb3a33f10393bc45d16"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/jcvi",
+      "app": "jcvi",
+      "version_id": "1.6.10-r1",
+      "command": "taf-jcvi",
+      "source": {
+        "commit": "eac10d3e4d7086b0b95c76e57562a969b123a414"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/jcvi/1.6.10-r1/rev-1/interface.cwl",
+        "bytes": 3178932,
+        "sha256": "b277fc5d5eba8cebcc82901b92d9fc7a5b5573e216ed8dd8546e29f45b033eba"
+      },
+      "review": {
+        "path": "entries/bio/tools/jcvi/1.6.10-r1/rev-1/review.json",
+        "bytes": 1121,
+        "sha256": "df8d5ac4be38d34665ec1327b2b18d96b4d3a56aade98d2ae9f3388a9186451a"
+      },
+      "archive": {
+        "path": "entries/bio/tools/jcvi/1.6.10-r1/rev-1/interface.zip",
+        "bytes": 365607,
+        "sha256": "21379a00497d3007e5d77950911b248fb30414ec96edd26db933e1ea54f998c1"
+      }
     }
   ]
 }
