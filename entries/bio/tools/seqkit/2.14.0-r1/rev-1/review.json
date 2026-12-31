@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/seqkit",
+  "app": "seqkit",
+  "version_id": "2.14.0-r1",
+  "command": "taf-seqkit",
+  "source": {
+    "commit": "c0dc08bbd759af24f6e434837e3ea479627fa812"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "0ce556e6b4285b0942d9c673411d6f9262da88fa619feb756294c6619baab117"
+  },
+  "verification": "Checked the TAFFISH SeqKit 2.14.0-r1 launcher, the v2.14.0 command sources and the Linux arm64 release image. Ran all 195 examples across 47 entries, including host previews and the live update request. Checked quoted arguments, selected files, standard streams, indexes, data loss on failure and examples with the same command words but different form values. These checks cover command behavior on small test files. Rechecked BAM tables, counts and numeric reports with each external command alone or both together, including early exits and recovery without commands.",
+  "limitations": "Two-pass sequence sorting failed without case folding. Folded lookup can repeat a record when keys collide. Multi-column BAM forwarding returned success with a header, no records and no end marker. Keep the source and verify copies independently. The fx2tab header can omit the source column label. A remote comparison depends on the GitHub redirect. Some named outputs can empty the original before an error, including through links. Force can remove a directory tree. A negative ranking capacity can abort after truncation. Use working copies, check IDs and file lists, inspect embedded YAML and reserve separate paths for every output and index. Inspect and collect native files manually. No automatic execution or collection is assumed. A BAM report command can change or delete mounted files before an error and can mix its output with the report. Omit both commands or audit them separately with isolated copies.",
+  "attribution": "Guidance for the TAFFISH SeqKit 2.14.0-r1 package under Apache-2.0. SeqKit v2.14.0 by Wei Shen and contributors is provided under the MIT license. Its notices credit Wei Shen (2016–2019) and Oxford Nanopore Technologies (2019). The sequence reader comes from github.com/shenwei356/bio v0.15.2 by Wei Shen under MIT. See the original package and dependency licenses."
+}
