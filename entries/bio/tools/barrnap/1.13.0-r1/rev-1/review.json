@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/barrnap",
+  "app": "barrnap",
+  "version_id": "1.13.0-r1",
+  "command": "taf-barrnap",
+  "source": {
+    "commit": "93992cf25575a81f7657efa6f9f37266748004c4"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "66b36b76ba0bb78e56d844e01eb8143613fb1742e35effd058879267f764382c"
+  },
+  "verification": "Independent review covered 7 entries, 29 inputs and 26 examples. All 26 descriptions were accounted for. Tests covered Docker and Podman on arm64 and amd64 and a read-only Apptainer SIF on amd64. The final launcher matched the reference output in the default test.",
+  "limitations": "Two of 15 primary examples returned success with extra bytes before the GFF3 header. Both strict output predictions were withdrawn. Keep originals, check the first bytes and use fresh output names. Successful online updates, scientific accuracy and production-scale performance were not tested.",
+  "attribution": "TAFFISH packaging and interface review. Credits and notices for Barrnap, its dependencies and the bundled data are retained."
+}
