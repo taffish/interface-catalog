@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/seqkit",
+  "app": "seqkit",
+  "version_id": "2.13.0-r1",
+  "command": "taf-seqkit",
+  "source": {
+    "commit": "276c41d483787ebcf626bc10d2ddcf4b0fc10cc7"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "1a12c60b89d0e2ba61622bc19358c513a905925a2e34135b4e6c26e1e99aef1b"
+  },
+  "verification": "Checked the 2.13.0-r1 launcher, v2.13.0 command sources and Linux amd64 release image. Tested 172 examples and inspected argument delivery, diagnostic channels and native files. These checks concern the command interface and example behavior. Rechecked empty output arguments and writer selection, including early returns, and verified the local stats flag -S.",
+  "limitations": "Multi-column BAM pass-through returned a header without records despite success. Keep the original BAM. Network checks did not establish update availability. Two-pass sequence-prefix sorting needed ignore-case for lookup. Rotate by substring on one record at a time. Preserve existing destinations and indexes. Native files require manual inspection and collection. Some writers create missing parent directories before opening a file. Two-pass operations may change an index before the main output fails. Inspect paired split2 filenames for collisions. For stats -S, check every manifest entry and reconcile rows even on exit zero.",
+  "attribution": "Original guidance based on TAFFISH seqkit 2.13.0-r1 and SeqKit v2.13.0 by Wei Shen and contributors. The release includes MIT notices for Wei Shen (2016–2019) and Oxford Nanopore Technologies (2019). See the package and upstream LICENSE files."
+}
