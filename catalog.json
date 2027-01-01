@@ -3476,6 +3476,31 @@
         "bytes": 82041,
         "sha256": "469b698dd3a196a174c44c23a4066380ca990dd813d532b2c24935353c688fbc"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/fastp",
+      "app": "fastp",
+      "version_id": "1.3.4-r1",
+      "command": "taf-fastp",
+      "source": {
+        "commit": "70d6b3c036219a6190e60a30ac5721e46e84767c"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fastp/1.3.4-r1/rev-1/interface.cwl",
+        "bytes": 1182330,
+        "sha256": "af49afcac713ea1ea19ab86790ecd45c7aa499d93a60d461f42c89e6b66fa5bb"
+      },
+      "review": {
+        "path": "entries/bio/tools/fastp/1.3.4-r1/rev-1/review.json",
+        "bytes": 2060,
+        "sha256": "1f55e0e3b649c6ac05207d201d4ab849a7d00274a92334201fe07b803223df38"
+      },
+      "archive": {
+        "path": "entries/bio/tools/fastp/1.3.4-r1/rev-1/interface.zip",
+        "bytes": 86633,
+        "sha256": "c0847a0415fb4465b39b8a5f1091df2dddffee6ae57a26912ac88a36e108b354"
+      }
     }
   ]
 }

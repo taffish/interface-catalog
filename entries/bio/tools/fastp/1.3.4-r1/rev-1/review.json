@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/fastp",
+  "app": "fastp",
+  "version_id": "1.3.4-r1",
+  "command": "taf-fastp",
+  "source": {
+    "commit": "70d6b3c036219a6190e60a30ac5721e46e84767c"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "af49afcac713ea1ea19ab86790ecd45c7aa499d93a60d461f42c89e6b66fa5bb"
+  },
+  "verification": "Verified the release commit, launcher and packaged Linux arm64 programs. Ran 41 examples covering read files, streams, directory processing, a synthetic diagnostic fixture, Python, information requests and a host preview. Compared the actual words, streams, file changes and report counts. Inspected the generated shell text without executing it. Direct container calls confirmed merged stream output and the empty overlap record.",
+  "limitations": "A fully overlapping pair produced an overlap file with empty sequence and quality lines. Retain both primary outputs. A merge filename takes priority over standard output. Automatic sampling of read two can fail on an interleaved file. Omit paired detection or specify the second adapter. Use disposable copies and separate fresh paths. Outputs can truncate inputs even on exit zero. The overwrite guard misses merged files and numbered parts. Check every folder command and individual report. Appended options can redirect writes and child failures can be silent. Set the worker limit explicitly. The diagnostic reads and prints testdata/R1.fq. Python and interactive history can change mounted files. Review code, use a disposable home and collect results manually. Other platforms and scientific performance were outside these checks.",
+  "attribution": "TAFFISH wrapper files are licensed under Apache-2.0. OpenGene fastp and parallel.py use the MIT license. The package cites Chen (2025), https://doi.org/10.1002/imt2.70078, Chen (2023), https://doi.org/10.1002/imt2.107, and Chen et al. (2018), https://doi.org/10.1093/bioinformatics/bty560. Interpreter references use CPython 3.11.2 help and sources under the Python Software Foundation license."
+}
