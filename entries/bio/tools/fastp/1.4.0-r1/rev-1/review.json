@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/fastp",
+  "app": "fastp",
+  "version_id": "1.4.0-r1",
+  "command": "taf-fastp",
+  "source": {
+    "commit": "c6eb7d3a1aad47075e4349308b48ae7a1732945a"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "0a0108ce2f985600f4beeb1bee2295b11171a83f3ad758fae97f04deb9cdb8ee"
+  },
+  "verification": "Verified the release commit and the rebuilt versioned launcher. Ran 94 examples with private input copies and isolated home directories on Linux arm64 or through the matching host controls. Checked received arguments, terminal input, output streams, status, changed paths, FASTQ records, JSON summaries and HTML assets. Compared launcher and direct image runs for unreliable outputs. Checked protected and colliding paths, input truncation, restoration with new names, pipes, batch workers, Python option boundaries and offline conversion. Examined generated shell programs as text.",
+  "limitations": "Protect the original files and work with disposable copies in private directories. Output names, implicit reports and child commands can empty inputs even with a successful exit. Inspect generated names, mounted files, permissions and all writes before running. An overlap file can contain empty sequences and scores. A second orphan file alone can lose surviving reads. When a named merge output and standard output are selected together, the file can take the joined reads and leave the stream empty. Verify numbered files and merge destinations even with overwrite protection. A failure file can omit pairs where both mates fail. Duplicate joined records can survive duplicate removal. Check identifiers and report counts against the originals. Child errors can be silent. Only convert trusted original HTML reports. An offline aggregate keeps its links to separate sample pages. Python program paths are literal words and require accessible mounts. Check repeated settings, dash-leading paths, arbitrary code and writes manually. Results require manual collection. Runtime checks covered Linux arm64.",
+  "attribution": "The wrapper and offline helper use Apache-2.0. The upstream fastp and libdeflate licenses are MIT. ISA-L and bundled cmdline retain BSD-3-Clause notices. Highway retains Apache-2.0 and BSD-3-Clause notices. Plotly, Chart.js and modern-normalize retain MIT notices. See the release notices under /usr/local/share/doc/fastp and the bundled Python Software Foundation license. Cite Chen (2025), doi:10.1002/imt2.70078, Chen (2023), doi:10.1002/imt2.107, and Chen et al. (2018), doi:10.1093/bioinformatics/bty560."
+}
