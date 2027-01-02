@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/salmon",
+  "app": "salmon",
+  "version_id": "1.11.4-r1",
+  "command": "taf-salmon",
+  "source": {
+    "commit": "f3818cb3c2458969b291526a510adf5f44c1100f"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "71536a54dcb5bc16a0c8fd6f5cf20682ae66a44d193e73de93e18e63ca16667e"
+  },
+  "verification": "Checked the 1.11.4-r1 launcher, upstream source and native guides. Exercised 36 examples on a macOS host and the Linux arm64 release image with small artificial files. Inspected received arguments, streams, index components, abundance and merge tables, compressed classes, replicate vectors and alignment records.",
+  "limitations": "The examples check software behavior only. Verify data compatibility, path identity, permissions and capacity separately. Use a new index, private disposable scratch directory and separate destinations. Existing scratch contents can be deleted recursively and overlapping inputs can be overwritten before failure. A zero exit alone can accompany an incomplete index or a missing merge product. Dynamic products require inspection and manual collection. The alevin command only reports removal and exits with status 1.",
+  "attribution": "Original English interface notes based on the TAFFISH Salmon 1.11.4-r1 package, the COMBINE-lab Salmon v1.11.4 implementation and its Pufferfish indexer. Use the native citation request for the Salmon reference."
+}
