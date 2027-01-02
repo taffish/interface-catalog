@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/salmon",
+  "app": "salmon",
+  "version_id": "2.0.1-r1",
+  "command": "taf-salmon",
+  "source": {
+    "commit": "dafc6287d286cb3d761d54c3d7066ffdb2feebf7"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "af99b32bdcf1eef7eb777e8776db244f6021b314fc78d8699cb5cc9e1a473479"
+  },
+  "verification": "Checked the release launcher and Rust 2.0.1 CLI on macOS with Docker linux/arm64. Exercised 35 examples and repeated focused tests with synthetic files. Compared compiled commands, received arguments, output contents, early help, failed builds, partial writes and recovery in fresh directories.",
+  "limitations": "Results apply to the tested fixtures. Check path identity, space, permissions and input layout. Keep backups and choose fresh, separate destinations. A failed build may truncate an input or leave partial files. Small test builds with word lengths 33 and 35 failed in TinyDictionary. Use an odd length from 3 through 31 and reopen the completed index. Check device paths and negative numeric tokens separately.",
+  "attribution": "TAFFISH contributors, salmon 2.0.1-r1 package and description under Apache-2.0. Salmon v2.0.1 by COMBINE-lab under BSD-3-Clause. Cite Patro et al., Nature Methods (2017), doi:10.1038/nmeth.4197."
+}

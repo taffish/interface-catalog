@@ -3701,6 +3701,31 @@
         "bytes": 40144,
         "sha256": "0b7c0716062d86877b5bf473daac9ea92018629a6ef62c373ed96b6f7069faa3"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/salmon",
+      "app": "salmon",
+      "version_id": "2.0.1-r1",
+      "command": "taf-salmon",
+      "source": {
+        "commit": "dafc6287d286cb3d761d54c3d7066ffdb2feebf7"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/salmon/2.0.1-r1/rev-1/interface.cwl",
+        "bytes": 255620,
+        "sha256": "af99b32bdcf1eef7eb777e8776db244f6021b314fc78d8699cb5cc9e1a473479"
+      },
+      "review": {
+        "path": "entries/bio/tools/salmon/2.0.1-r1/rev-1/review.json",
+        "bytes": 1299,
+        "sha256": "91730734849c926cde5fb0809a3eff70d1c481e8f0b5dfc9b80ff89872225c25"
+      },
+      "archive": {
+        "path": "entries/bio/tools/salmon/2.0.1-r1/rev-1/interface.zip",
+        "bytes": 39812,
+        "sha256": "775470ec017815888193e1cd393417eab8856e4fa9516af2dce9cece324b2b0b"
+      }
     }
   ]
 }
