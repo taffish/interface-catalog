@@ -3751,6 +3751,31 @@
         "bytes": 41897,
         "sha256": "149c8c9f9422ed66b7468a4f3bd643b957d843dea739f6e7913a3d14c02833a8"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/barrnap",
+      "app": "barrnap",
+      "version_id": "1.13.1-r1",
+      "command": "taf-barrnap",
+      "source": {
+        "commit": "18e4c83f6b4dd4434035aa945a83220192470897"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/barrnap/1.13.1-r1/rev-1/interface.cwl",
+        "bytes": 184808,
+        "sha256": "75e11f2ea300dd7b70329d407ed03ec64113fb0d4a9854ed42e043e380379ea6"
+      },
+      "review": {
+        "path": "entries/bio/tools/barrnap/1.13.1-r1/rev-1/review.json",
+        "bytes": 855,
+        "sha256": "ee19de9dc347b1697d444530496e1997e0cfcc3ec303b5454b65ca39e1269ae4"
+      },
+      "archive": {
+        "path": "entries/bio/tools/barrnap/1.13.1-r1/rev-1/interface.zip",
+        "bytes": 26686,
+        "sha256": "173879bae8949e41cb3455f17a4d26705a944f8d572d99176cc3602202b47bde"
+      }
     }
   ]
 }
