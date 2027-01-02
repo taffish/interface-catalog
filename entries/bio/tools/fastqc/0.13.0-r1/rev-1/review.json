@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/fastqc",
+  "app": "fastqc",
+  "version_id": "0.13.0-r1",
+  "command": "taf-fastqc",
+  "source": {
+    "commit": "57a097605849f4202377b64a8da63edad5aecc1f"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "85e00788ca47b9d33f693a4dfee0d6b56ecfe4afd0d491ae10200002ee8320ce"
+  },
+  "verification": "Tested the 0.13.0-r1 release launcher with TAFFISH 0.13.2 and Docker on Apple Silicon. Synthetic FASTQ, SAM and BAM tests covered parser behavior, streams, counts, report formats, configuration, extraction, deletion, file collisions and failures. A private display supported opening reads and saving reports in Swing. In fastqc-gui the internal noVNC page responded and the same operations worked on its virtual desktop. On emulated Linux amd64 the corresponding release image read one synthetic legacy FAST5 file and grouped two files from a directory. Host queries and compiler previews were checked separately.",
+  "limitations": "The default headless environment cannot open Swing. The desktop helper has no authentication. Publish HTTP on host loopback only. Browser access and host port forwarding need separate verification. Linux arm64 failed to initialize HDF5 and both probes needed termination. No native x86 run was made. Use FASTQ when possible. A FASTQ basename starting with stdin may silently select the pipe. Rename a copy and check totals. A generated path or link can truncate an input. Closing an overwrite confirmation can replace both the page and archive. Choose No and use a new name. A ZIP alone may be overwritten silently. Back up originals, check links and choose an empty destination before copying, running or trusting predictions. Collect reports manually and check completeness even on exit zero. These tests cover software behavior only.",
+  "attribution": "FastQC by Simon Andrews, Babraham Bioinformatics. Cite Andrews S. FastQC: a quality control tool for high throughput sequence data. 2010. FastQC is licensed under GPL-3.0-or-later. TAFFISH packaging is licensed under Apache-2.0. Bundled libraries and desktop components retain their own notices, including LICENSE_JHDF5.txt."
+}

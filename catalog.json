@@ -3651,6 +3651,31 @@
         "bytes": 228036,
         "sha256": "da0197f42611206f8279a21937c2dc3f645fbb2b720f04711cf9b67b4c5bd6c6"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/fastqc",
+      "app": "fastqc",
+      "version_id": "0.13.0-r1",
+      "command": "taf-fastqc",
+      "source": {
+        "commit": "57a097605849f4202377b64a8da63edad5aecc1f"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/fastqc/0.13.0-r1/rev-1/interface.cwl",
+        "bytes": 84688,
+        "sha256": "85e00788ca47b9d33f693a4dfee0d6b56ecfe4afd0d491ae10200002ee8320ce"
+      },
+      "review": {
+        "path": "entries/bio/tools/fastqc/0.13.0-r1/rev-1/review.json",
+        "bytes": 2176,
+        "sha256": "5cb31f29e6a3de08851e8bc4f85694b04c09e3960913510d762b2e081ddd0613"
+      },
+      "archive": {
+        "path": "entries/bio/tools/fastqc/0.13.0-r1/rev-1/interface.zip",
+        "bytes": 20454,
+        "sha256": "9c799766a895220004c988138a655e741e6f6bc6d8be4412210779e2f1b63fa6"
+      }
     }
   ]
 }
