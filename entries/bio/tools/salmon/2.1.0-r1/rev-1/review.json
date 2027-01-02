@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/salmon",
+  "app": "salmon",
+  "version_id": "2.1.0-r1",
+  "command": "taf-salmon",
+  "source": {
+    "commit": "062bc189b92616cd0237e658310be7dd7477b898"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "9f6fad66352d0c392028442c5ca553efad82ca1f402027192f84db847f3827d6"
+  },
+  "verification": "Checked all 33 examples against the 2.1.0-r1 launcher on macOS with Docker linux/arm64. Compared actual arguments, exits, diagnostics and synthetic file contents. Tested parser conflicts, streams, partial writes and recovery. Checked library codes separately for read files, alignments, help and the long-read referral.",
+  "limitations": "The checks cover software behavior on synthetic inputs. Verify file identity, permissions, free space, transfer and input content. Keep backups. Use fresh, separate destinations. Rebuild older indexes. Small builds with word lengths 33 and 35 failed after partial writes. Prefer an odd length from 3 through 31 and verify that the index reopens. Inspect device paths, signed tokens and numerical precision separately. In read mode, an invalid library code can leave a SAM header in a newly created or truncated file. For supplied alignments, verify the uppercase code and the expected layout.",
+  "attribution": "TAFFISH contributors, salmon 2.1.0-r1 package and description under Apache-2.0. Salmon v2.1.0 by COMBINE-lab under BSD-3-Clause. Cite Patro et al., Nature Methods (2017), doi:10.1038/nmeth.4197."
+}
