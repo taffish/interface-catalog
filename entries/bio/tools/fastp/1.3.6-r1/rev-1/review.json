@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/fastp",
+  "app": "fastp",
+  "version_id": "1.3.6-r1",
+  "command": "taf-fastp",
+  "source": {
+    "commit": "0571f60d0476006a73b0fa575e42412b20a5a39e"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "44aa1ba9eb5d43fa4b2e5730319492192c33f8b3f97b745b68ffc8bb6e6bb354"
+  },
+  "verification": "Checked the release commit, versioned launcher and packaged Linux amd64 programs. Ran all 54 examples in separate work directories and compared the selected program, arguments, standard streams, exit status and file changes. Read FASTQ records and JSON counts, inspected HTML and checked the host preview without executing the generated script. Direct runs in the same release image confirmed the missing and incomplete outputs. Additional checks covered path collisions, input loss, file and pipe differences, hidden child failures, processing limits and Python program selection. Rechecked mixed Python queries against the received words and streams. Compared duplicate pairs across seven merge layouts and checked the same input with a higher overlap requirement.",
+  "limitations": "With --merge and --dedup, passing joined reads can retain duplicates even when the report counts them. Keep both original inputs. Verify the joined reads separately and run duplicate removal without merging if needed. Python processes the first help option immediately and reports a version only after option parsing. Check unusual option sequences and literal program paths against the actual argument order. A matched pair produced an overlap record with empty sequence and quality. The rejection file omitted pairs with two failed mates even though the report counted them. Keep both inputs and reconcile read names with the clean files, surviving mates and reports. Requesting both a merge file and standard output left the stream empty. Omit the file to stream. For interleaved files, omit automatic paired detection or specify the second adapter. Standard input skips preliminary sampling. Split files can be uneven or empty. Use disposable copies and fresh, distinct names, including both default reports and every numbered part. A writer can empty an input or corrupt a report even on exit zero. Opening HTML reports can request external scripts. The overwrite guard misses merge files, numbered parts and simultaneous writers. Inspect each batch command and child report. A successful helper exit can hide child failures. Built-in tests echo the fixture. Use trusted Python programs, a private home and limited writable mounts. Verify paths and collect outputs manually. Other platforms and scientific performance were outside these checks.",
+  "attribution": "TAFFISH wrapper files use Apache-2.0. OpenGene fastp and parallel.py use the MIT license. The release cites Chen (2025), https://doi.org/10.1002/imt2.70078, Chen (2023), https://doi.org/10.1002/imt2.107, and Chen et al. (2018), https://doi.org/10.1093/bioinformatics/bty560. Interpreter references use CPython 3.11.2 help and sources under the Python Software Foundation license."
+}
