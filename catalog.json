@@ -3801,6 +3801,31 @@
         "bytes": 25963,
         "sha256": "50790bf98192eb1b7af9d07a4e07570bdf3e846b186111ac350ec969c067445e"
       }
+    },
+    {
+      "repository": "https://github.com/taffish/goatools",
+      "app": "goatools",
+      "version_id": "1.6.13-r1",
+      "command": "taf-goatools",
+      "source": {
+        "commit": "59130c103aae7d82258593a1fde68a6488850fa1"
+      },
+      "description_revision": 1,
+      "interface": {
+        "path": "entries/bio/tools/goatools/1.6.13-r1/rev-1/interface.cwl",
+        "bytes": 748027,
+        "sha256": "634af0992d618fba96a69ec74a169da2f0d0ea62ed75a12ef1fb4b6ad30c4fda"
+      },
+      "review": {
+        "path": "entries/bio/tools/goatools/1.6.13-r1/rev-1/review.json",
+        "bytes": 859,
+        "sha256": "4086901ff2b4af0fe602332b60de0e909cfc80053133826d6f87da8bce5076a3"
+      },
+      "archive": {
+        "path": "entries/bio/tools/goatools/1.6.13-r1/rev-1/interface.zip",
+        "bytes": 108122,
+        "sha256": "fcc46890d3e41034e3ac2557fd2b35a3f8f9b5aaed156936a8531e96f4a477df"
+      }
     }
   ]
 }
