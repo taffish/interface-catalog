@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/taffish/fastqc",
+  "app": "fastqc",
+  "version_id": "0.12.1-r1",
+  "command": "taf-fastqc",
+  "source": {
+    "commit": "b2d0f73557f33386000c2d80428a20054192102e"
+  },
+  "description_revision": 1,
+  "interface": {
+    "sha256": "899ea3f8ddf48c8f698752369e62d3719735935cb3750936840b3e2669e831b1"
+  },
+  "verification": "Release 0.12.1-r1 was tested with TAFFISH 0.13.2 and Docker on Apple Silicon using the published Linux arm64 image and the emulated amd64 image for FAST5. Tests covered command dispatch, native option parsing, synthetic FASTQ, SAM, BAM and FAST5 reports, standard input, counts, output collisions, extraction, deletion and compiler previews. The no-input desktop attempts failed before a window opened. Follow-up tests on Linux amd64 compared identical received calls, consumed values, option order, case, separators, Java properties, redirection and writes through links.",
+  "limitations": "Use the command line in this headless package. A generated report path or link can truncate an input to zero bytes. Native arm64 lacks the HDF5 library for FAST5. Check paths and links before execution, use disposable copies and a fresh output area, and verify every report. The program can skip inputs, leave broken output or mask errors with custom Java. Derived report names need manual collection. Synthetic tests establish invocation behaviour only. Verify all operands and final directories before relying on a forecast, copying or running. The form retains potential writes when it cannot resolve the exact order or destination. A quoted path can still act as an option or supply its value. Standalone switches can trigger automatic protection. Attached values, unfamiliar -D words, repeated controls and file aliases require an independent check. Prefix option-like filenames with ./, including -D names after --.",
+  "attribution": "FastQC by Simon Andrews, Babraham Bioinformatics, FastQC: a quality control tool for high throughput sequence data (2010). FastQC 0.12.1 is distributed under GPL-3.0-or-later. The TAFFISH FastQC wrapper is licensed under Apache-2.0. This description draws on the release help, launcher, package metadata and observed behaviour."
+}
